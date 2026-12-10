@@ -55,6 +55,25 @@ all teams in Teams mode, the teams inside each bay in bay formats. Pressing **Ma
 different, equally fair mix; **Copy** puts the result on the clipboard. Saved in the browser and synced
 with ☁ Sync (`site/golf.js`).
 
+## Gym tab
+
+A workout planner and log (`site/gym.js`):
+
+- **Workout**: pick Push / Pull / Legs / Upper / Lower / Full body. The most-rested one is suggested ⭐.
+  It fills the session with exercises for those muscles that suit your equipment and experience, big
+  lifts first. Weights are suggested from your history and go up a step once you hit every rep. Tick ✓
+  each set to start a rest timer.
+- **⇄ Replace** lists similar exercises with pictures: same main muscle, then overlapping muscles,
+  the same kind of move, and equipment you have. **How to** shows the photos and step-by-step instructions.
+- **Recovery**: how rested each muscle is, from the sets you've logged (main muscles count fully,
+  helper muscles half).
+- **Progress**: weekly volume, an estimated one-rep max chart per exercise, personal records and history.
+- **Settings**: goal (sets × reps), experience, workout length, lb/kg, equipment.
+
+Exercises, photos and instructions come from [free-exercise-db](https://github.com/yuhonas/free-exercise-db)
+(public domain), trimmed into `site/data/exercises.json`. Photos load from GitHub. Saved in the browser and
+synced with ☁ Sync.
+
 ## How it works
 
 - `scripts/fetch_cards.py` pulls the card list, pictures and TCGplayer prices from
