@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1f7a3f">
 <title>One Piece Card Collection</title>
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=29">
 </head>
 <body>
 <div class="charbar">
@@ -13,12 +13,14 @@
     <button data-char="zoro" role="tab"><span class="tab-ico" aria-hidden="true">🗡️</span><span class="tab-full">Zoro</span><span class="tab-short">Zoro</span></button>
     <button data-char="luffy" role="tab"><span class="tab-ico" aria-hidden="true">👒</span><span class="tab-full">Luffy</span><span class="tab-short">Luffy</span></button>
     <button data-char="business" role="tab"><span class="tab-ico" aria-hidden="true">💰</span><span class="tab-full">Binder Business</span><span class="tab-short">Binders</span></button>
+    <button data-char="dumplings" role="tab"><span class="tab-ico" aria-hidden="true">🥟</span><span class="tab-full">Dumpling Sales</span><span class="tab-short">Dumplings</span></button>
     <button data-char="matchups" role="tab"><span class="tab-ico" aria-hidden="true">🃏</span><span class="tab-full">Matchup Tips</span><span class="tab-short">Tips</span></button>
     <button data-char="golf" role="tab"><span class="tab-ico" aria-hidden="true">⛳</span><span class="tab-full">Golf Scramble</span><span class="tab-short">Golf</span></button>
     <button data-char="gym" role="tab"><span class="tab-ico" aria-hidden="true">🏋️</span><span class="tab-full">Gym</span><span class="tab-short">Gym</span></button>
   </div>
 </div>
 <section id="businessView" hidden></section>
+<section id="dumplingsView" hidden></section>
 <section id="matchupsView" hidden></section>
 <section id="golfView" hidden></section>
 <section id="gymView" hidden></section>
@@ -63,7 +65,7 @@
 
 <footer>
   <p id="updated"></p>
-  <p>Site version 28</p>
+  <p>Site version 29</p>
   <p>All prices are shown in Canadian dollars, converted from the US-dollar prices below at the weekly exchange rate. The big price on each card is the TCGplayer market price (or, when that is clearly out of date — the cheapest listing is over 3× it and no eBay sale backs it — the cheapest TCGplayer listing); if TCGplayer has none, it falls back to the last eBay sale, then the eBay sold average. (Collectr has no public prices, so it is linked on each card instead.) Prices: TCGplayer market price (via tcgcsv.com). “Sold (raw)” and the recent-sales list come from
      PriceCharting, which tracks eBay sold listings for ungraded English copies. Each card links to eBay sold
      listings, TCGplayer, Collectr and PriceCharting so you can double-check. Your quantities are saved in this browser — turn on ☁ Sync (top right) to keep them on all your devices and share a view-only link.</p>
@@ -71,11 +73,12 @@
 </div>
 
 <dialog id="zoom"><img alt=""><button>Close</button></dialog>
-<script src="business.js?v=28"></script>
-<script src="sync.js?v=28"></script>
-<script src="matchups.js?v=28"></script>
-<script src="golf.js?v=28"></script>
-<script src="gym.js?v=28"></script>
-<script src="app.js?v=28"></script>
+<script src="business.js?v=29"></script>
+<script src="dumplings.js?v=29"></script>
+<script src="sync.js?v=29"></script>
+<script src="matchups.js?v=29"></script>
+<script src="golf.js?v=29"></script>
+<script src="gym.js?v=29"></script>
+<script src="app.js?v=29"></script>
 </body>
 </html>

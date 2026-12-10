@@ -39,6 +39,16 @@ Thursdays) writes `site/data/meta.json`: every English leader from tcgcsv.com, m
 finish at each leader's newest event from onepiece.limitlesstcg.com, and, for leaders with no
 tournament list yet, the cards that support them.
 
+## Dumpling Sales tab
+
+Like the binder tab, for dumplings sold by the dozen (`site/dumplings.js`). The **price per dozen** is
+CA$10 by default and can be changed any time (or reset to $10); new orders start at that price and each
+order keeps the price it was sold at. An order has date, customer, how they ordered, flavour, dozens
+(− / + by the dozen, halves allowed) and a total worked out as dozens × price; type a different total for a
+discount. Orders can be marked **not paid yet** and ticked off later. Expenses cover ingredients,
+wrappers, packaging, delivery and equipment. Shows profit, cost and profit per dozen, best-selling flavours,
+where orders come from, top customers and a month-by-month table, with CSV, Backup / Restore and ☁ Sync.
+
 ## Golf Scramble tab
 
 Add golfers with a rank (1–5, 5 = strongest), an optional ⭐ top-player flag and an optional
