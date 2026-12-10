@@ -499,3 +499,30 @@ body[data-page="gym"] .charbar { background: color-mix(in srgb, var(--bg) 88%, t
 #gymView .gym-tabs button.active { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 650; }
 #gymView .gym-rest button { background: var(--accent-ink) !important; color: var(--accent) !important; font-weight: 650; }
 #gymView input[type=radio], #gymView input[type=checkbox] { accent-color: var(--accent); }
+
+/* Gym: body weight */
+.gym-bw-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+.gym-bw-row > input { flex: 1 1 140px; font-size: 16px; }
+.gym-bw-step { flex: 2 1 180px; }
+.gym-bw-row button.primary { flex: 1 1 90px; }
+.gym-bw-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.gym-bw-head h2 { margin: 0 auto 0 0; }
+.gym-range { display: flex; gap: 4px; }
+.gym-range button { padding: 5px 10px !important; border-radius: 99px !important; font-size: 13px !important; }
+#gymView .gym-range button.active { background: var(--accent) !important; color: var(--accent-ink); border-color: var(--accent); }
+.gym-bw-chart .pt { fill: var(--muted); opacity: .7; }
+.gym-bw-chart .avg { stroke: var(--accent); stroke-width: 2.5; stroke-linejoin: round; }
+.gym-bw-chart .grid { stroke: var(--line); stroke-width: .6; }
+.gym-bw-chart .goal { stroke: #e3b8f2; stroke-width: 1.4; stroke-dasharray: 5 4; }
+.gym-key { display: inline-block; vertical-align: middle; margin: 0 4px 0 8px; }
+.gym-key.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+.gym-key.ln { width: 16px; height: 3px; border-radius: 2px; background: var(--accent); }
+.gym-key.goal { width: 16px; border-top: 2px dashed #e3b8f2; }
+.gym-bw-list td:last-child { width: 40px; }
+.gym-bw-list button { padding: 4px 8px !important; }
+body.viewonly .gym-bw-form, body.viewonly .gym-bw-list button, body.viewonly [data-act="bw-goal"], body.viewonly [data-act="bw-goal-clear"], body.viewonly #bwGoal { display: none !important; }
+@media (max-width: 640px) {
+  .gym-bw-row > input[type=date] { flex: 1 1 100%; }
+  .gym-bw-row button.primary { flex: 1 1 100%; padding: 12px !important; }
+  .gym-bw-head { flex-wrap: wrap; }
+}

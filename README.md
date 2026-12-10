@@ -65,6 +65,9 @@ A workout planner and log (`site/gym.js`):
   each set to start a rest timer.
 - **⇄ Replace** lists similar exercises with pictures: same main muscle, then overlapping muscles,
   the same kind of move, and equipment you have. **How to** shows the photos and step-by-step instructions.
+- **Body weight**: log a weigh-in each day (−/+ buttons, any past date). Shows the latest weight, a 7-day
+  average, the change this week / 30 days / since you started, a trend chart (1M / 3M / 1Y / All) and
+  how far you are from an optional goal weight.
 - **Recovery**: how rested each muscle is, from the sets you've logged (main muscles count fully,
   helper muscles half).
 - **Progress**: weekly volume, an estimated one-rep max chart per exercise, personal records and history.
