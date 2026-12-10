@@ -15,7 +15,14 @@ const Gym = (() => {
     upper: { label: "Upper body", muscles: ["chest", "lats", "shoulders", "middle back", "biceps", "triceps"] },
     lower: { label: "Lower body", muscles: ["quadriceps", "hamstrings", "glutes", "calves", "lower back", "abdominals"] },
     full: { label: "Full body", muscles: ["chest", "lats", "quadriceps", "hamstrings", "shoulders", "abdominals"] },
+    abs: { label: "Abs & core", muscles: ["abdominals"] },
+    cardio: { label: "Cardio", muscles: [] },
   };
+  // Cardio machines / activities, in the order they're suggested; "auto" takes the one done longest ago.
+  const CARDIO = ["Running_Treadmill", "Walking_Treadmill", "Stairmaster", "Bicycling_Stationary", "Elliptical_Trainer",
+    "Rowing_Stationary", "Jogging_Treadmill", "Recumbent_Bike", "Step_Mill", "Rope_Jumping", "Trail_Running_Walking", "Bicycling"];
+  // Held for time rather than counted (the "reps" column becomes seconds).
+  const HOLDS = new Set(["Plank", "Side_Bridge"]);
   const EQUIPMENT = ["barbell", "dumbbell", "cable", "machine", "body only", "e-z curl bar", "kettlebells", "bands",
     "medicine ball", "exercise ball", "foam roll", "other"];
   // [sets, reps] for big multi-joint moves and for single-joint moves.
@@ -40,8 +47,12 @@ const Gym = (() => {
     "Smith Machine Squat", "Barbell Deadlift", "Romanian Deadlift", "Stiff-Legged Barbell Deadlift", "Barbell Lunge",
     "Dumbbell Lunges", "Barbell Walking Lunge", "Dumbbell Step Ups", "Split Squat with Dumbbells", "Barbell Hip Thrust",
     "Lying Leg Curls", "Seated Leg Curl", "Leg Extensions", "Glute Ham Raise", "Standing Calf Raises", "Seated Calf Raise",
-    "Thigh Abductor", "Thigh Adductor", "Hyperextensions (Back Extensions)", "Plank", "Crunches", "Cable Crunch", "Hanging Leg Raise"]);
+    "Thigh Abductor", "Thigh Adductor", "Hyperextensions (Back Extensions)", "Plank", "Crunches", "Cable Crunch", "Hanging Leg Raise",
+    "Russian Twist", "Dead Bug", "Reverse Crunch", "Ab Crunch Machine", "Sit-Up", "Flat Bench Lying Leg Raise",
+    "Oblique Crunches - On The Floor", "Air Bike", "Ab Roller", "Side Bridge", "Decline Crunch", "Cable Reverse Crunch"]);
+  // abs: add an abs finisher; cardio: "off" / "before" (warm-up) / "after", for cardioMin minutes on cardioEx.
   const DEFAULTS = { units: "lb", goal: "muscle", level: "intermediate", minutes: 60,
+    abs: true, cardio: "after", cardioMin: 15, cardioEx: "auto",
     equipment: ["barbell", "dumbbell", "cable", "machine", "body only", "e-z curl bar"] };
 
   const $ = (s) => document.querySelector(s);
@@ -72,6 +83,11 @@ const Gym = (() => {
   const toKg = (v) => (v === "" || v == null || isNaN(+v) ? null : lb() ? +v * KG_PER_LB : +v);
   const roundShow = (kg) => { const step = lb() ? 5 : 2.5; return Math.round(toShow(kg) / step) * step; };
   const unit = () => st.settings.units;
+  const KM_PER_MI = 1.609344;
+  const dUnit = () => (lb() ? "mi" : "km");
+  const toDist = (km) => (km == null || km === "" ? "" : Math.round((lb() ? km / KM_PER_MI : km) * 100) / 100);
+  const toKm = (v) => (v === "" || v == null || isNaN(+v) ? null : lb() ? +v * KM_PER_MI : +v);
+  const isCardio = (e) => e?.c === "cardio";
 
   // ---------- Exercise picking ----------
   const usable = (e, anyEquipment = false) =>
@@ -81,7 +97,9 @@ const Gym = (() => {
   const lastWorkoutIds = () => new Set((st.history[0]?.exercises || []).map((x) => x.ex));
   const bodyweight = (e) => e.e === "body only";
   const scheme = (e) => GOALS[st.settings.goal][e.m === "isolation" ? "isolation" : "compound"];
-  const exCount = () => Math.max(3, Math.min(8, Math.round(st.settings.minutes / 10)));
+  // Main exercises: about one per 10 minutes, after taking out the cardio and abs time.
+  const extraMin = () => (st.settings.cardio !== "off" ? st.settings.cardioMin : 0) + (st.settings.abs ? 6 : 0);
+  const exCount = () => Math.max(3, Math.min(8, Math.round((st.settings.minutes - extraMin()) / 10)));
 
   // How rested each muscle is (0–100). Every logged set tires its main muscles (secondary ones half as
   // much); the more sets, the longer the muscle takes to recover (1 to 4 days).
@@ -91,7 +109,7 @@ const Gym = (() => {
       const hours = (now - Date.parse(w.date)) / 36e5;
       for (const x of w.exercises) {
         const e = byId[x.ex];
-        if (!e) continue;
+        if (!e || isCardio(e)) continue;
         for (const [list, weight] of [[e.p, 1], [e.s, 0.5]]) for (const m of list) {
           const sets = x.sets.length * weight;
           const need = 24 + 6 * Math.min(sets, 12);
@@ -117,7 +135,28 @@ const Gym = (() => {
       (e.l === "beginner" ? 0.3 : 0) - (e.n.length > 32 ? 1 : 0) + Math.random() * 1.4;
   }
   // Fills the workout: compounds first, spread round-robin over the split's muscles, most rested first.
+  function pickCardio() {
+    if (st.settings.cardioEx !== "auto" && byId[st.settings.cardioEx]) return byId[st.settings.cardioEx];
+    const ok = CARDIO.filter((id) => byId[id] && (LEVELS[st.settings.level].includes(byId[id].l) || id === "Walking_Treadmill"));
+    const last = (id) => st.history.find((w) => w.exercises.some((x) => x.ex === id))?.date || "";
+    return byId[ok.slice(0, 6).sort((a, b) => last(a).localeCompare(last(b)))[0]];
+  }
+  // Abs: favourites first, never one already in the workout.
+  function pickAbs(n, taken) {
+    const recent = lastWorkoutIds();
+    return db.filter((e) => e.p[0] === "abdominals" && usable(e) && !taken.some((t) => t.id === e.id))
+      .sort((a, b) => score(b, false, recent) - score(a, false, recent)).slice(0, n);
+  }
   function plan(split) {
+    const s = st.settings;
+    if (split === "cardio") return [pickCardio()].filter(Boolean);
+    if (split === "abs") return pickAbs(Math.max(4, Math.min(6, Math.round(s.minutes / 10))), []);
+    const main = planMain(split);
+    const abs = s.abs ? pickAbs(Math.max(0, 2 - main.filter((e) => e.p[0] === "abdominals").length), main) : [];
+    const cardio = s.cardio !== "off" ? [pickCardio()].filter(Boolean) : [];
+    return s.cardio === "before" ? [...cardio, ...main, ...abs] : [...main, ...abs, ...cardio];
+  }
+  function planMain(split) {
     const rec = recovery(), recent = lastWorkoutIds();
     const muscles = [...SPLITS[split].muscles].sort((a, b) => rec[b] - rec[a]);
     const count = exCount(), chosen = [];
@@ -147,18 +186,34 @@ const Gym = (() => {
     return toKg(show);
   }
   function exerciseEntry(e) {
+    if (isCardio(e)) {
+      const last = sessions(e.id)[0]?.sets[0];
+      const min = st.settings.cardioMin;
+      return { ex: e.id, cardio: true, sets: [{ min, km: last?.km ?? null, done: false }] };
+    }
+    if (e.p[0] === "abdominals") {
+      const hold = HOLDS.has(e.id);
+      return { ex: e.id, reps: hold ? 30 : 15, hold, sets: Array.from({ length: 3 }, () => ({ w: null, r: hold ? 30 : 15, done: false })) };
+    }
     const [sets, reps] = scheme(e);
     const w = suggest(e, reps);
     return { ex: e.id, reps, sets: Array.from({ length: sets }, () => ({ w, r: reps, done: false })) };
   }
   function startWorkout(split) {
-    st.current = { split, started: new Date().toISOString(), exercises: plan(split).map(exerciseEntry) };
+    st.current = { split, started: new Date().toISOString(), exercises: [] };
+    st.current.exercises = plan(split).map((e) => {
+      const x = exerciseEntry(e);
+      if (x.cardio && split === "cardio") x.sets[0].min = Math.max(20, st.settings.minutes - 15);
+      return x;
+    });
     save(); render();
   }
 
   // Swaps: same main muscle first, then overlapping muscles, same kind of move and equipment you have.
   function replacements(id, anyEquipment) {
     const e = byId[id], inWorkout = new Set(st.current?.exercises.map((x) => x.ex));
+    if (isCardio(e)) return db.filter((c) => isCardio(c) && c.id !== id && !inWorkout.has(c.id))
+      .sort((a, b) => (CARDIO.indexOf(a.id) + 1 || 99) - (CARDIO.indexOf(b.id) + 1 || 99));
     const s = (c) => (c.p[0] === e.p[0] ? 4 : 0) + c.p.filter((m) => e.p.includes(m)).length +
       0.5 * c.s.filter((m) => e.s.includes(m)).length + (c.m === e.m ? 1 : 0) + (c.f === e.f ? 0.5 : 0) +
       (STAPLES.has(c.n) ? 1 : 0) + Math.min(timesDone(c.id), 3) * 0.3;
@@ -211,10 +266,15 @@ const Gym = (() => {
       const rec = recovery(), auto = autoSplit();
       return `<section class="panel">
           <h2>Start a workout</h2>
-          <p class="meta">Suggested today: <b>${SPLITS[auto].label}</b> — your most rested muscles. ${exCount()} exercises (~${st.settings.minutes} min), goal: ${GOALS[st.settings.goal].label.toLowerCase()}.</p>
+          <p class="meta">Suggested today: <b>${SPLITS[auto].label}</b> — your most rested muscles. ${exCount()} exercises${st.settings.abs ? " + abs" : ""}${st.settings.cardio !== "off" ? ` + ${st.settings.cardioMin} min cardio` : ""} (~${st.settings.minutes} min), goal: ${GOALS[st.settings.goal].label.toLowerCase()}.</p>
+          <div class="gym-addons">
+            <button data-act="toggle-abs" class="gym-pill ${st.settings.abs ? "on" : ""}">${st.settings.abs ? "✓" : "+"} Abs finisher</button>
+            <button data-act="toggle-cardio" class="gym-pill ${st.settings.cardio !== "off" ? "on" : ""}">${st.settings.cardio !== "off" ? "✓" : "+"} Cardio ${st.settings.cardio !== "off" ? `${st.settings.cardioMin} min ${st.settings.cardio === "before" ? "first" : "after"}` : ""}</button>
+            ${st.settings.cardio !== "off" ? `<button data-act="cardio-when" class="gym-pill">⇅ ${st.settings.cardio === "before" ? "Move to end" : "Do it first"}</button>` : ""}
+          </div>
           <div class="gym-splits">${Object.entries(SPLITS).map(([k, s]) => `
             <button data-act="start" data-split="${k}" class="${k === auto ? "primary" : ""}">
-              <b>${s.label}${k === auto ? " ⭐" : ""}</b><span class="meta">${Math.round(avg(s.muscles.map((m) => rec[m])))}% rested</span></button>`).join("")}
+              <b>${k === "abs" ? "🔥 " : k === "cardio" ? "🏃 " : ""}${s.label}${k === auto ? " ⭐" : ""}</b><span class="meta">${k === "cardio" ? "Cardio only" : `${Math.round(avg(s.muscles.map((m) => rec[m])))}% rested`}</span></button>`).join("")}
           </div>
         </section>
         ${st.history.length ? `<section class="panel"><h2>Last workout</h2>${historyCard(st.history[0])}</section>` : ""}`;
@@ -229,9 +289,34 @@ const Gym = (() => {
       <button data-act="add" class="gym-add">+ Add an exercise</button>`;
   }
 
+  function cardioCard(x, i, e) {
+    const best = sessions(e.id)[0];
+    const lastTxt = best ? best.sets.map((s) => cardioText(s)).join(", ") : "";
+    return `<section class="panel gym-ex gym-cardio" data-i="${i}">
+      <div class="gym-ex-top">
+        ${pic(e)}
+        <div class="gym-ex-info">
+          <b class="gym-ex-name" data-act="info" data-id="${esc(e.id)}">🏃 ${esc(e.n)}</b>
+          <div class="chips"><span class="chip gym-m">Cardio</span><span class="chip">${esc(cap(e.e))}</span></div>
+          <span class="meta">${lastTxt ? `last time: ${lastTxt}` : "Log minutes, and distance if the machine shows it"}</span>
+          <div class="gym-ex-actions"><button data-act="replace">⇄ Change</button><button data-act="info" data-id="${esc(e.id)}">ⓘ How to</button><button data-act="remove" aria-label="Remove exercise">🗑</button></div>
+        </div>
+      </div>
+      <table class="gym-sets"><tr><th></th><th>Minutes</th><th>Distance (${dUnit()})</th><th></th></tr>
+        ${x.sets.map((s, j) => `<tr class="${s.done ? "done" : ""}" data-j="${j}">
+          <td>${x.sets.length > 1 ? j + 1 : ""}</td>
+          <td><div class="gym-step"><button data-act="step" data-f="min" data-d="-1" aria-label="Less time">−</button><input type="number" inputmode="numeric" min="0" step="1" data-f="min" value="${s.min ?? ""}"><button data-act="step" data-f="min" data-d="1" aria-label="More time">+</button></div></td>
+          <td><div class="gym-step"><button data-act="step" data-f="km" data-d="-1" aria-label="Less distance">−</button><input type="number" inputmode="decimal" min="0" step="any" data-f="km" value="${s.km == null ? "" : toDist(s.km)}" placeholder="—"><button data-act="step" data-f="km" data-d="1" aria-label="More distance">+</button></div></td>
+          <td><button data-act="tick" class="gym-tick" aria-label="Done">${s.done ? "✓" : "○"}</button></td></tr>`).join("")}
+      </table>
+      <div class="gym-set-btns"><button data-act="addset">+ Another round</button>${x.sets.length > 1 ? `<button data-act="delset">− Round</button>` : ""}</div>
+    </section>`;
+  }
+  const cardioText = (s) => `${s.min || 0} min${s.km ? ` · ${toDist(s.km)} ${dUnit()}` : ""}`;
   function exerciseCard(x, i) {
     const e = byId[x.ex];
     if (!e) return "";
+    if (x.cardio) return cardioCard(x, i, e);
     const bw = bodyweight(e);
     const best = sessions(e.id)[0];
     return `<section class="panel gym-ex" data-i="${i}">
@@ -240,11 +325,11 @@ const Gym = (() => {
         <div class="gym-ex-info">
           <b class="gym-ex-name" data-act="info" data-id="${esc(e.id)}">${esc(e.n)}</b>
           <div class="chips">${chips(e)}</div>
-          <span class="meta">${x.sets.length} × ${x.reps}${best ? ` · last time: ${best.sets.map((s) => `${s.w ? toShow(s.w) + unit() + " × " : ""}${s.r}`).join(", ")}` : " · first time — pick a weight you can do with good form"}</span>
+          <span class="meta">${x.sets.length} × ${x.reps}${x.hold ? " sec" : ""}${best ? ` · last time: ${best.sets.map((s) => `${s.w ? toShow(s.w) + unit() + " × " : ""}${s.r}`).join(", ")}` : " · first time — pick a weight you can do with good form"}</span>
           <div class="gym-ex-actions"><button data-act="replace">⇄ Replace</button><button data-act="info" data-id="${esc(e.id)}">ⓘ How to</button><button data-act="remove" aria-label="Remove exercise">🗑</button></div>
         </div>
       </div>
-      <table class="gym-sets"><tr><th>Set</th><th>${bw ? `Added (${unit()})` : `Weight (${unit()})`}</th><th>Reps</th><th></th></tr>
+      <table class="gym-sets"><tr><th>Set</th><th>${bw ? `Added (${unit()})` : `Weight (${unit()})`}</th><th>${x.hold ? "Seconds" : "Reps"}</th><th></th></tr>
         ${x.sets.map((s, j) => `<tr class="${s.done ? "done" : ""}" data-j="${j}">
           <td>${j + 1}</td>
           <td><div class="gym-step"><button data-act="step" data-f="w" data-d="-1" aria-label="Less weight">−</button><input type="number" inputmode="decimal" min="0" step="any" data-f="w" value="${s.w == null ? "" : toShow(s.w)}" placeholder="${bw ? "—" : unit()}"><button data-act="step" data-f="w" data-d="1" aria-label="More weight">+</button></div></td>
@@ -266,13 +351,13 @@ const Gym = (() => {
 
   // ---------- Progress ----------
   const weekStart = (d) => { const x = new Date(d); x.setHours(0, 0, 0, 0); x.setDate(x.getDate() - ((x.getDay() + 6) % 7)); return x; };
-  const volume = (w) => w.exercises.reduce((t, x) => t + x.sets.reduce((a, s) => a + (s.w || 0) * s.r, 0), 0);
+  const volume = (w) => w.exercises.reduce((t, x) => t + x.sets.reduce((a, s) => a + (s.w || 0) * (s.r || 0), 0), 0);
   function progressView() {
     const H = st.history;
     if (!H.length) return `<section class="panel"><p class="meta">Finish a workout and your progress shows up here.</p></section>`;
     const weeks = Array.from({ length: 8 }, (_, k) => { const s = weekStart(Date.now()); s.setDate(s.getDate() - 7 * (7 - k)); return s; });
     const perWeek = weeks.map((s) => { const e = new Date(s); e.setDate(e.getDate() + 7);
-      const ws = H.filter((w) => new Date(w.date) >= s && new Date(w.date) < e); return { s, n: ws.length, v: ws.reduce((t, w) => t + volume(w), 0) }; });
+      const ws = H.filter((w) => new Date(w.date) >= s && new Date(w.date) < e); return { s, n: ws.length, v: ws.reduce((t, w) => t + volume(w), 0), c: ws.reduce((t, w) => t + cardioMin(w), 0) }; });
     const monthAgo = Date.now() - 30 * 864e5;
     const prs = {};
     for (const w of H) for (const x of w.exercises) for (const s of x.sets) {
@@ -286,7 +371,10 @@ const Gym = (() => {
         <div class="stat"><b>${H.filter((w) => Date.parse(w.date) > monthAgo).length}</b><span>Last 30 days</span></div>
         <div class="stat"><b>${perWeek[7].n}</b><span>This week</span></div>
         <div class="stat"><b>${Math.round(toShow(perWeek[7].v)).toLocaleString()}</b><span>Volume this week (${unit()})</span></div>
+        <div class="stat"><b>${perWeek[7].c} min</b><span>Cardio this week</span></div>
       </div>
+      ${perWeek.some((p) => p.c) ? `<section class="panel"><h2>🏃 Weekly cardio</h2><p class="meta">Minutes of cardio per week.</p>
+        ${bars(perWeek.map((p) => ({ label: p.s.toLocaleDateString("en-CA", { month: "short", day: "numeric" }), v: p.c })))}</section>` : ""}
       <section class="panel"><h2>Weekly volume</h2><p class="meta">Total weight lifted (weight × reps) per week, ${unit()}.</p>
         ${bars(perWeek.map((p) => ({ label: p.s.toLocaleDateString("en-CA", { month: "short", day: "numeric" }), v: toShow(p.v) || 0 })))}</section>
       <section class="panel"><h2>Exercise progress</h2>
@@ -299,8 +387,14 @@ const Gym = (() => {
       <section class="panel"><h2>History</h2>${H.slice(0, 20).map(historyCard).join("")}</section>`;
   }
   let progressEx = null;
+  const cardioMin = (w) => w.exercises.reduce((t, x) => t + (isCardio(byId[x.ex]) ? x.sets.reduce((a, s) => a + (s.min || 0), 0) : 0), 0);
   function exerciseProgress(id) {
     const ss = sessions(id).slice().reverse();
+    if (isCardio(byId[id])) {
+      const dist = ss.some((s) => s.sets.some((x) => x.km));
+      return `<p class="meta">${dist ? `Distance per session (${dUnit()})` : "Minutes per session"}.</p>${line(ss.map((s) => ({ label: s.date.slice(5, 10),
+        v: dist ? Math.round(toDist(s.sets.reduce((a, x) => a + (x.km || 0), 0)) * 100) / 100 : s.sets.reduce((a, x) => a + (x.min || 0), 0) })))}`;
+    }
     const weighted = ss.some((s) => s.sets.some((x) => x.w));
     const pts = ss.map((s) => ({ label: s.date.slice(5, 10), v: weighted ? Math.round(toShow(Math.max(...s.sets.map(e1rm)))) : Math.max(...s.sets.map((x) => x.r)) }));
     return `<p class="meta">${weighted ? `Estimated one-rep max per session (${unit()})` : "Best reps per session"}.</p>${line(pts)}`;
@@ -308,7 +402,7 @@ const Gym = (() => {
   function historyCard(w) {
     return `<details class="gym-hist"><summary><b>${esc(SPLITS[w.split]?.label || "Workout")}</b> · ${new Date(w.date).toLocaleDateString("en-CA", { weekday: "short", month: "short", day: "numeric" })}
       <span class="meta">· ${w.exercises.length} exercises · ${w.exercises.reduce((t, x) => t + x.sets.length, 0)} sets${w.minutes ? ` · ${w.minutes} min` : ""}</span></summary>
-      <ul>${w.exercises.map((x) => `<li>${esc(byId[x.ex]?.n || x.ex)}: ${x.sets.map((s) => `${s.w ? toShow(s.w) + " × " : ""}${s.r}`).join(", ")}</li>`).join("")}</ul></details>`;
+      <ul>${w.exercises.map((x) => `<li>${esc(byId[x.ex]?.n || x.ex)}: ${isCardio(byId[x.ex]) ? x.sets.map(cardioText).join(", ") : x.sets.map((s) => `${s.w ? toShow(s.w) + " × " : ""}${s.r}`).join(", ")}</li>`).join("")}</ul></details>`;
   }
 
   // Small charts (SVG): bars for weekly volume, a line for exercise progress.
@@ -440,6 +534,10 @@ const Gym = (() => {
       <h2>Goal</h2>${radio("goal", Object.fromEntries(Object.entries(GOALS).map(([k, g]) => [k, `${g.label} (${g.compound[0]}×${g.compound[1]})`])))}
       <h2>Experience</h2>${radio("level", { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" })}
       <h2>Workout length</h2>${radio("minutes", { 30: "30 min (3 exercises)", 45: "45 min (4–5)", 60: "60 min (6)", 75: "75 min (7–8)" })}
+      <h2>Abs</h2>${radio("abs", { true: "Add an abs finisher (2 exercises)", false: "No abs finisher" })}
+      <h2>Cardio</h2>${radio("cardio", { after: "After lifting", before: "Before lifting (warm-up)", off: "No cardio" })}
+      <h2>Cardio time</h2>${radio("cardioMin", { 10: "10 min", 15: "15 min", 20: "20 min", 30: "30 min" })}
+      <h2>Cardio machine</h2><select data-act="cardio-ex" class="gym-select"><option value="auto">Mix it up (rotate)</option>${CARDIO.filter((id) => byId[id]).map((id) => `<option value="${id}" ${s.cardioEx === id ? "selected" : ""}>${esc(byId[id].n)}</option>`).join("")}</select>
       <h2>Units</h2>${radio("units", { lb: "Pounds (lb)", kg: "Kilograms (kg)" })}
       <h2>Equipment you have</h2>
       <div class="gym-equip">${EQUIPMENT.map((q) => `<label class="gym-radio"><input type="checkbox" data-act="equip" value="${q}" ${s.equipment.includes(q) ? "checked" : ""}> ${cap(q)}</label>`).join("")}</div>
@@ -512,7 +610,7 @@ const Gym = (() => {
       case "swap": {
         const old = st.current.exercises[replacing];
         const fresh = exerciseEntry(byId[b.dataset.id]);
-        fresh.sets = fresh.sets.slice(0, 1).concat(Array(Math.max(old.sets.length - 1, 0)).fill(0).map(() => ({ ...fresh.sets[0] })));
+        if (!fresh.cardio && !old.cardio) fresh.sets = fresh.sets.slice(0, 1).concat(Array(Math.max(old.sets.length - 1, 0)).fill(0).map(() => ({ ...fresh.sets[0] })));
         st.current.exercises[replacing] = fresh;
         $("#gymDialog").close(); save(); return render();
       }
@@ -522,11 +620,16 @@ const Gym = (() => {
         $("#gymDialog").close(); save(); render();
         return document.querySelector(".gym-ex:last-of-type")?.scrollIntoView({ behavior: "smooth" });
       case "remove": if (confirm(`Remove ${byId[x.ex].n}?`)) { st.current.exercises.splice(i, 1); save(); render(); } return;
-      case "addset": x.sets.push({ ...(x.sets[x.sets.length - 1] || { w: null, r: x.reps }), done: false }); save(); return render();
+      case "addset": x.sets.push({ ...(x.sets[x.sets.length - 1] || (x.cardio ? { min: st.settings.cardioMin, km: null } : { w: null, r: x.reps })), done: false }); save(); return render();
+      case "toggle-abs": st.settings.abs = !st.settings.abs; save(); return render();
+      case "toggle-cardio": st.settings.cardio = st.settings.cardio === "off" ? "after" : "off"; save(); return render();
+      case "cardio-when": st.settings.cardio = st.settings.cardio === "before" ? "after" : "before"; save(); return render();
       case "delset": x.sets.pop(); save(); return render();
       case "step": {
         // − / + buttons: 5 lb or 2.5 kg for weight, 1 for reps.
         const s = x.sets[+b.closest("tr").dataset.j], d = +b.dataset.d;
+        if (b.dataset.f === "min") { s.min = Math.max(0, (s.min || 0) + d); save(); return render(); }
+        if (b.dataset.f === "km") { s.km = toKm(Math.max(0, Math.round(((+toDist(s.km) || 0) + d * 0.1) * 10) / 10)) || null; save(); return render(); }
         if (b.dataset.f === "w") {
           const step = lb() ? 5 : 2.5;
           const cur = s.w == null ? 0 : toShow(s.w);
@@ -540,7 +643,7 @@ const Gym = (() => {
         const s = x.sets[+b.closest("tr").dataset.j];
         s.done = !s.done;
         save(); render();
-        if (s.done) startRest(byId[x.ex].m === "isolation" ? 60 : 90);
+        if (s.done && !x.cardio) startRest(byId[x.ex].m === "isolation" ? 60 : 90);
         return;
       }
       case "finish": return finish();
@@ -563,10 +666,17 @@ const Gym = (() => {
     const t = ev.target, act = t.dataset.act;
     if (t.dataset.f) {
       const card = t.closest(".gym-ex"), s = st.current.exercises[+card.dataset.i].sets[+t.closest("tr").dataset.j];
-      if (t.dataset.f === "w") s.w = toKg(t.value); else s.r = t.value === "" ? null : Math.max(0, Math.round(+t.value));
+      if (t.dataset.f === "w") s.w = toKg(t.value);
+      else if (t.dataset.f === "min") s.min = t.value === "" ? null : Math.max(0, Math.round(+t.value));
+      else if (t.dataset.f === "km") s.km = toKm(t.value);
+      else s.r = t.value === "" ? null : Math.max(0, Math.round(+t.value));
       return save();
     }
-    if (act === "set") { st.settings[t.name] = t.name === "minutes" ? +t.value : t.value; save(); return render(); }
+    if (act === "set") {
+      st.settings[t.name] = ["minutes", "cardioMin"].includes(t.name) ? +t.value : t.name === "abs" ? t.value === "true" : t.value;
+      save(); return render();
+    }
+    if (act === "cardio-ex") { st.settings.cardioEx = t.value; return save(); }
     if (act === "equip") {
       st.settings.equipment = [...document.querySelectorAll('[data-act="equip"]:checked')].map((c) => c.value);
       return save();
@@ -591,7 +701,9 @@ const Gym = (() => {
 
   function finish() {
     const w = st.current;
-    const exercises = w.exercises.map((x) => ({ ex: x.ex, sets: x.sets.filter((s) => s.done && s.r > 0).map((s) => ({ w: s.w, r: s.r })) }))
+    const exercises = w.exercises.map((x) => ({ ex: x.ex, sets: x.cardio
+        ? x.sets.filter((s) => s.done && s.min > 0).map((s) => ({ min: s.min, km: s.km || null }))
+        : x.sets.filter((s) => s.done && s.r > 0).map((s) => ({ w: s.w, r: s.r })) }))
       .filter((x) => x.sets.length);
     if (!exercises.length) return alert("Tick ✓ the sets you've done first (or Discard the workout).");
     const left = w.exercises.reduce((t, x) => t + x.sets.filter((s) => !s.done).length, 0);
