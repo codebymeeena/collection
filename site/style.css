@@ -586,3 +586,8 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
   #dmpList .biz-entry .what { flex: 1 1 100%; order: -1; }
   #dmpList .biz-entry .date { width: auto; margin-right: auto; }
 }
+/* Gym: abs & cardio add-ons */
+.gym-addons { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 12px; }
+.gym-pill { border-radius: 99px !important; padding: 8px 14px !important; font-size: 14px !important; }
+#gymView .gym-pill.on { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: var(--accent); color: var(--accent); font-weight: 650; }
+.gym-cardio { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)) !important; }

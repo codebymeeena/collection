@@ -76,6 +76,9 @@ A workout planner and log (`site/gym.js`):
   It fills the session with exercises for those muscles that suit your equipment and experience, big
   lifts first. Weights are suggested from your history and go up a step once you hit every rep. Tick ✓
   each set to start a rest timer.
+- **Abs & cardio**: an abs finisher (2 ab exercises) and cardio before or after lifting (10–30 min,
+  a chosen machine or rotating treadmill / stairs / bike / elliptical / rower), toggled on the start screen
+  or in Settings. Cardio logs minutes and distance. There are also **Abs & core** and **Cardio** workouts.
 - **⇄ Replace** lists similar exercises with pictures: same main muscle, then overlapping muscles,
   the same kind of move, and equipment you have. **How to** shows the photos and step-by-step instructions.
 - **Body weight**: log a weigh-in each day (−/+ buttons, any past date). Shows the latest weight, a 7-day
