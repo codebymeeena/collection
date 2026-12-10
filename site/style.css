@@ -526,3 +526,32 @@ body.viewonly .gym-bw-form, body.viewonly .gym-bw-list button, body.viewonly [da
   .gym-bw-row button.primary { flex: 1 1 100%; padding: 12px !important; }
   .gym-bw-head { flex-wrap: wrap; }
 }
+
+/* Dumpling sales tab */
+.dmp-price { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.dmp-price > div { flex: 1 1 260px; }
+.dmp-price h2 { margin-bottom: 2px; }
+.dmp-price-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.dmp-money { display: flex; align-items: center; gap: 6px; font-weight: 650; }
+.dmp-money input { width: 110px; font-size: 18px !important; font-weight: 700; }
+.dmp-step { display: flex; gap: 4px; }
+.dmp-step input { flex: 1; text-align: center; min-width: 0; }
+.dmp-step button { width: 42px; flex: none; font-size: 18px !important; padding: 0 !important; touch-action: manipulation; }
+.dmp-check { flex-direction: row !important; align-items: center; gap: 8px !important; color: var(--ink) !important; font-size: 15px !important; }
+.dmp-check input { width: 20px; height: 20px; accent-color: var(--accent); }
+.dmp-hint { font-size: 12px; }
+.dmp-months { margin-top: 20px !important; }
+.biz-entry.dmp-unpaid { background: color-mix(in srgb, var(--red, #c8423b) 8%, transparent); border-radius: 8px; }
+.biz-entry .mark-paid { color: var(--accent); font-weight: 650; }
+body.viewonly .dmp-price-form, body.viewonly .biz-entry .mark-paid { display: none !important; }
+@media (max-width: 640px) {
+  .dmp-price-form { width: 100%; }
+  .dmp-price-form button { flex: 1; }
+  .chars .tab-ico { padding: 3px 10px; }
+  .chars button, .chars .sync-btn { font-size: 10px; }
+}
+@media (max-width: 640px) {
+  #dmpBreakdown .biz-table { font-size: 12.5px; }
+  #dmpBreakdown .biz-table th, #dmpBreakdown .biz-table td { padding: 6px 2px; }
+  .dmp-price-form button { white-space: nowrap; }
+}
