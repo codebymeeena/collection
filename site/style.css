@@ -555,3 +555,34 @@ body.viewonly .dmp-price-form, body.viewonly .biz-entry .mark-paid { display: no
   #dmpBreakdown .biz-table th, #dmpBreakdown .biz-table td { padding: 6px 2px; }
   .dmp-price-form button { white-space: nowrap; }
 }
+/* Wontons: menu rows, order lines */
+.dmp-menu { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.dmp-item { display: grid; grid-template-columns: 1fr 1fr auto 1.2fr auto; gap: 8px; align-items: center;
+  padding: 8px; border: 1px solid var(--line); border-radius: 10px; }
+.dmp-item .dmp-money input { width: 90px; font-size: 16px !important; }
+.dmp-item .del, .dmp-line .line-del { padding: 6px 10px !important; }
+#dmpLines { display: flex; flex-direction: column; gap: 8px; }
+.dmp-line { display: flex; flex-direction: column; gap: 6px; padding: 8px; border: 1px dashed var(--line); border-radius: 10px; }
+.dmp-line-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.dmp-line .dmp-step { flex: 0 1 160px; }
+.dmp-line .l-unit { min-width: 44px; }
+.dmp-line .dmp-money { font-weight: 500; font-size: 14px; color: var(--muted); }
+.dmp-line .dmp-money input { width: 80px; }
+#dmpLines:not(.multi) .line-del { display: none; }
+.dmp-line .line-del { margin-left: auto; }
+.dmp-sub { margin-top: 18px !important; }
+.dmp-split-help { margin: 0; }
+.dmp-scroll { overflow-x: auto; }
+body.viewonly .dmp-item select, body.viewonly .dmp-item input { pointer-events: none; }
+body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !important; }
+@media (max-width: 640px) {
+  .dmp-item { grid-template-columns: 1fr 1fr auto; }
+  .dmp-item .dmp-money { grid-column: 1; }
+  .dmp-item select[name=unit] { grid-column: 2; }
+  .dmp-item .del { grid-column: 3; grid-row: 1 / span 2; }
+}
+@media (max-width: 640px) {
+  #dmpList .biz-entry { flex-wrap: wrap; row-gap: 4px; }
+  #dmpList .biz-entry .what { flex: 1 1 100%; order: -1; }
+  #dmpList .biz-entry .date { width: auto; margin-right: auto; }
+}

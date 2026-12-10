@@ -39,15 +39,18 @@ Thursdays) writes `site/data/meta.json`: every English leader from tcgcsv.com, m
 finish at each leader's newest event from onepiece.limitlesstcg.com, and, for leaders with no
 tournament list yet, the cards that support them.
 
-## Dumpling Sales tab
+## Wonton Sales tab
 
-Like the binder tab, for dumplings sold by the dozen (`site/dumplings.js`). The **price per dozen** is
-CA$10 by default and can be changed any time (or reset to $10); new orders start at that price and each
-order keeps the price it was sold at. An order has date, customer, how they ordered, flavour, dozens
-(− / + by the dozen, halves allowed) and a total worked out as dozens × price; type a different total for a
-discount. Orders can be marked **not paid yet** and ticked off later. Expenses cover ingredients,
-wrappers, packaging, delivery and equipment. Shows profit, cost and profit per dozen, best-selling flavours,
-where orders come from, top customers and a month-by-month table, with CSV, Backup / Restore and ☁ Sync.
+Like the binder tab, for wontons (`site/dumplings.js`).
+
+- **Menu & prices**: one row per kind — filling (pork, chicken…), frozen or cooked, its price and how it's
+  sold (per dozen, half dozen, piece, bag, container or tray). Starts with pork / chicken × frozen / cooked
+  at CA$10 a dozen; change any price any time. Each order keeps the prices it was sold at.
+- **Orders** can mix kinds (e.g. 2 dozen pork frozen + 1 dozen chicken cooked). The total adds itself up;
+  type a different total for a discount. Orders can be left **not paid yet** and ticked off later.
+- **Groceries / supplies**: split each receipt into food, supplies & containers, and other (gas, equipment).
+- Shows profit, food cost and profit per dozen, best sellers, pork vs chicken, frozen vs cooked, where the
+  money went, where orders come from, top customers and a month-by-month table. CSV, Backup / Restore, ☁ Sync.
 
 ## Golf Scramble tab
 
