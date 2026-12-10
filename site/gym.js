@@ -57,7 +57,7 @@ const Gym = (() => {
     try { return normalize(JSON.parse(localStorage.getItem(KEY) || "{}")); } catch { return normalize({}); }
   }
   function normalize(s) {
-    return { settings: { ...DEFAULTS, ...(s.settings || {}) }, current: s.current || null, history: s.history || [] };
+    return { settings: { ...DEFAULTS, ...(s.settings || {}) }, current: s.current || null, history: s.history || [], body: s.body || [] };
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
   function save(notify = true) {
@@ -180,7 +180,7 @@ const Gym = (() => {
         <h1>🏋️ Gym</h1>
         <p class="sub">Workouts planned around what's rested and the equipment you have — log your sets and watch your progress.</p>
         <div class="tabs gym-tabs" id="gymTabs">
-          <button data-v="workout">Workout</button><button data-v="recovery">Recovery</button>
+          <button data-v="workout">Workout</button><button data-v="body">Body weight</button><button data-v="recovery">Recovery</button>
           <button data-v="progress">Progress</button><button data-v="library">Exercises</button><button data-v="settings">Settings</button>
         </div>
       </header>
@@ -199,7 +199,7 @@ const Gym = (() => {
     document.querySelectorAll("#gymTabs button").forEach((b) => b.classList.toggle("active", b.dataset.v === view));
     const main = $("#gymMain");
     if (!db.length) { main.innerHTML = `<p class="meta">Loading exercises…</p>`; return; }
-    main.innerHTML = { workout: workoutView, recovery: recoveryView, progress: progressView, library: libraryView, settings: settingsView }[view]();
+    main.innerHTML = { workout: workoutView, body: bodyView, recovery: recoveryView, progress: progressView, library: libraryView, settings: settingsView }[view]();
   }
 
   const pic = (e, i = 0, cls = "gym-pic") => `<img class="${cls}" loading="${cls === "gym-big" ? "eager" : "lazy"}" src="${IMG}${encodeURI(e.id)}/${i}.jpg" alt="${esc(e.n)}" data-act="flip" data-id="${esc(e.id)}" data-i="${i}">`;
@@ -331,6 +331,91 @@ const Gym = (() => {
       <text x="${W - 12}" y="12" text-anchor="end">best ${hi}</text></svg>`;
   }
 
+  // ---------- Body weight ----------
+  // Entries: [{d: "YYYY-MM-DD", kg}], newest first, one per day. The trend line is a 7-day average,
+  // which smooths out day-to-day water swings so you can see where your weight is really heading.
+  let bodyRange = 90;
+  const today = () => { const d = new Date(); d.setMinutes(d.getMinutes() - d.getTimezoneOffset()); return d.toISOString().slice(0, 10); };
+  const dayMs = (d) => Date.parse(d + "T12:00:00");
+  const fmtW = (kg) => (kg == null ? "—" : `${(Math.round(toShow(kg) * 10) / 10).toFixed(1)} ${unit()}`);
+  const signed = (kg) => { const v = Math.round(toShow(kg) * 10) / 10; return `${v > 0 ? "+" : v < 0 ? "−" : "±"}${Math.abs(v).toFixed(1)} ${unit()}`; };
+  // Average of the entries in the 7 days up to `ms`.
+  function trendAt(ms) {
+    const near = st.body.filter((b) => dayMs(b.d) <= ms && dayMs(b.d) > ms - 7 * 864e5);
+    return near.length ? avg(near.map((b) => b.kg)) : null;
+  }
+  function bodyView() {
+    const B = st.body, last = B[0], goal = st.settings.goalWeight;
+    const now = last ? dayMs(last.d) : Date.now();
+    const trend = trendAt(now);
+    const ago = (days) => { const t = trendAt(now - days * 864e5); return trend != null && t != null ? signed(trend - t) : "—"; };
+    const first = B[B.length - 1];
+    const toGo = goal && trend != null ? goal - trend : null;
+    return `<section class="panel gym-bw-form">
+        <h2>⚖️ Log your weight</h2>
+        <div class="gym-bw-row">
+          <input type="date" id="bwDate" value="${today()}" max="${today()}">
+          <div class="gym-step gym-bw-step"><button data-act="bw-step" data-d="-1" aria-label="Less">−</button>
+            <input type="number" id="bwVal" inputmode="decimal" step="any" min="0" placeholder="${unit()}" value="${last ? Math.round(toShow(last.kg) * 10) / 10 : ""}">
+            <button data-act="bw-step" data-d="1" aria-label="More">+</button></div>
+          <button class="primary" data-act="bw-save">Save</button>
+        </div>
+        <p class="meta">Weigh in at the same time each day (e.g. mornings) for the clearest trend. Saving the same day again replaces it.</p>
+      </section>
+      ${B.length ? `<div class="stats">
+        <div class="stat"><b>${fmtW(last.kg)}</b><span>Latest (${new Date(dayMs(last.d)).toLocaleDateString("en-CA", { month: "short", day: "numeric" })})</span></div>
+        <div class="stat"><b>${fmtW(trend)}</b><span>7-day average</span></div>
+        <div class="stat"><b>${ago(7)}</b><span>This week</span></div>
+        <div class="stat"><b>${ago(30)}</b><span>30 days</span></div>
+        <div class="stat"><b>${first !== last ? signed(last.kg - first.kg) : "—"}</b><span>Since start</span></div>
+        ${toGo != null ? `<div class="stat"><b>${Math.abs(toShow(toGo)) < 0.5 ? "🎉 Reached" : signed(toGo).replace("+", "")}</b><span>To goal (${fmtW(goal)})</span></div>` : ""}
+      </div>
+      <section class="panel"><div class="gym-bw-head"><h2>Trend</h2>
+        <div class="gym-range">${[[30, "1M"], [90, "3M"], [365, "1Y"], [0, "All"]].map(([d, l]) => `<button data-act="bw-range" data-d="${d}" class="${bodyRange === d ? "active" : ""}">${l}</button>`).join("")}</div></div>
+        ${weightChart()}
+        <p class="meta"><span class="gym-key dot"></span> weigh-ins <span class="gym-key ln"></span> 7-day average${goal ? ` <span class="gym-key goal"></span> goal` : ""}</p>
+      </section>` : `<section class="panel"><p class="meta">Log your first weigh-in above and your trend shows up here.</p></section>`}
+      <section class="panel"><h2>🎯 Goal weight</h2>
+        <div class="gym-bw-row"><input type="number" id="bwGoal" inputmode="decimal" step="any" min="0" placeholder="Goal (${unit()})" value="${goal ? Math.round(toShow(goal) * 10) / 10 : ""}">
+        <button data-act="bw-goal">Set goal</button>${goal ? `<button data-act="bw-goal-clear">Clear</button>` : ""}</div></section>
+      ${B.length ? `<section class="panel"><h2>Weigh-ins</h2><table class="biz-table gym-bw-list">
+        ${B.slice(0, 10).map((b, i) => bwRow(b, B[i + 1])).join("")}</table>
+        ${B.length > 10 ? `<details class="gym-hist"><summary>Show older weigh-ins (${Math.min(B.length, 120) - 10})</summary><table class="biz-table gym-bw-list">
+          ${B.slice(10, 120).map((b, i) => bwRow(b, B[i + 11])).join("")}</table></details>` : ""}
+        ${B.length > 120 ? `<p class="meta">Showing the latest 120 of ${B.length}.</p>` : ""}</section>` : ""}`;
+  }
+  function bwRow(b, prev) {
+    return `<tr><td>${new Date(dayMs(b.d)).toLocaleDateString("en-CA", { weekday: "short", month: "short", day: "numeric", year: "numeric" })}</td>
+          <td><b>${fmtW(b.kg)}</b></td><td class="meta">${prev ? signed(b.kg - prev.kg) : ""}</td>
+          <td><button data-act="bw-del" data-d="${b.d}" aria-label="Delete">🗑</button></td></tr>`;
+  }
+  function weightChart() {
+    const end = dayMs(st.body[0].d), start = bodyRange ? end - bodyRange * 864e5 : dayMs(st.body[st.body.length - 1].d);
+    const pts = st.body.filter((b) => dayMs(b.d) >= start).reverse();
+    if (!pts.length) return `<p class="meta">No weigh-ins in this range.</p>`;
+    const goal = st.settings.goalWeight;
+    const trend = pts.map((b) => ({ t: dayMs(b.d), v: trendAt(dayMs(b.d)) }));
+    const vals = pts.map((b) => b.kg).concat(goal ? [goal] : []);
+    const lo = Math.min(...vals), hi = Math.max(...vals), pad = Math.max((hi - lo) * 0.12, 0.5);
+    const W = 320, H = 140, x0 = 30, span = Math.max(end - start, 864e5);
+    const X = (t) => x0 + ((t - start) / span) * (W - x0 - 8), Y = (v) => 8 + (H - 16) * (1 - (v - lo + pad) / (hi - lo + 2 * pad));
+    const ticks = [lo, (lo + hi) / 2, hi].map((v) => `<text x="${x0 - 4}" y="${Y(v) + 3}" text-anchor="end">${Math.round(toShow(v))}</text><line x1="${x0}" x2="${W - 8}" y1="${Y(v)}" y2="${Y(v)}" class="grid"/>`).join("");
+    const lbl = (t) => new Date(t).toLocaleDateString("en-CA", { month: "short", day: "numeric" });
+    return `<svg class="gym-chart gym-bw-chart" viewBox="0 0 ${W} ${H + 18}" role="img" aria-label="Body weight trend">
+      ${ticks}
+      ${goal ? `<line x1="${x0}" x2="${W - 8}" y1="${Y(goal)}" y2="${Y(goal)}" class="goal"/>` : ""}
+      ${pts.map((b) => `<circle cx="${X(dayMs(b.d))}" cy="${Y(b.kg)}" r="2.6" class="pt"><title>${b.d}: ${fmtW(b.kg)}</title></circle>`).join("")}
+      ${trend.length > 1 ? `<polyline points="${trend.map((p) => `${X(p.t)},${Y(p.v)}`).join(" ")}" class="avg" fill="none"/>` : ""}
+      <text x="${x0}" y="${H + 14}">${lbl(start)}</text><text x="${W - 8}" y="${H + 14}" text-anchor="end">${lbl(end)}</text></svg>`;
+  }
+  function saveWeight() {
+    const d = $("#bwDate").value || today(), kg = toKg($("#bwVal").value);
+    if (!kg || kg <= 0) return alert("Enter your weight first.");
+    if (d > today()) return alert("That date is in the future.");
+    st.body = st.body.filter((b) => b.d !== d).concat({ d, kg: Math.round(kg * 1000) / 1000 }).sort((a, b) => b.d.localeCompare(a.d));
+    save(); render();
+  }
+
   // ---------- Library & settings ----------
   let libQuery = "", libMuscle = "", libEquip = "";
   function libraryView() {
@@ -415,7 +500,7 @@ const Gym = (() => {
   // ---------- Events ----------
   function onClick(ev) {
     const b = ev.target.closest("[data-act]");
-    if (!b || (readOnly && !["flip", "info", "close"].includes(b.dataset.act))) return;
+    if (!b || (readOnly && !["flip", "info", "close", "bw-range"].includes(b.dataset.act))) return;
     const card = b.closest(".gym-ex"), i = card ? +card.dataset.i : null;
     const x = i != null ? st.current.exercises[i] : null;
     switch (b.dataset.act) {
@@ -462,6 +547,16 @@ const Gym = (() => {
       case "discard": if (confirm("Discard this workout? Nothing from it will be saved.")) { st.current = null; save(); render(); } return;
       case "rest-plus": { clearInterval(restTimer); return startRest(Math.round((+$("#gymRest").dataset.end - Date.now()) / 1000) + 30); }
       case "rest-skip": clearInterval(restTimer); $("#gymRest").hidden = true; return;
+      case "bw-save": return saveWeight();
+      case "bw-step": {
+        const box = $("#bwVal"), step = lb() ? 0.2 : 0.1;
+        box.value = Math.max(0, Math.round(((+box.value || 0) + +b.dataset.d * step) * 10) / 10);
+        return;
+      }
+      case "bw-range": bodyRange = +b.dataset.d; return render();
+      case "bw-del": if (confirm("Delete this weigh-in?")) { st.body = st.body.filter((x) => x.d !== b.dataset.d); save(); render(); } return;
+      case "bw-goal": { const g = toKg($("#bwGoal").value); st.settings.goalWeight = g > 0 ? g : null; save(); return render(); }
+      case "bw-goal-clear": st.settings.goalWeight = null; save(); return render();
     }
   }
   function onChange(ev) {
@@ -481,6 +576,7 @@ const Gym = (() => {
     if (act === "lib-m") { libMuscle = t.value; return render(); }
     if (act === "lib-e") { libEquip = t.value; return render(); }
   }
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Enter" && ev.target.id === "bwVal" && !readOnly) saveWeight(); });
   document.addEventListener("input", (ev) => {
     const t = ev.target;
     if (t.dataset?.act === "lib-q") {
