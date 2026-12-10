@@ -241,14 +241,14 @@ const Gym = (() => {
           <b class="gym-ex-name" data-act="info" data-id="${esc(e.id)}">${esc(e.n)}</b>
           <div class="chips">${chips(e)}</div>
           <span class="meta">${x.sets.length} × ${x.reps}${best ? ` · last time: ${best.sets.map((s) => `${s.w ? toShow(s.w) + unit() + " × " : ""}${s.r}`).join(", ")}` : " · first time — pick a weight you can do with good form"}</span>
-          <div class="gym-ex-actions"><button data-act="replace">⇄ Replace</button><button data-act="info" data-id="${esc(e.id)}">How to</button><button data-act="remove">Remove</button></div>
+          <div class="gym-ex-actions"><button data-act="replace">⇄ Replace</button><button data-act="info" data-id="${esc(e.id)}">ⓘ How to</button><button data-act="remove" aria-label="Remove exercise">🗑</button></div>
         </div>
       </div>
-      <table class="gym-sets"><tr><th>Set</th><th>${bw ? "Added weight" : `Weight (${unit()})`}</th><th>Reps</th><th></th></tr>
+      <table class="gym-sets"><tr><th>Set</th><th>${bw ? `Added (${unit()})` : `Weight (${unit()})`}</th><th>Reps</th><th></th></tr>
         ${x.sets.map((s, j) => `<tr class="${s.done ? "done" : ""}" data-j="${j}">
           <td>${j + 1}</td>
-          <td><input type="number" inputmode="decimal" min="0" step="any" data-f="w" value="${s.w == null ? "" : toShow(s.w)}" placeholder="${bw ? "—" : unit()}"></td>
-          <td><input type="number" inputmode="numeric" min="0" step="1" data-f="r" value="${s.r ?? ""}"></td>
+          <td><div class="gym-step"><button data-act="step" data-f="w" data-d="-1" aria-label="Less weight">−</button><input type="number" inputmode="decimal" min="0" step="any" data-f="w" value="${s.w == null ? "" : toShow(s.w)}" placeholder="${bw ? "—" : unit()}"><button data-act="step" data-f="w" data-d="1" aria-label="More weight">+</button></div></td>
+          <td><div class="gym-step"><button data-act="step" data-f="r" data-d="-1" aria-label="Fewer reps">−</button><input type="number" inputmode="numeric" min="0" step="1" data-f="r" value="${s.r ?? ""}"><button data-act="step" data-f="r" data-d="1" aria-label="More reps">+</button></div></td>
           <td><button data-act="tick" class="gym-tick" aria-label="Set done">${s.done ? "✓" : "○"}</button></td></tr>`).join("")}
       </table>
       <div class="gym-set-btns"><button data-act="addset">+ Set</button>${x.sets.length > 1 ? `<button data-act="delset">− Set</button>` : ""}</div>
@@ -350,7 +350,7 @@ const Gym = (() => {
   function settingsView() {
     const s = st.settings;
     const radio = (name, opts) => Object.entries(opts).map(([k, v]) =>
-      `<label class="gym-radio"><input type="radio" name="${name}" value="${k}" data-act="set" ${s[name] === k ? "checked" : ""}> ${esc(v)}</label>`).join("");
+      `<label class="gym-radio"><input type="radio" name="${name}" value="${k}" data-act="set" ${String(s[name]) === k ? "checked" : ""}> ${esc(v)}</label>`).join("");
     return `<section class="panel gym-settings">
       <h2>Goal</h2>${radio("goal", Object.fromEntries(Object.entries(GOALS).map(([k, g]) => [k, `${g.label} (${g.compound[0]}×${g.compound[1]})`])))}
       <h2>Experience</h2>${radio("level", { beginner: "Beginner", intermediate: "Intermediate", advanced: "Advanced" })}
@@ -439,6 +439,18 @@ const Gym = (() => {
       case "remove": if (confirm(`Remove ${byId[x.ex].n}?`)) { st.current.exercises.splice(i, 1); save(); render(); } return;
       case "addset": x.sets.push({ ...(x.sets[x.sets.length - 1] || { w: null, r: x.reps }), done: false }); save(); return render();
       case "delset": x.sets.pop(); save(); return render();
+      case "step": {
+        // − / + buttons: 5 lb or 2.5 kg for weight, 1 for reps.
+        const s = x.sets[+b.closest("tr").dataset.j], d = +b.dataset.d;
+        if (b.dataset.f === "w") {
+          const step = lb() ? 5 : 2.5;
+          const cur = s.w == null ? 0 : toShow(s.w);
+          s.w = toKg(Math.max(0, Math.round((cur + d * step) / step) * step)) || null;
+        } else s.r = Math.max(0, (s.r || 0) + d);
+        // Carry a changed weight down to the sets after it that aren't done yet.
+        if (b.dataset.f === "w") x.sets.slice(+b.closest("tr").dataset.j + 1).forEach((n) => { if (!n.done) n.w = s.w; });
+        save(); return render();
+      }
       case "tick": {
         const s = x.sets[+b.closest("tr").dataset.j];
         s.done = !s.done;
