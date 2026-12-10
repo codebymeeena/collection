@@ -393,7 +393,7 @@ tr.done .gym-tick { background: var(--accent) !important; color: var(--accent-in
 .gym-filters input { flex: 2 1 200px; }
 .gym-filters select { flex: 1 1 140px; }
 .gym-lib { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 8px; margin-top: 8px; }
-.gym-lib-item { display: flex !important; gap: 10px; align-items: center; text-align: left; padding: 6px !important;
+.gym-lib-item { display: flex !important; width: 100%; margin: 0; gap: 10px; align-items: center; text-align: left; padding: 6px !important;
   font: inherit; border: 1px solid var(--line); border-radius: 10px; background: var(--panel); color: var(--ink); cursor: pointer; }
 .gym-lib-item > span { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
 .gym-thumb { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; background: var(--line); flex: none; }
