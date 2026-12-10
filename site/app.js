@@ -68,7 +68,7 @@ const charbar = document.querySelector(".charbar");
 new ResizeObserver(() => document.documentElement.style.setProperty("--charbar-h", charbar.offsetHeight + "px")).observe(charbar);
 
 // Tabs show their full name on wide screens and an icon + short name in the phone tab bar.
-const TAB_ICONS = { zoro: ["🗡️", "Zoro"], luffy: ["👒", "Luffy"], business: ["💰", "Binders"], matchups: ["🃏", "Tips"], golf: ["⛳", "Golf"] };
+const TAB_ICONS = { zoro: ["🗡️", "Zoro"], luffy: ["👒", "Luffy"], business: ["💰", "Binders"], matchups: ["🃏", "Tips"], golf: ["⛳", "Golf"], gym: ["🏋️", "Gym"] };
 function tabButton(key, label, withCount = false) {
   const [icon, short] = TAB_ICONS[key] || ["⭐", label];
   return `<button data-char="${esc(key)}" role="tab"><span class="tab-ico" aria-hidden="true">${icon}</span>` +
@@ -92,7 +92,7 @@ async function init() {
     .then((r) => (r.ok ? r.json() : null))
     .catch(() => null) || [{ key: "zoro", label: "Zoro" }, { key: "luffy", label: "Luffy" }];
   $("#chars").innerHTML = state.chars.map((c) => tabButton(c.key, c.label, true)).join("") +
-    tabButton("business", "Binder Business") + tabButton("matchups", "Matchup Tips") + tabButton("golf", "Golf Scramble") +
+    tabButton("business", "Binder Business") + tabButton("matchups", "Matchup Tips") + tabButton("golf", "Golf Scramble") + tabButton("gym", "Gym") +
     `<button type="button" id="syncBtn" class="sync-btn" title="Sync & share" aria-label="Sync and share">` +
     `<span class="tab-ico" aria-hidden="true">☁</span><span class="tab-short">Sync</span></button>`;
   $("#syncBtn").addEventListener("click", () => Sync.open());
@@ -126,12 +126,13 @@ async function init() {
 }
 
 // Extra tabs that aren't card lists; anything else is a card tab.
-const PAGES = { business: () => Business.show(), matchups: () => Matchups.show(), golf: () => Golf.show() };
+const PAGES = { business: () => Business.show(), matchups: () => Matchups.show(), golf: () => Golf.show(), gym: () => Gym.show() };
 async function route(key) {
   const page = PAGES[key];
   $("#businessView").hidden = key !== "business";
   $("#matchupsView").hidden = key !== "matchups";
   $("#golfView").hidden = key !== "golf";
+  $("#gymView").hidden = key !== "gym";
   $("#cardsView").hidden = !!page;
   if (!page) return showChar(key);
   try { localStorage.setItem(CHAR_KEY, key); } catch {}
