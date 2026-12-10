@@ -133,6 +133,8 @@ async function route(key) {
   $("#matchupsView").hidden = key !== "matchups";
   $("#golfView").hidden = key !== "golf";
   $("#gymView").hidden = key !== "gym";
+  document.body.dataset.page = page ? key : "cards"; // lets a tab have its own colours (Gym is lavender)
+  document.querySelector('meta[name="theme-color"]')?.setAttribute("content", key === "gym" ? "#16121f" : "#1f7a3f");
   $("#cardsView").hidden = !!page;
   if (!page) return showChar(key);
   try { localStorage.setItem(CHAR_KEY, key); } catch {}
