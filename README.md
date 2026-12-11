@@ -39,6 +39,16 @@ Thursdays) writes `site/data/meta.json`: every English leader from tcgcsv.com, m
 finish at each leader's newest event from onepiece.limitlesstcg.com, and, for leaders with no
 tournament list yet, the cards that support them.
 
+### Custom orders (Binder Business)
+
+At the top of the binder tab. **+ New custom order** takes the customer (name, where you messaged them,
+username), the custom art, the binder (pick one from your supplies, their own, or enter pockets / top loader /
+brand / colour), the full price, how long it takes and when they want it by. The **deposit** defaults to half the
+price and is added to your sales straight away. Orders wait in the **queue** first-come-first-served (↑ / ↓ to
+reorder) with an estimated finish date and a warning if it may miss their date. **✓ Done** moves an order to
+**Waiting for pickup**; **🤝 Picked up & paid** adds the other half, so the sale becomes the full price.
+Cancelling asks whether to keep the deposit. Synced with ☁ Sync and included in Backup.
+
 ## Wonton Sales tab
 
 Like the binder tab, for wontons (`site/dumplings.js`).

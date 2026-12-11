@@ -25,17 +25,21 @@ const Business = (() => {
   const cad = (v) => (v < 0 ? "−" : "") + "CA$" + Math.abs(v).toLocaleString("en-CA", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const today = () => new Date().toLocaleDateString("en-CA"); // YYYY-MM-DD
   let entries = load();
+  let orders = loadOrders(); // custom-order queue, see "Custom orders" below
   let filter = "all";
   let editing = null;
   let readOnly = false;
 
+  function loadOrders() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}").orders || []; } catch { return []; }
+  }
   function load() {
     try { return JSON.parse(localStorage.getItem(KEY) || "{}").entries || []; } catch { return []; }
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
   function save(notify = true) {
     if (readOnly) return;
-    try { localStorage.setItem(KEY, JSON.stringify({ entries })); } catch {
+    try { localStorage.setItem(KEY, JSON.stringify({ entries, orders })); } catch {
       alert("Couldn't save in this browser (private window?). Use Backup so you don't lose it.");
     }
     if (notify) window.dispatchEvent(new Event("data-changed"));
@@ -72,6 +76,7 @@ const Business = (() => {
         <div class="stats" id="bizStats"></div>
       </header>
       <main class="biz">
+        <section class="panel biz-orders" id="bizOrders"></section>
         <div class="biz-forms">
           <form class="panel" id="saleForm">
             <h2>💰 I sold a binder</h2>
@@ -152,8 +157,11 @@ const Business = (() => {
       if (!row) return;
       const entry = entries.find((x) => x.id === row.dataset.id);
       const linked = entry.type === "expense" ? salesFrom(entry).length : 0;
+      const order = entry.orderId && orders.find((o) => o.id === entry.orderId);
       if (e.target.matches(".del") && confirm(`Delete "${title(entry)}" (${cad(entry.amount)})?` +
-          (linked ? `\n${linked} sale${linked > 1 ? "s are" : " is"} linked to it and will be unlinked.` : ""))) {
+          (linked ? `\n${linked} sale${linked > 1 ? "s are" : " is"} linked to it and will be unlinked.` : "") +
+          (order && order.status !== "done" ? `\nIts custom order for ${order.customer || "this customer"} will be removed from the queue too.` : ""))) {
+        if (order) orders = orders.filter((o) => o !== order);
         for (const x of salesFrom(entry)) {
         x.lines = linesOf(x).map((l) => (l.from === entry.id ? { ...l, from: "" } : l));
         delete x.binderFrom;
@@ -166,8 +174,9 @@ const Business = (() => {
     });
     $("#bizCsv").addEventListener("click", downloadCsv);
     $("#bizBackup").addEventListener("click", () =>
-      download(`binder-business-${today()}.json`, JSON.stringify({ entries }, null, 1), "application/json"));
+      download(`binder-business-${today()}.json`, JSON.stringify({ entries, orders }, null, 1), "application/json"));
     $("#bizRestore").addEventListener("change", restore);
+    mountOrders();
   }
 
   function submit(e, type) {
@@ -183,6 +192,7 @@ const Business = (() => {
       // Older sales keep the binder details they were saved with.
       ...(type === "sale" && editing && {
         binderType: editing.binderType, toploader: editing.toploader, brand: editing.brand, color: editing.color,
+        orderId: editing.orderId,
       }),
       ...(type === "expense" && f.category.value === "Binders" && {
         binderType: f.binderType.value,
@@ -314,8 +324,10 @@ const Business = (() => {
       [binders, "Binders sold"],
       [binders ? cad(made / binders) : "—", "Average per binder"],
       [cad(monthProfit), "Profit this month", monthProfit < 0 ? "neg" : "pos"],
+      ...orderStats(),
     ].map(([v, l, cls]) => `<div class="stat ${cls || ""}"><b>${v}</b><span>${l}</span></div>`).join("");
     if (!$("#saleLines").children.length) setLines(); else refreshLines();
+    renderOrders();
     renderBreakdown(spent);
     renderList();
   }
@@ -471,6 +483,9 @@ const Business = (() => {
     const what = lines.map((l) => (l.own ? `${l.qty} × their own binder`
       : lineLabel(l, e) ? `${l.qty} × ${esc(lineLabel(l, e))} binder${l.qty > 1 ? "s" : ""}` : `${l.qty} binder${l.qty > 1 ? "s" : ""}`));
     const bits = [lines.length > 1 ? `${e.qty} binders: ${what.join(" + ")}` : what[0]];
+    const order = e.orderId && orders.find((o) => o.id === e.orderId);
+    if (order) bits.push(order.status === "done" ? "🎨 custom order · paid in full"
+      : `🎨 custom order · deposit so far, ${cad(order.price - order.deposit)} more at pickup (${order.status === "ready" ? "waiting for pickup" : "in the queue"})`);
     // Customer details stay private on view-only share links.
     if (!readOnly && (e.customer || e.via || e.handle))
       bits.push(`👤 ${[e.customer, e.via, e.handle].filter(Boolean).map(esc).join(" · ")}`);
@@ -516,13 +531,263 @@ const Business = (() => {
       if (!Array.isArray(data.entries)) throw new Error();
       if (entries.length && !confirm(`Replace your ${entries.length} entries with the ${data.entries.length} in this backup?`)) return;
       entries = data.entries;
+      orders = Array.isArray(data.orders) ? data.orders : [];
       save();
       render();
     } catch { alert("That file isn't a binder business backup."); }
   }
 
+  // ---------- Custom orders ----------
+  // An order goes queue → ready (painted, waiting for pickup) → done (picked up).
+  // Placing it records a sale for the deposit (half the price by default); pickup raises that sale to the
+  // full price, so the second half lands in your profit when they collect it.
+  const TAKES = [["1d", "1 day", 1], ["3d", "2–3 days", 3], ["1w", "About a week", 7], ["2w", "About 2 weeks", 14],
+    ["3w", "About 3 weeks", 21], ["1m", "About a month", 30]];
+  const takeDays = (k) => (TAKES.find((t) => t[0] === k) || TAKES[2])[2];
+  const takeLabel = (k) => (TAKES.find((t) => t[0] === k) || TAKES[2])[1];
+  const addDays = (d, n) => { const x = new Date(d + "T12:00:00"); x.setDate(x.getDate() + n); return x.toLocaleDateString("en-CA"); };
+  const nice = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-CA", { weekday: "short", month: "short", day: "numeric" });
+  const daysFrom = (d) => Math.round((Date.parse(d + "T12:00:00") - Date.parse(today() + "T12:00:00")) / 864e5);
+  let orderEditing = null, orderFormOpen = false;
+  const orderSale = (o) => entries.find((x) => x.id === o.saleId);
+  const byAdded = (a, b) => a.created.localeCompare(b.created) || a.id.localeCompare(b.id);
+  // Queue position: `seq` starts from the order date (so it's "first come, first served") and ↑ / ↓ swap it.
+  const seqFor = (created) => Date.parse(created + "T12:00:00") + (Date.now() % 100000) / 1000;
+  const queue = () => orders.filter((o) => o.status === "queue").sort((a, b) => (a.seq ?? seqFor(a.created)) - (b.seq ?? seqFor(b.created)) || byAdded(a, b));
+  const ready = () => orders.filter((o) => o.status === "ready").sort((a, b) => (a.doneOn || "").localeCompare(b.doneOn || "") || byAdded(a, b));
+  const collected = (o) => (o.status === "done" ? o.price : o.deposit);
+  // Painting one at a time, in the order they came in: each starts when the one before is estimated done.
+  function estimates() {
+    let start = today();
+    const out = {};
+    for (const o of queue()) {
+      const s = o.created > start ? o.created : start;
+      out[o.id] = addDays(s, takeDays(o.takes));
+      start = out[o.id];
+    }
+    return out;
+  }
+  function orderStats() {
+    const q = queue().length, r = ready().length;
+    const owed = orders.filter((o) => o.status !== "done").reduce((t, o) => t + o.price - o.deposit, 0);
+    return [
+      ...(q ? [[q, "In the queue"]] : []),
+      ...(r ? [[r, "Waiting for pickup"]] : []),
+      ...(owed ? [[cad(owed), "Still to collect"]] : []),
+    ];
+  }
+
+  function mountOrders() {
+    const box = $("#bizOrders");
+    box.addEventListener("click", onOrderClick);
+    box.addEventListener("change", (e) => {
+      const f = e.target.form;
+      if (!f || f.id !== "orderForm") return;
+      if (e.target.name === "from") {
+        const buy = entries.find((x) => x.id === e.target.value && x.type === "expense");
+        if (buy) fillBinder(f, buy);
+        f.querySelector(".order-binder").hidden = e.target.value === OWN;
+        orderInfo(f);
+      }
+      if (e.target.name === "price" || e.target.name === "depositPaid") orderMoney(f, e.target.name === "price");
+    });
+    box.addEventListener("input", (e) => {
+      const f = e.target.form;
+      if (f?.id !== "orderForm") return;
+      if (e.target.name === "price") orderMoney(f, true);
+      if (e.target.name === "deposit") { f.dataset.depositTouched = "1"; orderMoney(f, false); }
+    });
+    box.addEventListener("submit", (e) => { if (e.target.id === "orderForm") submitOrder(e); });
+  }
+  // Deposit = half the price, unless you typed your own.
+  function orderMoney(f, fromPrice) {
+    const price = +f.price.value || 0;
+    if (fromPrice && !f.dataset.depositTouched) f.deposit.value = price ? (Math.round(price * 50) / 100).toFixed(2) : "";
+    const dep = f.depositPaid.checked ? +f.deposit.value || 0 : 0;
+    f.querySelector(".order-money").textContent = price
+      ? `Now: ${cad(dep)} · at pickup: ${cad(Math.max(price - dep, 0))}` : "Enter the full price for this binder.";
+  }
+  function orderInfo(f) {
+    const v = f.from.value, buy = v && v !== OWN && entries.find((x) => x.id === v);
+    f.querySelector(".order-from-info").textContent = buy ? `Uses a binder you bought · ${cad(unitCost(buy))} each — its cost comes off the profit.`
+      : v === OWN ? "They're bringing their own binder — no binder cost." : "Optional: pick a binder from your supplies to track its cost.";
+  }
+
+  function orderForm(o) {
+    const takeOpts = TAKES.map(([k, l]) => `<option value="${k}" ${k === (o?.takes || "1w") ? "selected" : ""}>${l}</option>`).join("");
+    return `<form class="biz-forms-inline ${o ? "editing" : ""}" id="orderForm">
+      <div class="row">
+        <label>Customer's name <input name="customer" placeholder="e.g. Sam" autocomplete="off" required></label>
+        <label>Messaged on <select name="via"><option value="">—</option>${CHANNELS.map((c) => `<option>${c}</option>`).join("")}</select></label>
+      </div>
+      <label>Their username / contact <input name="handle" placeholder="e.g. @sam.cards" autocomplete="off"></label>
+      <label>Custom art — what are you painting? <textarea name="art" rows="2" placeholder="e.g. Gear 5 Luffy on the front, Zoro on the back, red sky" required></textarea></label>
+      <fieldset class="order-fs"><legend>📒 Binder</legend>
+        <label>From my supplies <select name="from">${lineOptions(o ? (o.own ? OWN : o.from || "") : "", o?.saleId)}</select>
+          <span class="meta order-from-info"></span></label>
+        <div class="order-binder">${binderFields}${colourField}</div></div>
+      </fieldset>
+      <div class="row">
+        <label>Full price (CA$) <input type="number" name="price" min="0" step="0.01" placeholder="0.00" required></label>
+        <label>Deposit now (CA$) <input type="number" name="deposit" min="0" step="0.01" placeholder="half"></label>
+      </div>
+      <label class="dmp-check"><input type="checkbox" name="depositPaid" checked> They paid the deposit</label>
+      <p class="meta order-money"></p>
+      <div class="row">
+        <label>How long it takes <select name="takes">${takeOpts}</select></label>
+        <label>They want it by <input type="date" name="wantBy"></label>
+      </div>
+      <label>Order date <input type="date" name="created" required></label>
+      <div class="row order-btns"><button class="primary">${o ? "Save order" : "Add to queue"}</button><button type="button" data-oact="close">Cancel</button></div>
+    </form>`;
+  }
+  function openOrderForm(o = null) {
+    orderEditing = o;
+    orderFormOpen = true;
+    renderOrders();
+    const f = $("#orderForm");
+    f.created.value = o?.created || today();
+    if (o) {
+      o._created = o.created;
+      f.customer.value = o.customer || ""; f.via.value = o.via || ""; f.handle.value = o.handle || ""; f.art.value = o.art || "";
+      fillBinder(f, o);
+      f.price.value = o.price; f.deposit.value = o.deposit; f.dataset.depositTouched = "1";
+      f.depositPaid.checked = o.deposit > 0 || !o.price; f.takes.value = o.takes; f.wantBy.value = o.wantBy || "";
+    }
+    f.querySelector(".order-binder").hidden = f.from.value === OWN;
+    orderInfo(f);
+    orderMoney(f, false);
+    f.scrollIntoView({ behavior: "smooth", block: "start" });
+    f.customer.focus({ preventScroll: true });
+  }
+  function submitOrder(e) {
+    e.preventDefault();
+    const f = e.target, v = f.from.value, buy = v && v !== OWN && entries.find((x) => x.id === v);
+    const price = Math.round((+f.price.value || 0) * 100) / 100;
+    const deposit = f.depositPaid.checked ? Math.min(price, Math.round((+f.deposit.value || 0) * 100) / 100) : 0;
+    const binder = v === OWN ? {} : buy ? { binderType: buy.binderType, toploader: buy.toploader, brand: buy.brand, color: buy.color }
+      : { binderType: f.binderType.value, toploader: f.toploader.value === "yes" || undefined, brand: f.brand.value || undefined, color: f.color.value.trim() || undefined };
+    const o = Object.assign(orderEditing || { id: "o" + Date.now().toString(36), status: "queue" }, {
+      customer: f.customer.value.trim(), via: f.via.value, handle: f.handle.value.trim(), art: f.art.value.trim(),
+      from: buy ? v : "", own: v === OWN, ...binder, price, deposit, takes: f.takes.value, wantBy: f.wantBy.value, created: f.created.value,
+    });
+    if (!orderEditing || o.seq == null || orderEditing._created !== o.created) o.seq = seqFor(o.created);
+    delete o._created;
+    if (!orderEditing) orders.push(o);
+    syncOrderSale(o);
+    orderEditing = null;
+    orderFormOpen = false;
+    save();
+    render();
+  }
+  // Keeps the order's sale in step with it: the deposit until pickup, then the full price.
+  function syncOrderSale(o) {
+    let sale = orderSale(o);
+    if (!sale) { sale = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), type: "sale", category: "Binder sale" }; entries.push(sale); o.saleId = sale.id; }
+    Object.assign(sale, {
+      date: o.created, desc: o.art, customer: o.customer, via: o.via, handle: o.handle, orderId: o.id,
+      lines: [{ from: o.from || "", own: !!o.own, qty: 1 }], qty: 1, amount: collected(o),
+      binderType: o.binderType, toploader: o.toploader, brand: o.brand, color: o.color,
+    });
+  }
+
+  function onOrderClick(e) {
+    const b = e.target.closest("[data-oact]");
+    if (!b || readOnly && b.dataset.oact !== "toggle-done") return;
+    const o = orders.find((x) => x.id === b.closest("[data-order]")?.dataset.order);
+    switch (b.dataset.oact) {
+      case "new": return openOrderForm();
+      case "close": if (orderEditing) delete orderEditing._created; orderEditing = null; orderFormOpen = false; return renderOrders();
+      case "edit": return openOrderForm(o);
+      case "done": o.status = "ready"; o.doneOn = today(); break;
+      case "undo": o.status = "queue"; delete o.doneOn; break;
+      case "pickup":
+        if (!confirm(`${o.customer || "They"} picked up and paid the rest (${cad(o.price - o.deposit)})?`)) return;
+        o.status = "done"; o.pickedOn = today();
+        break;
+      case "unpickup": o.status = "ready"; delete o.pickedOn; break;
+      case "up": case "down": {
+        const q = queue(), i = q.indexOf(o), j = i + (b.dataset.oact === "up" ? -1 : 1);
+        if (j < 0 || j >= q.length) return;
+        for (const x of q) x.seq ??= seqFor(x.created);
+        [q[i].seq, q[j].seq] = [q[j].seq, q[i].seq];
+        if (q[i].seq === q[j].seq) q[j === i - 1 ? i : j].seq += 0.001;
+        save(); return render();
+      }
+      case "cancel": {
+        const sale = orderSale(o);
+        if (!confirm(`Cancel ${o.customer || "this"} order?`)) return;
+        const keep = o.deposit > 0 && confirm(`Keep the ${cad(o.deposit)} deposit as income? (OK = keep it, Cancel = refund / remove it)`);
+        if (sale) {
+          if (keep) { sale.desc = `${o.art} (cancelled — deposit kept)`; delete sale.orderId; sale.amount = o.deposit; }
+          else entries = entries.filter((x) => x !== sale);
+        }
+        orders = orders.filter((x) => x !== o);
+        save(); return render();
+      }
+      default: return;
+    }
+    syncOrderSale(o);
+    save();
+    render();
+  }
+
+  function orderCard(o, est, n) {
+    const binder = o.own ? "their own binder" : binderLabel(o) || "binder";
+    const due = o.wantBy ? daysFrom(o.wantBy) : null;
+    const flags = [];
+    if (o.status === "queue" && o.wantBy) {
+      if (due < 0) flags.push(`<b class="neg">⏰ ${-due} day${due === -1 ? "" : "s"} past their date</b>`);
+      else if (est > o.wantBy) flags.push(`<b class="neg">⚠ may not be ready by ${nice(o.wantBy)}</b>`);
+      else if (due <= 3) flags.push(`<b class="order-soon">Due ${due ? `in ${due} day${due > 1 ? "s" : ""}` : "today"}</b>`);
+    }
+    const who = readOnly ? `Order ${n}` : esc(o.customer || "Customer") + (o.via || o.handle ? ` <span class="meta">· ${esc([o.via, o.handle].filter(Boolean).join(" · "))}</span>` : "");
+    const money = o.status === "done" ? `paid in full ${cad(o.price)}`
+      : `${cad(o.deposit)} deposit · <b>${cad(o.price - o.deposit)} due at pickup</b> · ${cad(o.price)} total`;
+    const btns = readOnly ? "" : {
+      queue: `<button class="primary" data-oact="done">✓ Done</button><button data-oact="edit">Edit</button>
+        <button data-oact="up" aria-label="Move up">↑</button><button data-oact="down" aria-label="Move down">↓</button><button data-oact="cancel" class="order-x">Cancel order</button>`,
+      ready: `<button class="primary" data-oact="pickup">🤝 Picked up & paid</button><button data-oact="undo">↩ Back to queue</button><button data-oact="edit">Edit</button>`,
+      done: `<button data-oact="unpickup">↩ Not picked up yet</button>`,
+    }[o.status];
+    return `<div class="order-card ${o.status}" data-order="${esc(o.id)}">
+      ${o.status === "queue" ? `<span class="order-n">${n}</span>` : ""}
+      <div class="order-main">
+        <div class="order-who"><b>${who}</b></div>
+        <div class="order-art">🎨 ${esc(o.art)}</div>
+        <div class="meta">📒 ${esc(binder)} · ${money}</div>
+        <div class="meta">Added ${nice(o.created)} · takes ${takeLabel(o.takes).toLowerCase()}
+          ${o.status === "queue" ? ` · est. done <b>${nice(est)}</b>` : o.status === "ready" ? ` · done ${nice(o.doneOn)}` : ` · picked up ${nice(o.pickedOn)}`}
+          ${o.wantBy ? ` · wanted by <b>${nice(o.wantBy)}</b>` : ""}</div>
+        ${flags.length ? `<div class="order-flags">${flags.join(" ")}</div>` : ""}
+        <div class="order-actions">${btns}</div>
+      </div></div>`;
+  }
+  function renderOrders() {
+    const box = $("#bizOrders");
+    if (!box) return;
+    const q = queue(), r = ready(), est = estimates();
+    const recent = orders.filter((o) => o.status === "done").sort((a, b) => (b.pickedOn || "").localeCompare(a.pickedOn || "")).slice(0, 10);
+    box.innerHTML = `
+      <div class="biz-head"><h2>🎨 Custom orders</h2>
+        ${readOnly || orderFormOpen ? "" : `<div class="biz-actions"><button class="primary" data-oact="new">+ New custom order</button></div>`}</div>
+      ${orderFormOpen ? orderForm(orderEditing) : ""}
+      <h3 class="order-h">🖌️ Queue <span class="meta">${q.length ? `${q.length} to paint · in the order they came in` : ""}</span></h3>
+      ${q.length ? q.map((o, i) => orderCard(o, est[o.id], i + 1)).join("") : `<p class="meta">Nothing in the queue${readOnly ? "" : " — tap “New custom order” to add one"}.</p>`}
+      <h3 class="order-h">📦 Waiting for pickup <span class="meta">${r.length ? `${r.length} · ${cad(r.reduce((t, o) => t + o.price - o.deposit, 0))} to collect` : ""}</span></h3>
+      ${r.length ? r.map((o) => orderCard(o)).join("") : `<p class="meta">Nothing waiting — tap ✓ Done on an order when it's painted.</p>`}
+      ${recent.length ? `<details class="order-recent"><summary>✅ Picked up recently (${recent.length})</summary>${recent.map((o) => orderCard(o)).join("")}</details>` : ""}`;
+  }
+
   let mounted = false;
   return {
+    getOrders: () => orders,
+    setOrders(list, ro) {
+      readOnly = ro;
+      orders = Array.isArray(list) ? list : [];
+      if (!ro) save(false);
+      if (mounted) render();
+    },
     getEntries: () => entries,
     setEntries(list, ro) {
       readOnly = ro;
