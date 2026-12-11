@@ -591,3 +591,38 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
 .gym-pill { border-radius: 99px !important; padding: 8px 14px !important; font-size: 14px !important; }
 #gymView .gym-pill.on { background: color-mix(in srgb, var(--accent) 18%, transparent); border-color: var(--accent); color: var(--accent); font-weight: 650; }
 .gym-cardio { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)) !important; }
+
+/* Binder custom-order queue */
+.biz-orders h3.order-h { font-size: 15px; margin: 18px 0 8px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.biz-orders h3.order-h:first-of-type { margin-top: 8px; }
+#orderForm { display: flex; flex-direction: column; gap: 10px; padding: 14px; margin-bottom: 8px; border: 2px solid var(--accent); border-radius: 12px; }
+#orderForm label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--muted); flex: 1; }
+#orderForm .row { display: flex; gap: 10px; flex-wrap: wrap; }
+#orderForm .row > label { min-width: 140px; }
+#orderForm textarea { font: inherit; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); resize: vertical; }
+#orderForm .dmp-check { flex-direction: row; }
+.order-fs { border: 1px dashed var(--line); border-radius: 10px; padding: 8px 10px 10px; display: flex; flex-direction: column; gap: 10px; margin: 0; }
+.order-fs legend { font-size: 13px; font-weight: 650; padding: 0 4px; }
+.order-binder { display: flex; flex-direction: column; gap: 10px; }
+.order-binder .row { display: flex; gap: 10px; }
+.order-money { margin: 0; font-weight: 600; color: var(--ink); }
+.order-btns button { flex: 1; }
+.order-card { display: flex; gap: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 8px; background: var(--bg); }
+.order-card.ready { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, var(--bg)); }
+.order-card.done { opacity: .8; }
+.order-n { flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
+  display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.order-main { display: flex; flex-direction: column; gap: 4px; min-width: 0; flex: 1; }
+.order-art { font-size: 15px; overflow-wrap: anywhere; }
+.order-flags { font-size: 13px; }
+.order-soon { color: #b7791f; }
+.order-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.order-actions button { padding: 6px 12px; }
+.order-actions .order-x { margin-left: auto; color: var(--red, #c8423b); }
+.order-recent summary { cursor: pointer; margin: 14px 0 8px; font-weight: 600; }
+@media (max-width: 640px) {
+  .order-card { padding: 10px; gap: 8px; }
+  .order-actions button.primary { flex: 1 1 100%; padding: 10px; }
+  .order-actions .order-x { margin-left: 0; }
+}
+.order-flags .neg { color: var(--red, #c8423b); }

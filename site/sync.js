@@ -17,7 +17,7 @@ const Sync = (() => {
   let timer = null;
 
   const localStamp = () => Number(store.get(STAMP_KEY)) || 0;
-  const payload = () => ({ owned: App.getOwned(), business: Business.getEntries(), dumplings: Dumplings.getData(), golf: Golf.getData(), gym: Gym.getData() });
+  const payload = () => ({ owned: App.getOwned(), business: Business.getEntries(), binderOrders: Business.getOrders(), dumplings: Dumplings.getData(), golf: Golf.getData(), gym: Gym.getData() });
   const shareLink = () => viewId && `${location.origin}${location.pathname}#view=${viewId}`;
 
   function newCode() {
@@ -35,6 +35,7 @@ const Sync = (() => {
 
   function apply(data, readOnly) {
     App.setOwned(data.owned || {}, readOnly);
+    if (data.binderOrders) Business.setOrders(data.binderOrders, readOnly);
     Business.setEntries(data.business || [], readOnly);
     if (data.golf) Golf.setData(data.golf, readOnly);
     if (data.dumplings) Dumplings.setData(data.dumplings, readOnly);
