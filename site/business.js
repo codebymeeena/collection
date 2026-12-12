@@ -554,7 +554,9 @@ const Business = (() => {
   // Queue position: `seq` starts from the order date (so it's "first come, first served") and ↑ / ↓ swap it.
   const seqFor = (created) => Date.parse(created + "T12:00:00") + (Date.now() % 100000) / 1000;
   const queue = () => orders.filter((o) => o.status === "queue").sort((a, b) => (a.seq ?? seqFor(a.created)) - (b.seq ?? seqFor(b.created)) || byAdded(a, b));
-  const ready = () => orders.filter((o) => o.status === "ready").sort((a, b) => (a.doneOn || "").localeCompare(b.doneOn || "") || byAdded(a, b));
+  // Waiting for pickup: soonest pickup date first, then ones without a date.
+  const ready = () => orders.filter((o) => o.status === "ready")
+    .sort((a, b) => (a.pickupOn || "9999").localeCompare(b.pickupOn || "9999") || (a.doneOn || "").localeCompare(b.doneOn || "") || byAdded(a, b));
   const collected = (o) => (o.status === "done" ? o.price : o.deposit);
   // Painting one at a time, in the order they came in: each starts when the one before is estimated done.
   function estimates() {
@@ -590,6 +592,14 @@ const Business = (() => {
         orderInfo(f);
       }
       if (e.target.name === "price" || e.target.name === "depositPaid") orderMoney(f, e.target.name === "price");
+    });
+    // Pickup date right on an order card.
+    box.addEventListener("change", (e) => {
+      if (readOnly || !e.target.matches(".order-pickup-input")) return;
+      const o = orders.find((x) => x.id === e.target.closest("[data-order]")?.dataset.order);
+      if (!o) return;
+      o.pickupOn = e.target.value;
+      save(); render();
     });
     box.addEventListener("input", (e) => {
       const f = e.target.form;
@@ -637,6 +647,7 @@ const Business = (() => {
         <label>How long it takes <select name="takes">${takeOpts}</select></label>
         <label>They want it by <input type="date" name="wantBy"></label>
       </div>
+      <label>Pickup date <span class="meta">(when they're coming to get it — add or change it any time)</span><input type="date" name="pickupOn"></label>
       <label>Order date <input type="date" name="created" required></label>
       <div class="row order-btns"><button class="primary">${o ? "Save order" : "Add to queue"}</button><button type="button" data-oact="close">Cancel</button></div>
     </form>`;
@@ -652,7 +663,7 @@ const Business = (() => {
       f.customer.value = o.customer || ""; f.via.value = o.via || ""; f.handle.value = o.handle || ""; f.art.value = o.art || "";
       fillBinder(f, o);
       f.price.value = o.price; f.deposit.value = o.deposit; f.dataset.depositTouched = "1";
-      f.depositPaid.checked = o.deposit > 0 || !o.price; f.takes.value = o.takes; f.wantBy.value = o.wantBy || "";
+      f.depositPaid.checked = o.deposit > 0 || !o.price; f.takes.value = o.takes; f.wantBy.value = o.wantBy || ""; f.pickupOn.value = o.pickupOn || "";
     }
     f.querySelector(".order-binder").hidden = f.from.value === OWN;
     orderInfo(f);
@@ -669,7 +680,7 @@ const Business = (() => {
       : { binderType: f.binderType.value, toploader: f.toploader.value === "yes" || undefined, brand: f.brand.value || undefined, color: f.color.value.trim() || undefined };
     const o = Object.assign(orderEditing || { id: "o" + Date.now().toString(36), status: "queue" }, {
       customer: f.customer.value.trim(), via: f.via.value, handle: f.handle.value.trim(), art: f.art.value.trim(),
-      from: buy ? v : "", own: v === OWN, ...binder, price, deposit, takes: f.takes.value, wantBy: f.wantBy.value, created: f.created.value,
+      from: buy ? v : "", own: v === OWN, ...binder, price, deposit, takes: f.takes.value, wantBy: f.wantBy.value, pickupOn: f.pickupOn.value, created: f.created.value,
     });
     if (!orderEditing || o.seq == null || orderEditing._created !== o.created) o.seq = seqFor(o.created);
     delete o._created;
@@ -736,6 +747,15 @@ const Business = (() => {
     const binder = o.own ? "their own binder" : binderLabel(o) || "binder";
     const due = o.wantBy ? daysFrom(o.wantBy) : null;
     const flags = [];
+    const pu = o.pickupOn ? daysFrom(o.pickupOn) : null;
+    if (o.status !== "done" && o.pickupOn) {
+      if (o.status === "ready") {
+        if (pu < 0) flags.push(`<b class="neg">📅 pickup was ${nice(o.pickupOn)} — ${-pu} day${pu === -1 ? "" : "s"} ago</b>`);
+        else if (pu <= 1) flags.push(`<b class="order-soon">📅 Pickup ${pu ? "tomorrow" : "today"}</b>`);
+      } else if (pu < 0) flags.push(`<b class="neg">📅 pickup date passed — not done yet</b>`);
+      else if (o.status === "queue" && est > o.pickupOn) flags.push(`<b class="neg">⚠ may not be done by pickup (${nice(o.pickupOn)})</b>`);
+      else if (pu <= 2) flags.push(`<b class="order-soon">📅 Pickup ${pu ? (pu === 1 ? "tomorrow" : "in 2 days") : "today"} — still to paint</b>`);
+    }
     if (o.status === "queue" && o.wantBy) {
       if (due < 0) flags.push(`<b class="neg">⏰ ${-due} day${due === -1 ? "" : "s"} past their date</b>`);
       else if (est > o.wantBy) flags.push(`<b class="neg">⚠ may not be ready by ${nice(o.wantBy)}</b>`);
@@ -759,6 +779,8 @@ const Business = (() => {
         <div class="meta">Added ${nice(o.created)} · takes ${takeLabel(o.takes).toLowerCase()}
           ${o.status === "queue" ? ` · est. done <b>${nice(est)}</b>` : o.status === "ready" ? ` · done ${nice(o.doneOn)}` : ` · picked up ${nice(o.pickedOn)}`}
           ${o.wantBy ? ` · wanted by <b>${nice(o.wantBy)}</b>` : ""}</div>
+        ${o.status === "done" ? "" : readOnly ? (o.pickupOn ? `<div class="meta">📅 Pickup ${nice(o.pickupOn)}</div>` : "")
+          : `<label class="order-pickup">📅 Pickup <input type="date" class="order-pickup-input" value="${esc(o.pickupOn || "")}" aria-label="Pickup date">${o.pickupOn ? "" : ` <span class="meta">not set</span>`}</label>`}
         ${flags.length ? `<div class="order-flags">${flags.join(" ")}</div>` : ""}
         <div class="order-actions">${btns}</div>
       </div></div>`;

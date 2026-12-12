@@ -43,7 +43,7 @@ tournament list yet, the cards that support them.
 
 At the top of the binder tab. **+ New custom order** takes the customer (name, where you messaged them,
 username), the custom art, the binder (pick one from your supplies, their own, or enter pockets / top loader /
-brand / colour), the full price, how long it takes and when they want it by. The **deposit** defaults to half the
+brand / colour), the full price, how long it takes, when they want it by and a **pickup date** (also editable right on the order card; waiting-for-pickup orders are sorted by it and flagged on the day, the day before, or when it's passed). The **deposit** defaults to half the
 price and is added to your sales straight away. Orders wait in the **queue** first-come-first-served (↑ / ↓ to
 reorder) with an estimated finish date and a warning if it may miss their date. **✓ Done** moves an order to
 **Waiting for pickup**; **🤝 Picked up & paid** adds the other half, so the sale becomes the full price.
