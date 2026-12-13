@@ -64,8 +64,10 @@ Like the binder tab, for wontons (`site/dumplings.js`).
 
 ## Golf Scramble tab
 
-Add golfers with a rank (1–5, 5 = strongest), an optional ⭐ top-player flag and an optional
-🔗 "same team as" partner. Pick a format:
+Add golfers with a rank (1–5, 5 = strongest), an optional ⭐ top-player flag, an optional
+💥 long-hitter flag, an optional driving distance (yards) and an optional 🔗 "same team as" partner.
+Long hitters are spread across teams like top players, and teams are evened out on their longest drive
+(what counts in a scramble) and average drive as well as rank; a missing distance is guessed from the rank. Pick a format:
 
 - **Teams**: choose how many teams (2–12).
 - **2v2 bays / 3v3 bays**: as many full teams of 2 / 3 as possible (leftover players make a team

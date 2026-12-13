@@ -1,10 +1,15 @@
-// Golf Scramble: add golfers with a rank (5 = strongest), an optional "top player" flag and
+// Golf Scramble: add golfers with a rank (5 = strongest), an optional "top player" flag, an optional
+// "long hitter" flag and driving distance, and
 // optional partners who must play together, then split them into balanced teams, or into
 // 2v2 / 3v3 games with two evenly matched teams per bay. Saved in this browser and synced with ☁ Sync.
 const Golf = (() => {
   const KEY = "golf-scramble-v1";
   const RANKS = { 1: "1 · 30+ handicap", 2: "2", 3: "3 · ~20 handicap", 4: "4", 5: "5 · 10 or less" };
   const MODES = { teams: "Teams", bay2: "2v2 bays", bay3: "3v3 bays" };
+  // Rough driving distance (yards) for a rank, used when a player's distance isn't filled in;
+  // long hitters without a distance get +30.
+  const DRIVE_BY_RANK = { 1: 170, 2: 190, 3: 210, 4: 230, 5: 250 };
+  const driveOf = (p) => p.drive || DRIVE_BY_RANK[p.rank] + (p.long ? 30 : 0);
   const GROUP_COLORS = ["#1c5fbf", "#7a2fa8", "#c8641e", "#0f8b8d", "#b0306a", "#5b6b12"];
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -80,6 +85,7 @@ const Golf = (() => {
     const biggest = Math.max(...sizes);
     const rank = (u) => u.reduce((s, p) => s + p.rank, 0);
     const tops = (u) => u.filter((p) => p.top).length;
+    const longs = (u) => u.filter((p) => p.long).length;
 
     const groups = new Map();
     let units = [];
@@ -98,6 +104,7 @@ const Golf = (() => {
     const size = (t) => t.reduce((s, u) => s + u.length, 0);
     const total = (t) => t.reduce((s, u) => s + rank(u), 0);
     const teamTops = (t) => t.reduce((s, u) => s + tops(u), 0);
+    const teamLongs = (t) => t.reduce((s, u) => s + longs(u), 0);
     function place(u) {
       const open = teams.map((t, i) => ({ i, room: sizes[i] - size(t) })).filter((x) => x.room >= u.length);
       if (!open.length) { // no team has room for the whole unit (rare): seat them one by one
@@ -107,17 +114,25 @@ const Golf = (() => {
       }
       const best = open.sort((a, b) =>
         (tops(u) ? teamTops(teams[a.i]) - teamTops(teams[b.i]) : 0) ||
+        (longs(u) ? teamLongs(teams[a.i]) - teamLongs(teams[b.i]) : 0) ||
         total(teams[a.i]) / sizes[a.i] - total(teams[b.i]) / sizes[b.i] ||
         b.room - a.room || Math.random() - 0.5)[0];
       teams[best.i].push(u);
     }
-    // Units with a top player first (to spread them), then partners (harder to fit), then strongest.
+    // Units with a top player first (to spread them), then long hitters, then partners (harder to fit), then strongest.
     shuffle(units)
-      .sort((a, b) => (tops(b) > 0) - (tops(a) > 0) || b.length - a.length || rank(b) / b.length - rank(a) / a.length)
+      .sort((a, b) => (tops(b) > 0) - (tops(a) > 0) || (longs(b) > 0) - (longs(a) > 0) || b.length - a.length || rank(b) / b.length - rank(a) / a.length)
       .forEach(place);
 
     const avg = (t) => total(t) / Math.max(size(t), 1);
-    const gap = (ids) => { const a = ids.map((i) => avg(teams[i])); return Math.max(...a) - Math.min(...a); };
+    // In a scramble everyone plays the best drive, so each team's longest drive matters most, then the average.
+    // 60 yards of difference counts about the same as 1 rank.
+    const members = (t) => t.flat();
+    const best = (t) => Math.max(...members(t).map(driveOf), 0);
+    const avgDrive = (t) => members(t).reduce((s, p) => s + driveOf(p), 0) / Math.max(size(t), 1);
+    const range = (vals) => Math.max(...vals) - Math.min(...vals);
+    const gap = (ids) => range(ids.map((i) => avg(teams[i]))) +
+      range(ids.map((i) => best(teams[i]))) / 60 + range(ids.map((i) => avgDrive(teams[i]))) / 120;
     // Teams: gap between the strongest and weakest team. Bays: the biggest gap inside any bay
     // (then the total, so every bay gets as even as it can).
     const all = teams.map((_, i) => i);
@@ -125,14 +140,15 @@ const Golf = (() => {
       ? () => { const g = bays.map(gap); return Math.max(...g) * 1000 + g.reduce((a, b) => a + b, 0) + gap(all) / 1000; }
       : () => gap(all);
     for (let round = 0; round < 200; round++) {
-      let best = spread(), swap = null;
+      let low = spread(), swap = null;
       for (let i = 0; i < count; i++) for (let j = i + 1; j < count; j++)
         for (let x = 0; x < teams[i].length; x++) for (let y = 0; y < teams[j].length; y++) {
           const u = teams[i][x], v = teams[j][y];
-          if (u.length !== v.length || tops(u) !== tops(v) || rank(u) === rank(v)) continue;
+          if (u.length !== v.length || tops(u) !== tops(v) || longs(u) !== longs(v) ||
+              rank(u) === rank(v) && u.reduce((a, p) => a + driveOf(p), 0) === v.reduce((a, p) => a + driveOf(p), 0)) continue;
           teams[i][x] = v; teams[j][y] = u;
           const s = spread();
-          if (s < best - 1e-9) { best = s; swap = [i, x, j, y]; }
+          if (s < low - 1e-9) { low = s; swap = [i, x, j, y]; }
           teams[i][x] = u; teams[j][y] = v;
         }
       // Bays: also try moving a whole team into another bay (swapping it with a same-size team).
@@ -140,7 +156,7 @@ const Golf = (() => {
         if (sizes[i] !== sizes[j] || bays.some((b) => b.includes(i) && b.includes(j))) continue;
         [teams[i], teams[j]] = [teams[j], teams[i]];
         const s = spread();
-        if (s < best - 1e-9) { best = s; swap = [i, null, j, null]; }
+        if (s < low - 1e-9) { low = s; swap = [i, null, j, null]; }
         [teams[i], teams[j]] = [teams[j], teams[i]];
       }
       if (!swap) break;
@@ -171,13 +187,17 @@ const Golf = (() => {
                 ${[5, 4, 3, 2, 1].map((r) => `<option value="${r}">${RANKS[r]}</option>`).join("")}
               </select></label>
               <label class="golf-partner">🔗 Same team as <select name="partner"></select></label>
-              <label class="golf-top"><input type="checkbox" name="top"> <span>⭐ Top player</span></label>
+              <label class="golf-drive">🏌️ Driving distance <span class="golf-yd"><input type="number" name="drive" min="50" max="450" step="5" inputmode="numeric" placeholder="optional"> yd</span></label>
+              <div class="golf-checks">
+                <label class="golf-top"><input type="checkbox" name="top"> <span>⭐ Top player</span></label>
+                <label class="golf-top"><input type="checkbox" name="long"> <span>💥 Long hitter</span></label>
+              </div>
               <div class="golf-form-actions">
                 <button class="primary" id="golfAdd">Add player</button>
                 <button type="button" id="golfCancel" hidden>Cancel</button>
               </div>
             </form>
-            <p class="meta">🔗 Partners always end up on the same team. ⭐ Top players are spread one per team. Both optional.</p>
+            <p class="meta">🔗 Partners always end up on the same team. ⭐ Top players and 💥 long hitters are spread across teams, and driving distances are evened out (the longest drive on each team most of all). All optional — without a distance, one is guessed from the rank.</p>
             <p class="sync-err" id="golfMsg"></p>
             <div id="golfList"></div>
           </section>
@@ -242,7 +262,9 @@ const Golf = (() => {
     const dupe = state.players.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
     if (dupe >= 0 && dupe !== editing) return msg(`${name} is already on the list.`);
     const old = editing != null ? state.players[editing] : null;
-    const player = { name, rank, top: f.top.checked };
+    const drive = Math.round(+f.drive.value) || 0;
+    if (drive && (drive < 50 || drive > 450)) return msg("Driving distance should be in yards (e.g. 230).");
+    const player = { name, rank, top: f.top.checked, ...(f.long.checked && { long: true }), ...(drive && { drive }) };
     const partner = f.partner.value;
     if (partner) {
       // Join the partner's group, or start a new one with them.
@@ -262,7 +284,7 @@ const Golf = (() => {
   function startEdit(i) {
     editing = i;
     const f = $("#golfForm"), p = state.players[i];
-    f.name.value = p.name; f.rank.value = p.rank; f.top.checked = p.top;
+    f.name.value = p.name; f.rank.value = p.rank; f.top.checked = p.top; f.long.checked = !!p.long; f.drive.value = p.drive || "";
     partnerOptions(p.name, mates(p)[0]?.name || "");
     $("#golfAdd").textContent = "Save changes";
     $("#golfCancel").hidden = false;
@@ -289,13 +311,19 @@ const Golf = (() => {
     const teams = buildTeams(state.players, sizes, warnings, bays);
     const tops = state.players.filter((p) => p.top).length;
     if (tops && tops < teams.length) warnings.push(`Only ${tops} top player${tops > 1 ? "s" : ""} for ${teams.length} teams — some teams won't have one.`);
+    const longs = state.players.filter((p) => p.long).length;
+    if (longs && longs < teams.length) warnings.push(`Only ${longs} long hitter${longs > 1 ? "s" : ""} for ${teams.length} teams — some teams won't have one.`);
     state.result = { mode: state.mode, teams, bays, warnings };
     msg("");
     save(); render();
   }
 
   const avgOf = (t) => t.reduce((s, p) => s + p.rank, 0) / t.length;
-  const line = (t) => t.map((p) => `${p.name}${p.top ? " ⭐" : ""} (${p.rank})`).join(", ");
+  const line = (t) => t.map((p) => `${p.name}${p.top ? " ⭐" : ""}${p.long ? " 💥" : ""} (${p.rank}${p.drive ? `, ${p.drive} yd` : ""})`).join(", ");
+  const longest = (t) => Math.max(...t.map(driveOf));
+  const avgDriveOf = (t) => t.reduce((s, p) => s + driveOf(p), 0) / t.length;
+  const guessed = (t) => t.some((p) => !p.drive);
+  const yd = (v, t) => `${guessed(t) ? "~" : ""}${Math.round(v)} yd`;
   function teamsText() {
     const r = state.result;
     if (!r) return "";
@@ -321,9 +349,10 @@ const Golf = (() => {
   function teamCard(t, title, labels) {
     return `<div class="golf-team">
         <div class="golf-team-head"><b>${title}</b>
-          <span class="meta">${t.length} players · avg ${avgOf(t).toFixed(1)}${t.some((p) => p.top) ? " · ⭐" : ""}</span></div>
+          <span class="meta">${t.length} players · avg ${avgOf(t).toFixed(1)}${t.some((p) => p.top) ? " · ⭐" : ""}${t.some((p) => p.long) ? ` · 💥${t.filter((p) => p.long).length > 1 ? "×" + t.filter((p) => p.long).length : ""}` : ""}</span></div>
+        <div class="meta golf-drive-line">🏌️ longest drive ${yd(longest(t), t.filter((p) => driveOf(p) === longest(t)))} · avg ${yd(avgDriveOf(t), t)}</div>
         <ol>${[...t].sort((a, b) => b.rank - a.rank || a.name.localeCompare(b.name)).map((p) => `<li>
-          <span class="golf-rank r${p.rank}">${p.rank}</span> ${esc(p.name)}${p.top ? " ⭐" : ""}${groupChip(p, labels)}</li>`).join("")}</ol>
+          <span class="golf-rank r${p.rank}">${p.rank}</span> ${esc(p.name)}${p.top ? " ⭐" : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}</li>`).join("")}</ol>
       </div>`;
   }
   function groupChip(p, labels) {
@@ -339,7 +368,7 @@ const Golf = (() => {
     const avg = P.length ? P.reduce((s, p) => s + p.rank, 0) / P.length : 0;
     const r = state.result;
     $("#golfStats").innerHTML = [
-      [P.length, "Players"], [tops, "⭐ Top players"], [Object.keys(labels).length, "🔗 Partner groups"],
+      [P.length, "Players"], [tops, "⭐ Top players"], [P.filter((p) => p.long).length, "💥 Long hitters"], [Object.keys(labels).length, "🔗 Partner groups"],
       [P.length ? avg.toFixed(1) : "—", "Average rank"], [r ? (r.bays ? `${r.bays.length} bays` : r.teams.length) : "—", r?.bays ? "Games" : "Teams made"],
     ].map(([v, l]) => `<div class="stat"><b>${v}</b><span>${l}</span></div>`).join("");
     if (editing == null) partnerOptions("", $("#golfForm").partner.value);
@@ -352,7 +381,7 @@ const Golf = (() => {
       <div class="golf-list">${P.map((p, i) => `
         <div class="golf-row" data-i="${i}">
           <span class="golf-rank r${p.rank}" title="Rank ${p.rank}">${p.rank}</span>
-          <span class="golf-name">${esc(p.name)}${p.top ? ' <span title="Top player">⭐</span>' : ""}${groupChip(p, labels)}</span>
+          <span class="golf-name">${esc(p.name)}${p.top ? ' <span title="Top player">⭐</span>' : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}</span>
           <button type="button" class="golf-edit">Edit</button>
           <button type="button" class="golf-del" aria-label="Remove ${esc(p.name)}">✕</button>
         </div>`).join("")}
@@ -369,16 +398,18 @@ const Golf = (() => {
     const avgs = r.teams.map(avgOf);
     if (!r.bays) {
       const spread = Math.max(...avgs) - Math.min(...avgs);
+      const drives = r.teams.map(longest), dgap = Math.max(...drives) - Math.min(...drives);
       $("#golfTeams").innerHTML = `
-        <p class="golf-balance ${spread <= 0.5 ? "pos" : "warn"}">${spread <= 0.5 ? "✓ Balanced" : "≈ Close"} — average ranks within ${spread.toFixed(1)} of each other.
+        <p class="golf-balance ${spread <= 0.5 ? "pos" : "warn"}">${spread <= 0.5 ? "✓ Balanced" : "≈ Close"} — average ranks within ${spread.toFixed(1)} of each other, longest drives within ${Math.round(dgap)} yd.
           Press Make teams again for a different mix.</p>
         <div class="golf-teams">${r.teams.map((t, i) => teamCard(t, `Team ${i + 1}`, labels)).join("")}</div>`;
       return;
     }
     const gaps = r.bays.map((ids) => { const a = ids.map((i) => avgs[i]); return Math.max(...a) - Math.min(...a); });
     const worst = Math.max(...gaps);
+    const dworst = Math.max(...r.bays.map((ids) => { const d = ids.map((i) => longest(r.teams[i])); return Math.max(...d) - Math.min(...d); }));
     $("#golfTeams").innerHTML = `
-      <p class="golf-balance ${worst <= 0.5 ? "pos" : "warn"}">${worst <= 0.5 ? "✓ Even games" : "≈ Close games"} — in every bay the teams' average ranks are within ${worst.toFixed(1)}.
+      <p class="golf-balance ${worst <= 0.5 ? "pos" : "warn"}">${worst <= 0.5 ? "✓ Even games" : "≈ Close games"} — in every bay the teams' average ranks are within ${worst.toFixed(1)} and longest drives within ${Math.round(dworst)} yd.
         Press Make teams again for a different mix.</p>
       <div class="golf-bays">${r.bays.map((ids, k) => `
         <div class="golf-bay">

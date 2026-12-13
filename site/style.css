@@ -629,3 +629,8 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
 .order-pickup { display: flex !important; flex-direction: row !important; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 14px; font-weight: 600; margin-top: 2px; }
 .order-pickup input { padding: 5px 8px !important; font-size: 15px !important; width: auto !important; flex: 0 1 auto; }
 .order-card.ready .order-pickup { color: var(--accent); }
+/* Golf: driving distance & long hitters */
+.golf-yd { display: flex; align-items: center; gap: 6px; color: var(--muted); }
+.golf-yd input { flex: 1; min-width: 0; }
+.golf-checks { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.golf-drive-line { font-size: 12px; margin: -2px 0 6px; }
