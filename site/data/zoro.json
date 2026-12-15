@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:52+00:00",
+ "updated": "2026-12-15T06:38+00:00",
  "cards": [
   {
    "productId": 712744,
@@ -30,9 +30,9 @@
    "id": "712744",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 11.17,
-   "tcgLow": 10.26,
-   "tcgMid": 13.75,
+   "tcgMarket": 11.1,
+   "tcgLow": 10.99,
+   "tcgMid": 13.48,
    "soldAnyFinish": false
   },
   {
@@ -63,10 +63,20 @@
    "sold": {
     "title": "Roronoa Zoro [Tournament Pack Vol. 3] EB02-019",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-tournament-pack-vol-3-eb02-019",
-    "ungraded": 0.27,
+    "ungraded": 0.26,
     "psa10": null,
     "volume": "2 sales per month",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 0.25,
+      "title": "Roronoa Zoro (Tournament Pack 2025 Vol. 3) #EB02-019 Near Mint English Tournament Pack Vol. 3"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.25,
+      "title": "Roronoa Zoro (Tournament Pack 2025 Vol. 3) #EB02-019 Near Mint English Tournament Pack Vol. 3"
+     },
      {
       "date": "2026-12-03",
       "price": 0.29,
@@ -106,16 +116,6 @@
       "date": "2026-11-19",
       "price": 0.3,
       "title": "Roronoa Zoro (Tournament Pack 2025 Vol. 3) #EB02-019 Near Mint English Tournament Pack Vol. 3"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.45,
-      "title": "Roronoa Zoro (Tournament Pack 2025 Vol. 3) #EB02-019 Near Mint English Tournament Pack Vol. 3"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.2,
-      "title": "Roronoa Zoro (Tournament Pack 2025 Vol. 3) #EB02-019 Near Mint English Tournament Pack Vol. 3"
      }
     ]
    },
@@ -123,8 +123,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 0.27,
-   "tcgLow": 0.15,
-   "tcgMid": 0.35,
+   "tcgLow": 0.14,
+   "tcgMid": 0.33,
    "soldAnyFinish": false
   },
   {
@@ -156,9 +156,9 @@
    "id": "641203",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.37,
-   "tcgLow": 14.0,
-   "tcgMid": 21.99,
+   "tcgMarket": 15.34,
+   "tcgLow": 11.75,
+   "tcgMid": 20.67,
    "soldAnyFinish": false
   },
   {
@@ -190,9 +190,9 @@
    "id": "485262",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 67.96,
+   "tcgMarket": 68.55,
    "tcgLow": 65.0,
-   "tcgMid": 124.99,
+   "tcgMid": 91.55,
    "soldAnyFinish": false
   },
   {
@@ -257,17 +257,17 @@
    "sold": {
     "title": "Roronoa Zoro [Ultra Deck: The Three Captains] OP01-025",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-ultra-deck-the-three-captains-op01-025",
-    "ungraded": 3.29,
-    "psa10": 68.44,
+    "ungraded": 4.09,
+    "psa10": 73.92,
     "volume": "1 sale per month",
     "recentSales": []
    },
    "id": "527620",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.33,
-   "tcgLow": 1.0,
-   "tcgMid": 1.93,
+   "tcgMarket": 1.13,
+   "tcgLow": 0.75,
+   "tcgMid": 1.79,
    "soldAnyFinish": false
   },
   {
@@ -298,8 +298,8 @@
    "sold": {
     "title": "Roronoa Zoro [1st Anniversary] OP01-025",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-1st-anniversary-op01-025",
-    "ungraded": 369.75,
-    "psa10": 743.96,
+    "ungraded": 362.12,
+    "psa10": 705.6,
     "volume": "2 sales per week",
     "recentSales": [
      {
@@ -358,8 +358,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 421.12,
-   "tcgLow": 280.0,
-   "tcgMid": 394.47,
+   "tcgLow": 275.0,
+   "tcgMid": 368.95,
    "soldAnyFinish": false
   },
   {
@@ -391,9 +391,9 @@
    "id": "544622",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 13.65,
-   "tcgLow": 10.65,
-   "tcgMid": 16.68,
+   "tcgMarket": 13.03,
+   "tcgLow": 7.5,
+   "tcgMid": 17.08,
    "soldAnyFinish": false
   },
   {
@@ -426,7 +426,7 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 63.78,
-   "tcgLow": 71.25,
+   "tcgLow": 72.83,
    "tcgMid": 85.0,
    "soldAnyFinish": false
   },
@@ -466,9 +466,9 @@
    "id": "649618",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 189.91,
-   "tcgLow": 87.0,
-   "tcgMid": 157.5,
+   "tcgMarket": 183.39,
+   "tcgLow": 89.12,
+   "tcgMid": 157.99,
    "soldAnyFinish": false
   },
   {
@@ -599,9 +599,9 @@
    "id": "617591",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 137.75,
-   "tcgLow": 110.19,
-   "tcgMid": 138.0,
+   "tcgMarket": 132.61,
+   "tcgLow": 109.28,
+   "tcgMid": 135.05,
    "soldAnyFinish": false
   },
   {
@@ -632,10 +632,15 @@
    "sold": {
     "title": "Roronoa Zoro [One Piece Day Dallas] OP07-113",
     "url": "https://www.pricecharting.com/game/one-piece-500-years-in-the-future/roronoa-zoro-one-piece-day-dallas-op07-113",
-    "ungraded": 290.71,
-    "psa10": 567.5,
+    "ungraded": 276.5,
+    "psa10": 521.43,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 256.29,
+      "title": "Roronoa Zoro (One Piece Day Dallas 2025) #OP07-113 Near Mint English One Piece Day Dallas"
+     },
      {
       "date": "2026-12-05",
       "price": 256.3,
@@ -680,19 +685,14 @@
       "date": "2026-10-16",
       "price": 369.99,
       "title": "Roronoa Zoro (One Piece Day Dallas 2025) with Photo #OP07-113 Near Mint English One Piece Day Dallas"
-     },
-     {
-      "date": "2026-10-10",
-      "price": 360.0,
-      "title": "Roronoa Zoro (One Piece Day Dallas 2025) #OP07-113 Near Mint English One Piece Day Dallas"
      }
     ]
    },
    "id": "620096",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 410.37,
-   "tcgLow": 256.29,
+   "tcgMarket": 390.84,
+   "tcgLow": 210.0,
    "tcgMid": 324.8,
    "soldAnyFinish": false
   },
@@ -725,9 +725,29 @@
     "title": "Roronoa Zoro [Illustration Box Vol. 3] OP07-113",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-illustration-box-vol-3-op07-113",
     "ungraded": 1.05,
-    "psa10": 34.0,
+    "psa10": 34.32,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 1.04,
+      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 1.04,
+      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 1.05,
+      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 1.08,
+      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
+     },
      {
       "date": "2026-12-02",
       "price": 0.84,
@@ -757,35 +777,15 @@
       "date": "2026-11-12",
       "price": 1.5,
       "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
-     },
-     {
-      "date": "2026-11-11",
-      "price": 0.99,
-      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
-     },
-     {
-      "date": "2026-11-07",
-      "price": 1.0,
-      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
-     },
-     {
-      "date": "2026-11-06",
-      "price": 0.99,
-      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
-     },
-     {
-      "date": "2026-11-05",
-      "price": 0.95,
-      "title": "Roronoa Zoro (Illustration Box Vol.3) #OP07-113 Near Mint English Illustration Box Vol. 3"
      }
     ]
    },
    "id": "650704",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.09,
-   "tcgLow": 0.97,
-   "tcgMid": 2.48,
+   "tcgMarket": 1.14,
+   "tcgLow": 0.95,
+   "tcgMid": 2.37,
    "soldAnyFinish": false
   },
   {
@@ -816,7 +816,7 @@
    "sold": {
     "title": "Roronoa Zoro [Regionals 26-27 Finalist] OP07-113",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-regionals-26-27-finalist-op07-113",
-    "ungraded": 436.05,
+    "ungraded": 437.06,
     "psa10": 873.69,
     "volume": "1 sale per week",
     "recentSales": [
@@ -875,9 +875,9 @@
    "id": "683982",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 469.44,
-   "tcgLow": 278.69,
-   "tcgMid": 360.0,
+   "tcgMarket": 467.81,
+   "tcgLow": 273.67,
+   "tcgMid": 394.99,
    "soldAnyFinish": false
   },
   {
@@ -909,9 +909,9 @@
    "id": "686285",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 28.27,
-   "tcgLow": 23.9,
-   "tcgMid": 28.66,
+   "tcgMarket": 27.15,
+   "tcgLow": 24.0,
+   "tcgMid": 28.1,
    "soldAnyFinish": false
   },
   {
@@ -1017,10 +1017,40 @@
    "sold": {
     "title": "Roronoa Zoro [Welcome Pack Vol. 2] OP09-076",
     "url": "https://www.pricecharting.com/game/one-piece-emperors-in-the-new-world/roronoa-zoro-welcome-pack-vol-2-op09-076",
-    "ungraded": 5.55,
-    "psa10": 69.42,
+    "ungraded": 5.49,
+    "psa10": 68.85,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 4.99,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 3.25,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 4.99,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 4.92,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 5.67,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 4.92,
+      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
+     },
      {
       "date": "2026-12-03",
       "price": 5.55,
@@ -1040,45 +1070,15 @@
       "date": "2026-11-27",
       "price": 4.99,
       "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 5.5,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 5.67,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 5.32,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 6.66,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 4.99,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 4.76,
-      "title": "Roronoa Zoro (Welcome Pack Vol. 2) #OP09-076 Near Mint English Welcome Pack Vol. 2"
      }
     ]
    },
    "id": "652239",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 4.99,
-   "tcgLow": 4.0,
-   "tcgMid": 5.67,
+   "tcgMarket": 4.73,
+   "tcgLow": 3.3,
+   "tcgMid": 5.34,
    "soldAnyFinish": false
   },
   {
@@ -1110,9 +1110,9 @@
    "id": "641240",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 11.46,
-   "tcgLow": 6.97,
-   "tcgMid": 12.97,
+   "tcgMarket": 10.98,
+   "tcgLow": 7.49,
+   "tcgMid": 13.99,
    "soldAnyFinish": false
   },
   {
@@ -1143,10 +1143,20 @@
    "sold": {
     "title": "Roronoa Zoro [Set Sail Event] OP10-113",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-set-sail-event-op10-113",
-    "ungraded": 17.57,
-    "psa10": 86.0,
+    "ungraded": 13.07,
+    "psa10": 109.97,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 12.79,
+      "title": "Roronoa Zoro (Learn Together Deck Set - Set Sail Event) #OP10-113 Near Mint English Set Sail Event"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 10.1,
+      "title": "Roronoa Zoro (Learn Together Deck Set - Set Sail Event) #OP10-113 Near Mint English Set Sail Event"
+     },
      {
       "date": "2026-12-05",
       "price": 16.99,
@@ -1186,25 +1196,15 @@
       "date": "2026-11-21",
       "price": 16.98,
       "title": "Roronoa Zoro (Learn Together Deck Set - Set Sail Event) #OP10-113 Near Mint English Set Sail Event"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 18.98,
-      "title": "Roronoa Zoro (Learn Together Deck Set - Set Sail Event) #OP10-113 Near Mint English Set Sail Event"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 18.97,
-      "title": "Roronoa Zoro (Learn Together Deck Set - Set Sail Event) #OP10-113 Near Mint English Set Sail Event"
      }
     ]
    },
    "id": "656609",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 14.24,
-   "tcgLow": 10.0,
-   "tcgMid": 20.0,
+   "tcgMarket": 13.44,
+   "tcgLow": 9.0,
+   "tcgMid": 18.16,
    "soldAnyFinish": false
   },
   {
@@ -1276,17 +1276,17 @@
    "sold": {
     "title": "Roronoa Zoro [Playmat Limited Edition] OP12-020",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/roronoa-zoro-playmat-limited-edition-op12-020",
-    "ungraded": 355.55,
-    "psa10": 504.75,
+    "ungraded": 320.96,
+    "psa10": 400.0,
     "volume": "1 sale per week",
     "recentSales": []
    },
    "id": "657221",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 382.6,
+   "tcgMarket": 357.53,
    "tcgLow": 348.51,
-   "tcgMid": 380.0,
+   "tcgMid": 380.99,
    "soldAnyFinish": false
   },
   {
@@ -1317,10 +1317,20 @@
    "sold": {
     "title": "Roronoa Zoro [Best Selection] OP13-037",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-best-selection-op13-037",
-    "ungraded": 15.02,
+    "ungraded": 14.03,
     "psa10": 77.0,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-08",
+      "price": 12.49,
+      "title": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-) #OP13-037 Near Mint English Best Selection"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 13.9,
+      "title": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-) #OP13-037 Near Mint English Best Selection"
+     },
      {
       "date": "2026-12-03",
       "price": 13.48,
@@ -1360,25 +1370,15 @@
       "date": "2026-11-24",
       "price": 13.97,
       "title": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-) #OP13-037 Near Mint English Best Selection"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 13.98,
-      "title": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-) #OP13-037 Near Mint English Best Selection"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 14.73,
-      "title": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-) #OP13-037 Near Mint English Best Selection"
      }
     ]
    },
    "id": "694877",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 13.71,
-   "tcgLow": 12.37,
-   "tcgMid": 15.72,
+   "tcgMarket": 13.57,
+   "tcgLow": 11.21,
+   "tcgMid": 15.11,
    "soldAnyFinish": false
   },
   {
@@ -1412,7 +1412,7 @@
    "finish": "Foil",
    "tcgMarket": null,
    "tcgLow": 1600.0,
-   "tcgMid": 2299.5,
+   "tcgMid": 2199.49,
    "soldAnyFinish": false
   },
   {
@@ -1445,8 +1445,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 33.18,
-   "tcgLow": 23.01,
-   "tcgMid": 36.66,
+   "tcgLow": 19.99,
+   "tcgMid": 34.99,
    "soldAnyFinish": false
   },
   {
@@ -1478,9 +1478,9 @@
    "id": "579985",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 62.75,
-   "tcgLow": 52.99,
-   "tcgMid": 89.46,
+   "tcgMarket": 61.91,
+   "tcgLow": 62.62,
+   "tcgMid": 87.45,
    "soldAnyFinish": false
   },
   {
@@ -1546,9 +1546,9 @@
    "id": "537438",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.64,
-   "tcgLow": 1.96,
-   "tcgMid": 3.43,
+   "tcgMarket": 2.46,
+   "tcgLow": 1.0,
+   "tcgMid": 3.38,
    "soldAnyFinish": false
   },
   {
@@ -1580,9 +1580,9 @@
    "id": "537439",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 396.71,
-   "tcgLow": 150.0,
-   "tcgMid": 284.93,
+   "tcgMarket": 383.59,
+   "tcgLow": 153.0,
+   "tcgMid": 284.94,
    "soldAnyFinish": false
   },
   {
@@ -1615,8 +1615,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 7.88,
-   "tcgLow": 4.0,
-   "tcgMid": 7.88,
+   "tcgLow": 3.0,
+   "tcgMid": 7.54,
    "soldAnyFinish": false
   },
   {
@@ -1649,8 +1649,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 157.88,
-   "tcgLow": 95.36,
-   "tcgMid": 108.45,
+   "tcgLow": 94.89,
+   "tcgMid": 99.65,
    "soldAnyFinish": false
   },
   {
@@ -1681,10 +1681,30 @@
    "sold": {
     "title": "Roronoa Zoro [Sealed Battle Kit] P-056",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-sealed-battle-kit-p-056",
-    "ungraded": 5.25,
+    "ungraded": 4.9,
     "psa10": 21.5,
     "volume": "1 sale per month",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 3.95,
+      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 3.95,
+      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 3.95,
+      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 3.98,
+      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
+     },
      {
       "date": "2026-11-30",
       "price": 6.5,
@@ -1714,33 +1734,13 @@
       "date": "2026-10-22",
       "price": 5.91,
       "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
-     },
-     {
-      "date": "2026-10-21",
-      "price": 6.74,
-      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
-     },
-     {
-      "date": "2026-10-18",
-      "price": 4.99,
-      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
-     },
-     {
-      "date": "2026-10-15",
-      "price": 3.99,
-      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
-     },
-     {
-      "date": "2026-10-06",
-      "price": 4.99,
-      "title": "Roronoa Zoro (Sealed Battle Kit Vol. 1) #P-056 Near Mint English Sealed Battle Kit"
      }
     ]
    },
    "id": "518703",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 5.72,
+   "tcgMarket": 5.48,
    "tcgLow": 3.95,
    "tcgMid": 6.02,
    "soldAnyFinish": false
@@ -1774,9 +1774,9 @@
    "id": "546718",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.11,
-   "tcgLow": 10.5,
-   "tcgMid": 14.33,
+   "tcgMarket": 11.88,
+   "tcgLow": 7.0,
+   "tcgMid": 14.11,
    "soldAnyFinish": false
   },
   {
@@ -1807,10 +1807,30 @@
    "sold": {
     "title": "Roronoa Zoro P-114",
     "url": "https://www.pricecharting.com/game/one-piece-promo/roronoa-zoro-p-114",
-    "ungraded": 74.49,
-    "psa10": 150.0,
+    "ungraded": 72.73,
+    "psa10": 128.51,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 71.97,
+      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 72.96,
+      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 71.97,
+      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 71.96,
+      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
+     },
      {
       "date": "2026-11-29",
       "price": 74.4,
@@ -1840,35 +1860,15 @@
       "date": "2026-11-14",
       "price": 75.99,
       "title": "Roronoa Zoro (114) #P-114 Near Mint English"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 75.7,
-      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
-     },
-     {
-      "date": "2026-11-05",
-      "price": 76.75,
-      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
-     },
-     {
-      "date": "2026-10-31",
-      "price": 111.37,
-      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
-     },
-     {
-      "date": "2026-10-30",
-      "price": 75.99,
-      "title": "Roronoa Zoro (114) #P-114 Near Mint English"
      }
     ]
    },
    "id": "683972",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 80.31,
-   "tcgLow": 71.97,
-   "tcgMid": 90.77,
+   "tcgMarket": 79.27,
+   "tcgLow": 73.69,
+   "tcgMid": 102.97,
    "soldAnyFinish": false
   },
   {
@@ -1900,9 +1900,9 @@
    "id": "690670",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 15.86,
-   "tcgLow": 14.99,
-   "tcgMid": 17.74,
+   "tcgMarket": 13.57,
+   "tcgLow": 8.3,
+   "tcgMid": 13.55,
    "soldAnyFinish": false
   },
   {
@@ -1934,9 +1934,9 @@
    "id": "693119",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.24,
-   "tcgLow": 0.97,
-   "tcgMid": 2.52,
+   "tcgMarket": 1.09,
+   "tcgLow": 0.75,
+   "tcgMid": 2.5,
    "soldAnyFinish": false
   },
   {
@@ -1968,8 +1968,8 @@
    "id": "707252",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 25.52,
-   "tcgLow": 20.5,
+   "tcgMarket": 25.13,
+   "tcgLow": 23.91,
    "tcgMid": 29.99,
    "soldAnyFinish": false
   },
@@ -2002,9 +2002,9 @@
    "id": "419388",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 65.12,
-   "tcgLow": 39.98,
-   "tcgMid": 62.43,
+   "tcgMarket": 54.22,
+   "tcgLow": 39.16,
+   "tcgMid": 58.68,
    "soldAnyFinish": false
   },
   {
@@ -2035,7 +2035,7 @@
    "sold": {
     "title": "Roronoa Zoro [Treasure Cup] ST01-013",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-1-straw-hat-crew/roronoa-zoro-treasure-cup-st01-013",
-    "ungraded": 1814.99,
+    "ungraded": 1814.54,
     "psa10": 3225.0,
     "volume": "4 sales per year",
     "recentSales": [
@@ -2061,7 +2061,7 @@
    "finish": "Foil",
    "tcgMarket": null,
    "tcgLow": 1199.95,
-   "tcgMid": 1912.5,
+   "tcgMid": 1897.5,
    "soldAnyFinish": false
   },
   {
@@ -2161,9 +2161,9 @@
    "id": "504480",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.2,
-   "tcgLow": 15.99,
-   "tcgMid": 21.8,
+   "tcgMarket": 16.62,
+   "tcgLow": 14.5,
+   "tcgMid": 18.49,
    "soldAnyFinish": false
   },
   {
@@ -2194,10 +2194,20 @@
    "sold": {
     "title": "Roronoa Zoro [Gift Collection] ST01-013",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-1-straw-hat-crew/roronoa-zoro-gift-collection-st01-013",
-    "ungraded": 20.55,
+    "ungraded": 19.84,
     "psa10": 106.4,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 19.26,
+      "title": "Roronoa Zoro (Gift Collection 2023) #ST01-013 Near Mint English Gift Collection"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 20.15,
+      "title": "Roronoa Zoro (Gift Collection 2023) #ST01-013 Near Mint English Gift Collection"
+     },
      {
       "date": "2026-12-07",
       "price": 19.78,
@@ -2237,25 +2247,15 @@
       "date": "2026-11-18",
       "price": 23.3,
       "title": "Roronoa Zoro (Gift Collection 2023) #ST01-013 Near Mint English Gift Collection"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 23.3,
-      "title": "Roronoa Zoro (Gift Collection 2023) #ST01-013 Near Mint English Gift Collection"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 23.29,
-      "title": "Roronoa Zoro (Gift Collection 2023) #ST01-013 Near Mint English Gift Collection"
      }
     ]
    },
    "id": "523812",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 19.79,
-   "tcgLow": 14.99,
-   "tcgMid": 25.62,
+   "tcgMarket": 19.38,
+   "tcgLow": 17.5,
+   "tcgMid": 24.99,
    "soldAnyFinish": false
   },
   {
@@ -2429,10 +2429,25 @@
    "sold": {
     "title": "Roronoa Zoro OP01-001",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-op01-001",
-    "ungraded": 2.01,
+    "ungraded": 1.97,
     "psa10": 181.09,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 1.37,
+      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 1.35,
+      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 1.4,
+      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
+     },
      {
       "date": "2026-12-07",
       "price": 1.43,
@@ -2467,29 +2482,14 @@
       "date": "2026-11-25",
       "price": 1.48,
       "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 2.22,
-      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 1.7,
-      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 1.75,
-      "title": "Roronoa Zoro (001) #OP01-001 Near Mint English"
      }
     ]
    },
    "id": "454512",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.64,
-   "tcgLow": 1.0,
+   "tcgMarket": 1.48,
+   "tcgLow": 1.31,
    "tcgMid": 2.5,
    "soldAnyFinish": false
   },
@@ -2521,10 +2521,15 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP01-001",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-001",
-    "ungraded": 403.92,
+    "ungraded": 432.26,
     "psa10": 905.99,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 477.99,
+      "title": "Roronoa Zoro (001) (Parallel) #OP01-001 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-11-28",
       "price": 484.99,
@@ -2569,20 +2574,15 @@
       "date": "2026-08-10",
       "price": 780.0,
       "title": "Roronoa Zoro (001) (Parallel) #OP01-001 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-08-09",
-      "price": 780.0,
-      "title": "Roronoa Zoro (001) (Parallel) #OP01-001 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "454513",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 656.86,
+   "tcgMarket": 644.09,
    "tcgLow": 400.0,
-   "tcgMid": 587.49,
+   "tcgMid": 494.99,
    "soldAnyFinish": false
   },
   {
@@ -2613,7 +2613,7 @@
    "sold": {
     "title": "Roronoa Zoro OP01-025",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-op01-025",
-    "ungraded": 3.75,
+    "ungraded": 3.99,
     "psa10": 88.52,
     "volume": "1 sale per week",
     "recentSales": [
@@ -2632,9 +2632,9 @@
    "id": "453510",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.43,
-   "tcgLow": 1.8,
-   "tcgMid": 3.58,
+   "tcgMarket": 2.57,
+   "tcgLow": 1.75,
+   "tcgMid": 3.54,
    "soldAnyFinish": false
   },
   {
@@ -2665,10 +2665,15 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP01-025",
     "url": "https://www.pricecharting.com/game/one-piece-romance-dawn/roronoa-zoro-alternate-art-op01-025",
-    "ungraded": 229.34,
-    "psa10": 546.38,
+    "ungraded": 209.49,
+    "psa10": 525.6,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 189.0,
+      "title": "Roronoa Zoro (025) (Parallel) #OP01-025 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-04",
       "price": 209.99,
@@ -2713,20 +2718,15 @@
       "date": "2026-10-03",
       "price": 224.64,
       "title": "Roronoa Zoro (025) (Parallel) #OP01-025 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-10-02",
-      "price": 233.89,
-      "title": "Roronoa Zoro (025) (Parallel) #OP01-025 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "453511",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 223.07,
-   "tcgLow": 179.0,
-   "tcgMid": 232.6,
+   "tcgMarket": 220.07,
+   "tcgLow": 178.0,
+   "tcgMid": 230.48,
    "soldAnyFinish": false
   },
   {
@@ -2765,9 +2765,9 @@
    "id": "288242",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.12,
+   "tcgMarket": 1.03,
    "tcgLow": 0.75,
-   "tcgMid": 1.76,
+   "tcgMid": 1.62,
    "soldAnyFinish": false
   },
   {
@@ -2799,9 +2799,9 @@
    "id": "486670",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 71.74,
-   "tcgLow": 60.0,
-   "tcgMid": 85.0,
+   "tcgMarket": 68.6,
+   "tcgLow": 39.98,
+   "tcgMid": 84.99,
    "soldAnyFinish": false
   },
   {
@@ -2832,10 +2832,45 @@
    "sold": {
     "title": "Roronoa Zoro OP02-043",
     "url": "https://www.pricecharting.com/game/one-piece-paramount-war/roronoa-zoro-op02-043",
-    "ungraded": 0.16,
+    "ungraded": 0.12,
     "psa10": 21.99,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.14,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.02,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.2,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.13,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.02,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.07,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.1,
+      "title": "Roronoa Zoro #OP02-043 Near Mint English"
+     },
      {
       "date": "2026-12-01",
       "price": 0.16,
@@ -2850,48 +2885,13 @@
       "date": "2026-11-28",
       "price": 0.02,
       "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-27",
-      "price": 0.02,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-26",
-      "price": 0.39,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-25",
-      "price": 0.39,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.1,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 0.25,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.16,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.15,
-      "title": "Roronoa Zoro #OP02-043 Near Mint English"
      }
     ]
    },
    "id": "486371",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.13,
+   "tcgMarket": 0.11,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -2924,10 +2924,40 @@
    "sold": {
     "title": "Roronoa Zoro OP04-015",
     "url": "https://www.pricecharting.com/game/one-piece-kingdoms-of-intrigue/roronoa-zoro-op04-015",
-    "ungraded": 0.26,
+    "ungraded": 0.5,
     "psa10": 27.25,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.2,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.3,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.21,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.69,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.25,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.07,
+      "title": "Roronoa Zoro #OP04-015 Near Mint English"
+     },
      {
       "date": "2026-12-02",
       "price": 0.25,
@@ -2947,36 +2977,6 @@
       "date": "2026-11-27",
       "price": 0.25,
       "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.35,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.24,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.4,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.6,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 0.24,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.3,
-      "title": "Roronoa Zoro #OP04-015 Near Mint English"
      }
     ]
    },
@@ -2985,7 +2985,7 @@
    "finish": "Foil",
    "tcgMarket": 0.23,
    "tcgLow": 0.05,
-   "tcgMid": 0.27,
+   "tcgMid": 0.26,
    "soldAnyFinish": false
   },
   {
@@ -3016,10 +3016,30 @@
    "sold": {
     "title": "Zoro-Juurou [Alternate Art] OP05-067",
     "url": "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/zoro-juurou-alternate-art-op05-067",
-    "ungraded": 22.33,
-    "psa10": 91.0,
+    "ungraded": 18.35,
+    "psa10": 91.22,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 18.0,
+      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 17.9,
+      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 15.0,
+      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 18.0,
+      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-06",
       "price": 16.5,
@@ -3049,35 +3069,15 @@
       "date": "2026-11-21",
       "price": 37.96,
       "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 20.13,
-      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 20.5,
-      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 21.16,
-      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 21.9,
-      "title": "Zoro-Juurou (Alternate Art) #OP05-067 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "527665",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.72,
-   "tcgLow": 16.0,
-   "tcgMid": 22.56,
+   "tcgMarket": 18.37,
+   "tcgLow": 16.5,
+   "tcgMid": 22.16,
    "soldAnyFinish": false
   },
   {
@@ -3108,10 +3108,15 @@
    "sold": {
     "title": "Zoro-Juurou OP05-067",
     "url": "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/zoro-juurou-op05-067",
-    "ungraded": 0.42,
-    "psa10": 431.82,
-    "volume": "3 sales per week",
+    "ungraded": 0.45,
+    "psa10": 436.28,
+    "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 0.4,
+      "title": "Zoro-Juurou #OP05-067 Near Mint English"
+     },
      {
       "date": "2026-12-07",
       "price": 0.53,
@@ -3156,11 +3161,6 @@
       "date": "2026-11-20",
       "price": 0.38,
       "title": "Zoro-Juurou #OP05-067 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.75,
-      "title": "Zoro-Juurou #OP05-067 Near Mint English"
      }
     ]
    },
@@ -3201,9 +3201,9 @@
    "id": "542683",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.24,
+   "tcgMarket": 4.14,
    "tcgLow": 3.0,
-   "tcgMid": 5.22,
+   "tcgMid": 5.24,
    "soldAnyFinish": false
   },
   {
@@ -3234,10 +3234,20 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP06-118",
     "url": "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-op06-118",
-    "ungraded": 74.43,
-    "psa10": 250.05,
+    "ungraded": 67.0,
+    "psa10": 230.25,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 59.98,
+      "title": "Roronoa Zoro (Alternate Art) #OP06-118 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 69.74,
+      "title": "Roronoa Zoro (Alternate Art) #OP06-118 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-06",
       "price": 61.61,
@@ -3277,25 +3287,15 @@
       "date": "2026-11-23",
       "price": 86.99,
       "title": "Roronoa Zoro (Alternate Art) #OP06-118 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 75.99,
-      "title": "Roronoa Zoro (Alternate Art) #OP06-118 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 49.89,
-      "title": "*Chinese* MINT Roronoa Zoro - Honest Ratings, Quality Cards :) #OP06-118 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "541659",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 68.17,
-   "tcgLow": 59.0,
-   "tcgMid": 80.0,
+   "tcgMarket": 62.66,
+   "tcgLow": 57.38,
+   "tcgMid": 77.22,
    "soldAnyFinish": false
   },
   {
@@ -3326,8 +3326,8 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art Manga] OP06-118",
     "url": "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-alternate-art-manga-op06-118",
-    "ungraded": 2500.0,
-    "psa10": 3924.56,
+    "ungraded": 2338.0,
+    "psa10": 3900.0,
     "volume": "1 sale per week",
     "recentSales": [
      {
@@ -3386,7 +3386,7 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 2500.0,
-   "tcgLow": 1500.0,
+   "tcgLow": 2145.95,
    "tcgMid": 2999.69,
    "soldAnyFinish": false
   },
@@ -3418,10 +3418,25 @@
    "sold": {
     "title": "Roronoa Zoro OP06-118",
     "url": "https://www.pricecharting.com/game/one-piece-wings-of-the-captain/roronoa-zoro-op06-118",
-    "ungraded": 5.59,
-    "psa10": 60.61,
+    "ungraded": 5.16,
+    "psa10": 70.5,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 5.0,
+      "title": "Roronoa Zoro #OP06-118 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 4.9,
+      "title": "Roronoa Zoro #OP06-118 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 4.9,
+      "title": "Roronoa Zoro #OP06-118 Near Mint English"
+     },
      {
       "date": "2026-12-06",
       "price": 5.2,
@@ -3456,30 +3471,15 @@
       "date": "2026-11-21",
       "price": 5.3,
       "title": "Roronoa Zoro #OP06-118 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 5.3,
-      "title": "Roronoa Zoro #OP06-118 Near Mint English"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 4.99,
-      "title": "Roronoa Zoro #OP06-118 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 4.95,
-      "title": "Roronoa Zoro #OP06-118 Near Mint English"
      }
     ]
    },
    "id": "541661",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.92,
-   "tcgLow": 3.66,
-   "tcgMid": 7.55,
+   "tcgMarket": 4.54,
+   "tcgLow": 0.45,
+   "tcgMid": 7.22,
    "soldAnyFinish": false
   },
   {
@@ -3518,9 +3518,9 @@
    "id": "539151",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 7.33,
+   "tcgMarket": 7.04,
    "tcgLow": 6.32,
-   "tcgMid": 9.18,
+   "tcgMid": 9.3,
    "soldAnyFinish": false
   },
   {
@@ -3551,8 +3551,8 @@
    "sold": {
     "title": "Roronoa Zoro ST12-008",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-12/roronoa-zoro-st12-008",
-    "ungraded": 2.2,
-    "psa10": 3755.38,
+    "ungraded": 2.15,
+    "psa10": 30.0,
     "volume": "1 sale per month",
     "recentSales": [
      {
@@ -3575,9 +3575,9 @@
    "id": "539152",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.88,
+   "tcgMarket": 0.86,
    "tcgLow": 0.5,
-   "tcgMid": 0.9,
+   "tcgMid": 0.89,
    "soldAnyFinish": false
   },
   {
@@ -3609,9 +3609,9 @@
    "id": "552108",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 21.51,
+   "tcgMarket": 21.73,
    "tcgLow": 15.0,
-   "tcgMid": 24.45,
+   "tcgMid": 24.2,
    "soldAnyFinish": false
   },
   {
@@ -3643,9 +3643,9 @@
    "id": "552129",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 27.09,
+   "tcgMarket": 27.77,
    "tcgLow": 19.01,
-   "tcgMid": 27.31,
+   "tcgMid": 24.68,
    "soldAnyFinish": false
   },
   {
@@ -3676,7 +3676,7 @@
    "sold": {
     "title": "Roronoa Zoro OP07-034",
     "url": "https://www.pricecharting.com/game/one-piece-500-years-in-the-future/roronoa-zoro-op07-034",
-    "ungraded": 1.15,
+    "ungraded": 1.17,
     "psa10": 70.0,
     "volume": "1 sale per month",
     "recentSales": []
@@ -3717,10 +3717,30 @@
    "sold": {
     "title": "Roronoa Zoro OP07-113",
     "url": "https://www.pricecharting.com/game/one-piece-500-years-in-the-future/roronoa-zoro-op07-113",
-    "ungraded": 1.15,
-    "psa10": 150.0,
+    "ungraded": 1.24,
+    "psa10": 90.0,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.17,
+      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.15,
+      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.15,
+      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.25,
+      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
+     },
      {
       "date": "2026-12-01",
       "price": 0.15,
@@ -3750,33 +3770,13 @@
       "date": "2026-11-25",
       "price": 0.5,
       "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.19,
-      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.3,
-      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 0.15,
-      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.15,
-      "title": "Roronoa Zoro (113) #OP07-113 Near Mint English"
      }
     ]
    },
    "id": "545913",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.19,
+   "tcgMarket": 0.21,
    "tcgLow": 0.05,
    "tcgMid": 0.21,
    "soldAnyFinish": false
@@ -3809,10 +3809,25 @@
    "sold": {
     "title": "Roronoa Zoro ST14-013",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-14-3d2y/roronoa-zoro-st14-013",
-    "ungraded": 0.19,
+    "ungraded": 0.18,
     "psa10": null,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 0.02,
+      "title": "Roronoa Zoro #ST14-013 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.18,
+      "title": "Roronoa Zoro #ST14-013 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.15,
+      "title": "Roronoa Zoro #ST14-013 Near Mint English"
+     },
      {
       "date": "2026-12-02",
       "price": 0.22,
@@ -3847,28 +3862,13 @@
       "date": "2026-11-23",
       "price": 0.1,
       "title": "Roronoa Zoro #ST14-013 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.1,
-      "title": "Roronoa Zoro #ST14-013 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.21,
-      "title": "Roronoa Zoro #ST14-013 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.25,
-      "title": "Roronoa Zoro #ST14-013 Near Mint English"
      }
     ]
    },
    "id": "548424",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.18,
+   "tcgMarket": 0.17,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -3902,9 +3902,9 @@
    "id": "581025",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.32,
+   "tcgMarket": 0.33,
    "tcgLow": 0.1,
-   "tcgMid": 0.33,
+   "tcgMid": 0.35,
    "soldAnyFinish": false
   },
   {
@@ -3936,9 +3936,9 @@
    "id": "581034",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.17,
+   "tcgMarket": 5.47,
    "tcgLow": 1.99,
-   "tcgMid": 7.98,
+   "tcgMid": 6.22,
    "soldAnyFinish": false
   },
   {
@@ -3970,9 +3970,9 @@
    "id": "587192",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 761.45,
-   "tcgLow": 730.0,
-   "tcgMid": 990.0,
+   "tcgMarket": 778.59,
+   "tcgLow": 680.0,
+   "tcgMid": 771.58,
    "soldAnyFinish": false
   },
   {
@@ -4004,9 +4004,9 @@
    "id": "593830",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 4.07,
+   "tcgMarket": 4.18,
    "tcgLow": 3.0,
-   "tcgMid": 4.78,
+   "tcgMid": 4.87,
    "soldAnyFinish": true
   },
   {
@@ -4038,9 +4038,9 @@
    "id": "593830-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 21.12,
-   "tcgLow": 15.99,
-   "tcgMid": 23.08,
+   "tcgMarket": 19.2,
+   "tcgLow": 10.0,
+   "tcgMid": 20.2,
    "soldAnyFinish": true
   },
   {
@@ -4166,7 +4166,7 @@
    "finish": "Non-foil",
    "tcgMarket": 10.23,
    "tcgLow": 9.45,
-   "tcgMid": 10.99,
+   "tcgMid": 10.98,
    "soldAnyFinish": false
   },
   {
@@ -4197,8 +4197,8 @@
    "sold": {
     "title": "Zoro-Juurou [SP Foil] OP05-067",
     "url": "https://www.pricecharting.com/game/one-piece-awakening-of-the-new-era/zoro-juurou-sp-foil-op05-067",
-    "ungraded": 479.99,
-    "psa10": 623.42,
+    "ungraded": 474.99,
+    "psa10": 632.25,
     "volume": "2 sales per week",
     "recentSales": [
      {
@@ -4257,8 +4257,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 468.43,
-   "tcgLow": 468.43,
-   "tcgMid": 508.96,
+   "tcgLow": 456.74,
+   "tcgMid": 497.36,
    "soldAnyFinish": false
   },
   {
@@ -4290,7 +4290,7 @@
    "id": "597016",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.21,
+   "tcgMarket": 0.2,
    "tcgLow": 0.03,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -4324,9 +4324,9 @@
    "id": "600658",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 47.89,
-   "tcgLow": 47.39,
-   "tcgMid": 66.95,
+   "tcgMarket": 47.49,
+   "tcgLow": 39.0,
+   "tcgMid": 62.16,
    "soldAnyFinish": false
   },
   {
@@ -4360,7 +4360,7 @@
    "finish": "Non-foil",
    "tcgMarket": 13.03,
    "tcgLow": 8.95,
-   "tcgMid": 12.87,
+   "tcgMid": 12.36,
    "soldAnyFinish": false
   },
   {
@@ -4394,7 +4394,7 @@
    "finish": "Non-foil",
    "tcgMarket": 30.0,
    "tcgLow": 11.83,
-   "tcgMid": 25.98,
+   "tcgMid": 25.48,
    "soldAnyFinish": false
   },
   {
@@ -4426,7 +4426,7 @@
    "id": "615592",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.45,
+   "tcgMarket": 1.39,
    "tcgLow": 0.99,
    "tcgMid": 1.85,
    "soldAnyFinish": false
@@ -4459,10 +4459,35 @@
    "sold": {
     "title": "Roronoa Zoro [Parallel Foil] ST21-015",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-21-gear5/roronoa-zoro-parallel-foil-st21-015",
-    "ungraded": 18.82,
+    "ungraded": 15.41,
     "psa10": 116.25,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 13.45,
+      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 13.44,
+      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 12.98,
+      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 13.0,
+      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 15.99,
+      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
+     },
      {
       "date": "2026-12-01",
       "price": 17.27,
@@ -4487,40 +4512,15 @@
       "date": "2026-11-25",
       "price": 17.69,
       "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 17.77,
-      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 17.84,
-      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 18.07,
-      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 18.94,
-      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 23.36,
-      "title": "Roronoa Zoro (Parallel) #ST21-015 Near Mint English Parallel Foil"
      }
     ]
    },
    "id": "615593",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 19.06,
-   "tcgLow": 13.5,
-   "tcgMid": 21.46,
+   "tcgMarket": 15.43,
+   "tcgLow": 12.2,
+   "tcgMid": 19.52,
    "soldAnyFinish": false
   },
   {
@@ -4556,6 +4556,21 @@
     "volume": "1 sale per week",
     "recentSales": [
      {
+      "date": "2026-12-10",
+      "price": 0.1,
+      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.1,
+      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.16,
+      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
+     },
+     {
       "date": "2026-12-05",
       "price": 0.24,
       "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
@@ -4589,30 +4604,15 @@
       "date": "2026-11-23",
       "price": 0.1,
       "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.1,
-      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.25,
-      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.05,
-      "title": "Roronoa Zoro (038) #OP10-038 Near Mint English"
      }
     ]
    },
    "id": "617077",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.16,
+   "tcgMarket": 0.12,
    "tcgLow": 0.01,
-   "tcgMid": 0.19,
+   "tcgMid": 0.18,
    "soldAnyFinish": false
   },
   {
@@ -4643,10 +4643,40 @@
    "sold": {
     "title": "Roronoa Zoro OP10-095",
     "url": "https://www.pricecharting.com/game/one-piece-royal-blood/roronoa-zoro-op10-095",
-    "ungraded": 0.4,
-    "psa10": 81.99,
+    "ungraded": 0.2,
+    "psa10": 81.09,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.19,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.05,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 0.21,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.2,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.17,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.35,
+      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
+     },
      {
       "date": "2026-12-02",
       "price": 0.15,
@@ -4666,43 +4696,13 @@
       "date": "2026-11-27",
       "price": 0.08,
       "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 0.65,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.35,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.16,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.3,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.1,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.24,
-      "title": "Roronoa Zoro (095) #OP10-095 Near Mint English"
      }
     ]
    },
    "id": "617143",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.2,
+   "tcgMarket": 0.17,
    "tcgLow": 0.01,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -4735,10 +4735,25 @@
    "sold": {
     "title": "Roronoa Zoro OP10-113",
     "url": "https://www.pricecharting.com/game/one-piece-royal-blood/roronoa-zoro-op10-113",
-    "ungraded": 0.13,
+    "ungraded": 0.11,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.05,
+      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.05,
+      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.15,
+      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
+     },
      {
       "date": "2026-12-04",
       "price": 0.18,
@@ -4773,28 +4788,13 @@
       "date": "2026-11-27",
       "price": 0.1,
       "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.15,
-      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.12,
-      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.13,
-      "title": "Roronoa Zoro (113) #OP10-113 Near Mint English"
      }
     ]
    },
    "id": "617164",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.11,
+   "tcgMarket": 0.12,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -4828,9 +4828,34 @@
     "title": "Roronoa Zoro EB02-019",
     "url": "https://www.pricecharting.com/game/one-piece-extra-booster-anime-25th-collection/roronoa-zoro-eb02-019",
     "ungraded": 0.36,
-    "psa10": 214.57,
+    "psa10": 214.71,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 0.26,
+      "title": "Roronoa Zoro #EB02-019 Near Mint English"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 0.27,
+      "title": "Roronoa Zoro #EB02-019 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.39,
+      "title": "Roronoa Zoro #EB02-019 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.27,
+      "title": "Roronoa Zoro #EB02-019 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.35,
+      "title": "Roronoa Zoro #EB02-019 Near Mint English"
+     },
      {
       "date": "2026-12-03",
       "price": 0.36,
@@ -4855,40 +4880,15 @@
       "date": "2026-11-22",
       "price": 0.35,
       "title": "Roronoa Zoro #EB02-019 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.32,
-      "title": "Roronoa Zoro #EB02-019 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.36,
-      "title": "Roronoa Zoro #EB02-019 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.27,
-      "title": "Roronoa Zoro #EB02-019 Near Mint English"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.19,
-      "title": "Roronoa Zoro #EB02-019 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 0.59,
-      "title": "Roronoa Zoro #EB02-019 Near Mint English"
      }
     ]
    },
    "id": "629113",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.28,
+   "tcgMarket": 0.29,
    "tcgLow": 0.1,
-   "tcgMid": 0.39,
+   "tcgMid": 0.38,
    "soldAnyFinish": false
   },
   {
@@ -4921,8 +4921,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 25.35,
-   "tcgLow": 19.5,
-   "tcgMid": 25.43,
+   "tcgLow": 19.49,
+   "tcgMid": 21.45,
    "soldAnyFinish": false
   },
   {
@@ -4953,10 +4953,20 @@
    "sold": {
     "title": "Roronoa Zoro [Reprint] OP07-034",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-24-green-jewelry-bonney/roronoa-zoro-reprint-op07-034",
-    "ungraded": 0.07,
+    "ungraded": 0.06,
     "psa10": null,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.02,
+      "title": "Roronoa Zoro (Reprint) #OP07-034 Near Mint English Reprint"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.02,
+      "title": "Roronoa Zoro (Reprint) #OP07-034 Near Mint English Reprint"
+     },
      {
       "date": "2026-11-30",
       "price": 0.03,
@@ -4996,23 +5006,13 @@
       "date": "2026-11-09",
       "price": 0.02,
       "title": "Roronoa Zoro (Reprint) #OP07-034 Near Mint English Reprint"
-     },
-     {
-      "date": "2026-11-04",
-      "price": 0.09,
-      "title": "Roronoa Zoro (Reprint) #OP07-034 Near Mint English Reprint"
-     },
-     {
-      "date": "2026-11-01",
-      "price": 0.08,
-      "title": "Roronoa Zoro (Reprint) #OP07-034 Near Mint English Reprint"
      }
     ]
    },
    "id": "634608",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.09,
+   "tcgMarket": 0.08,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -5047,8 +5047,18 @@
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-26-purple-monkeydluffy/roronoa-zoro-reprint-op09-076",
     "ungraded": 0.1,
     "psa10": null,
-    "volume": "3 sales per week",
+    "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 0.11,
+      "title": "Roronoa Zoro (Reprint) #OP09-076 Near Mint English Reprint"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.11,
+      "title": "Roronoa Zoro (Reprint) #OP09-076 Near Mint English Reprint"
+     },
      {
       "date": "2026-12-06",
       "price": 0.1,
@@ -5088,16 +5098,6 @@
       "date": "2026-11-23",
       "price": 0.1,
       "title": "Roronoa Zoro (Reprint) #OP09-076 Near Mint English Reprint"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.1,
-      "title": "Roronoa Zoro (Reprint) #OP09-076 Near Mint English Reprint"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.05,
-      "title": "Roronoa Zoro (Reprint) #OP09-076 Near Mint English Reprint"
      }
     ]
    },
@@ -5106,7 +5106,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.11,
    "tcgLow": 0.05,
-   "tcgMid": 0.22,
+   "tcgMid": 0.2,
    "soldAnyFinish": false
   },
   {
@@ -5137,10 +5137,40 @@
    "sold": {
     "title": "Roronoa Zoro OP11-016",
     "url": "https://www.pricecharting.com/game/one-piece-fist-of-divine-speed/roronoa-zoro-op11-016",
-    "ungraded": 0.14,
+    "ungraded": 0.21,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.12,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.2,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 0.1,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.18,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.08,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.05,
+      "title": "Roronoa Zoro #OP11-016 Near Mint English"
+     },
      {
       "date": "2026-12-01",
       "price": 0.3,
@@ -5160,43 +5190,13 @@
       "date": "2026-11-27",
       "price": 0.09,
       "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.15,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.1,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.1,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.2,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.15,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 0.22,
-      "title": "Roronoa Zoro #OP11-016 Near Mint English"
      }
     ]
    },
    "id": "632374",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.14,
+   "tcgMarket": 0.13,
    "tcgLow": 0.01,
    "tcgMid": 0.16,
    "soldAnyFinish": false
@@ -5230,9 +5230,9 @@
    "id": "649280",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 7.92,
-   "tcgLow": 3.78,
-   "tcgMid": 8.0,
+   "tcgMarket": 8.95,
+   "tcgLow": 2.99,
+   "tcgMid": 7.0,
    "soldAnyFinish": false
   },
   {
@@ -5264,9 +5264,9 @@
    "id": "649324",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 18.19,
-   "tcgLow": 14.8,
-   "tcgMid": 16.5,
+   "tcgMarket": 17.98,
+   "tcgLow": 14.79,
+   "tcgMid": 14.99,
    "soldAnyFinish": false
   },
   {
@@ -5297,10 +5297,20 @@
    "sold": {
     "title": "Roronoa Zoro OP12-020",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/roronoa-zoro-op12-020",
-    "ungraded": 0.63,
+    "ungraded": 1.5,
     "psa10": 97.88,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-07",
+      "price": 0.14,
+      "title": "Roronoa Zoro (020) #OP12-020 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.21,
+      "title": "Roronoa Zoro (020) #OP12-020 Near Mint English"
+     },
      {
       "date": "2026-12-06",
       "price": 0.05,
@@ -5339,16 +5349,6 @@
      {
       "date": "2026-11-23",
       "price": 0.2,
-      "title": "Roronoa Zoro (020) #OP12-020 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.2,
-      "title": "Roronoa Zoro (020) #OP12-020 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.25,
       "title": "Roronoa Zoro (020) #OP12-020 Near Mint English"
      }
     ]
@@ -5389,10 +5389,25 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP12-020",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/roronoa-zoro-alternate-art-op12-020",
-    "ungraded": 34.73,
-    "psa10": 110.9,
-    "volume": "1 sale per day",
+    "ungraded": 34.93,
+    "psa10": 101.13,
+    "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 32.21,
+      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 35.68,
+      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 33.0,
+      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-06",
       "price": 34.93,
@@ -5427,30 +5442,15 @@
       "date": "2026-11-20",
       "price": 35.25,
       "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 37.96,
-      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 38.49,
-      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 38.99,
-      "title": "Roronoa Zoro (020) (Alternate Art) #OP12-020 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "643748",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 35.02,
-   "tcgLow": 32.0,
-   "tcgMid": 54.95,
+   "tcgMarket": 33.84,
+   "tcgLow": 33.46,
+   "tcgMid": 50.76,
    "soldAnyFinish": false
   },
   {
@@ -5481,10 +5481,40 @@
    "sold": {
     "title": "Roronoa Zoro OP12-036",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/roronoa-zoro-op12-036",
-    "ungraded": 0.25,
-    "psa10": 62.44,
+    "ungraded": 0.1,
+    "psa10": 64.22,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.12,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.09,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.1,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.07,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.05,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.12,
+      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
+     },
      {
       "date": "2026-12-02",
       "price": 0.02,
@@ -5504,43 +5534,13 @@
       "date": "2026-11-27",
       "price": 0.08,
       "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.08,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.23,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.33,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.25,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 0.2,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-12",
-      "price": 0.1,
-      "title": "Roronoa Zoro (036) #OP12-036 Near Mint English"
      }
     ]
    },
    "id": "643767",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.11,
+   "tcgMarket": 0.12,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -5573,10 +5573,40 @@
    "sold": {
     "title": "Roronoa Zoro OP12-113",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/roronoa-zoro-op12-113",
-    "ungraded": 0.15,
+    "ungraded": 0.14,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.14,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 0.1,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.14,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.2,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.01,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
+     {
+      "date": "2026-12-04",
+      "price": 0.08,
+      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
+     },
      {
       "date": "2026-11-30",
       "price": 0.07,
@@ -5595,36 +5625,6 @@
      {
       "date": "2026-11-24",
       "price": 0.25,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.15,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 0.4,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.17,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 0.12,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.1,
-      "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 0.08,
       "title": "Roronoa Zoro (113) #OP12-113 Near Mint English"
      }
     ]
@@ -5665,10 +5665,15 @@
    "sold": {
     "title": "Zoro-Juurou [SP] ST18-004",
     "url": "https://www.pricecharting.com/game/one-piece-legacy-of-the-master/zoro-juurou-sp-st18-004",
-    "ungraded": 182.69,
-    "psa10": 289.44,
+    "ungraded": 182.52,
+    "psa10": 267.5,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-04",
+      "price": 182.5,
+      "title": "Zoro-Juurou (SP) #ST18-004 Near Mint English SP"
+     },
      {
       "date": "2026-12-03",
       "price": 180.5,
@@ -5713,20 +5718,15 @@
       "date": "2026-11-20",
       "price": 177.99,
       "title": "Zoro-Juurou (SP) #ST18-004 Near Mint English SP"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 178.51,
-      "title": "Zoro-Juurou (SP) #ST18-004 Near Mint English SP"
      }
     ]
    },
    "id": "646566",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 189.23,
-   "tcgLow": 178.49,
-   "tcgMid": 200.0,
+   "tcgMarket": 186.83,
+   "tcgLow": 155.0,
+   "tcgMid": 190.57,
    "soldAnyFinish": false
   },
   {
@@ -5757,7 +5757,7 @@
    "sold": {
     "title": "Roronoa Zoro [Zoro Deck] EB02-019",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-zoro-deck-eb02-019",
-    "ungraded": 0.12,
+    "ungraded": 0.1,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
@@ -5816,7 +5816,7 @@
    "id": "656641",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.11,
    "tcgLow": 0.04,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -5850,7 +5850,7 @@
    "id": "656164",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 3.1,
+   "tcgMarket": 3.03,
    "tcgLow": 2.48,
    "tcgMid": 4.24,
    "soldAnyFinish": true
@@ -5884,8 +5884,8 @@
    "id": "656164-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.93,
-   "tcgLow": 3.0,
+   "tcgMarket": 3.98,
+   "tcgLow": 2.51,
    "tcgMid": 4.95,
    "soldAnyFinish": true
   },
@@ -5917,7 +5917,7 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art PRB-02] OP09-076",
     "url": "https://www.pricecharting.com/game/one-piece-premium-booster-2/roronoa-zoro-alternate-art-prb-02-op09-076",
-    "ungraded": 46.12,
+    "ungraded": 44.78,
     "psa10": 111.25,
     "volume": "1 sale per week",
     "recentSales": []
@@ -5925,8 +5925,8 @@
    "id": "654099",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 40.28,
-   "tcgLow": 32.99,
+   "tcgMarket": 40.82,
+   "tcgLow": 27.99,
    "tcgMid": 40.28,
    "soldAnyFinish": false
   },
@@ -5959,7 +5959,7 @@
    "id": "656081",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.17,
+   "tcgMarket": 0.16,
    "tcgLow": 0.01,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -6000,9 +6000,9 @@
    "id": "654022",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 5.86,
-   "tcgLow": 4.7,
-   "tcgMid": 8.0,
+   "tcgMarket": 5.83,
+   "tcgLow": 5.8,
+   "tcgMid": 8.07,
    "soldAnyFinish": false
   },
   {
@@ -6034,9 +6034,9 @@
    "id": "656116",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.19,
+   "tcgMarket": 0.18,
    "tcgLow": 0.01,
-   "tcgMid": 0.25,
+   "tcgMid": 0.22,
    "soldAnyFinish": false
   },
   {
@@ -6067,7 +6067,7 @@
    "sold": {
     "title": "Roronoa Zoro [Luffy Deck] OP11-016",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-luffy-deck-op11-016",
-    "ungraded": 0.1,
+    "ungraded": 0.11,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
@@ -6127,8 +6127,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 0.12,
-   "tcgLow": 0.01,
-   "tcgMid": 0.17,
+   "tcgLow": 0.02,
+   "tcgMid": 0.15,
    "soldAnyFinish": false
   },
   {
@@ -6159,10 +6159,20 @@
    "sold": {
     "title": "Roronoa Zoro [Zoro Deck Foil] OP12-020",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-zoro-deck-foil-op12-020",
-    "ungraded": 4.88,
-    "psa10": 44.93,
+    "ungraded": 4.0,
+    "psa10": 43.0,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 3.69,
+      "title": "Roronoa Zoro - OP12-020 (Zoro Deck) #OP12-020 Near Mint English Zoro Deck Foil"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 3.48,
+      "title": "Roronoa Zoro - OP12-020 (Zoro Deck) #OP12-020 Near Mint English Zoro Deck Foil"
+     },
      {
       "date": "2026-12-07",
       "price": 3.48,
@@ -6202,24 +6212,14 @@
       "date": "2026-11-25",
       "price": 5.49,
       "title": "Roronoa Zoro - OP12-020 (Zoro Deck) #OP12-020 Near Mint English Zoro Deck Foil"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 3.0,
-      "title": "Roronoa Zoro - OP12-020 (Zoro Deck) #OP12-020 Near Mint English Zoro Deck Foil"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 3.49,
-      "title": "Roronoa Zoro - OP12-020 (Zoro Deck) #OP12-020 Near Mint English Zoro Deck Foil"
      }
     ]
    },
    "id": "656631",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.0,
-   "tcgLow": 3.46,
+   "tcgMarket": 3.71,
+   "tcgLow": 3.5,
    "tcgMid": 5.0,
    "soldAnyFinish": false
   },
@@ -6255,6 +6255,11 @@
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-05",
+      "price": 0.09,
+      "title": "Roronoa Zoro - OP12-036 (Zoro Deck) #OP12-036 Near Mint English Zoro Deck"
+     },
      {
       "date": "2026-11-27",
       "price": 0.08,
@@ -6299,11 +6304,6 @@
       "date": "2026-08-24",
       "price": 0.07,
       "title": "Roronoa Zoro - OP12-036 (Zoro Deck) #OP12-036 Near Mint English Zoro Deck"
-     },
-     {
-      "date": "2026-08-06",
-      "price": 0.15,
-      "title": "Roronoa Zoro - OP12-036 (Zoro Deck) #OP12-036 Near Mint English Zoro Deck"
      }
     ]
    },
@@ -6343,10 +6343,20 @@
    "sold": {
     "title": "Roronoa Zoro [Nami Deck] P-056",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-nami-deck-p-056",
-    "ungraded": 0.28,
+    "ungraded": 0.29,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.5,
+      "title": "Roronoa Zoro - P-056 (Nami Deck) #P-056 Near Mint English Nami Deck"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.09,
+      "title": "Roronoa Zoro - P-056 (Nami Deck) #P-056 Near Mint English Nami Deck"
+     },
      {
       "date": "2026-12-03",
       "price": 0.39,
@@ -6386,25 +6396,15 @@
       "date": "2026-11-04",
       "price": 0.25,
       "title": "Roronoa Zoro - P-056 (Nami Deck) #P-056 Near Mint English Nami Deck"
-     },
-     {
-      "date": "2026-11-03",
-      "price": 0.3,
-      "title": "Roronoa Zoro - P-056 (Nami Deck) #P-056 Near Mint English Nami Deck"
-     },
-     {
-      "date": "2026-10-31",
-      "price": 0.49,
-      "title": "Roronoa Zoro - P-056 (Nami Deck) #P-056 Near Mint English Nami Deck"
      }
     ]
    },
    "id": "656691",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.32,
-   "tcgLow": 0.09,
-   "tcgMid": 0.32,
+   "tcgMarket": 0.34,
+   "tcgLow": 0.08,
+   "tcgMid": 0.34,
    "soldAnyFinish": false
   },
   {
@@ -6435,10 +6435,40 @@
    "sold": {
     "title": "Roronoa Zoro PRB02-006",
     "url": "https://www.pricecharting.com/game/one-piece-premium-booster-2/roronoa-zoro-prb02-006",
-    "ungraded": 2.19,
-    "psa10": 50.12,
+    "ungraded": 2.35,
+    "psa10": 50.21,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 2.05,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 3.5,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 2.16,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 2.08,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 2.24,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 3.02,
+      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
+     },
      {
       "date": "2026-12-04",
       "price": 1.9,
@@ -6458,45 +6488,15 @@
       "date": "2026-11-28",
       "price": 2.19,
       "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 2.22,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 2.1,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 2.19,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 1.99,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 1.99,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
-     },
-     {
-      "date": "2026-11-09",
-      "price": 2.0,
-      "title": "Roronoa Zoro - PRB02-006 #PRB02-006 Near Mint English"
      }
     ]
    },
    "id": "653430",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.12,
+   "tcgMarket": 2.22,
    "tcgLow": 1.0,
-   "tcgMid": 2.95,
+   "tcgMid": 2.83,
    "soldAnyFinish": false
   },
   {
@@ -6527,10 +6527,45 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] PRB02-006",
     "url": "https://www.pricecharting.com/game/one-piece-premium-booster-2/roronoa-zoro-alternate-art-prb02-006",
-    "ungraded": 15.12,
-    "psa10": 73.5,
+    "ungraded": 14.16,
+    "psa10": 73.04,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 13.7,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 13.7,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 14.14,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 12.14,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 14.5,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 17.95,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 13.01,
+      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-02",
       "price": 15.1,
@@ -6545,50 +6580,15 @@
       "date": "2026-11-27",
       "price": 11.9,
       "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-22",
-      "price": 15.1,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 15.25,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 15.14,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 14.99,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 15.75,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 16.0,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 15.65,
-      "title": "Roronoa Zoro - PRB02-006 (Alternate Art) #PRB02-006 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "653431",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.26,
+   "tcgMarket": 13.85,
    "tcgLow": 10.0,
-   "tcgMid": 21.89,
+   "tcgMid": 23.0,
    "soldAnyFinish": false
   },
   {
@@ -6622,7 +6622,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.16,
    "tcgLow": 0.05,
-   "tcgMid": 0.2,
+   "tcgMid": 0.19,
    "soldAnyFinish": false
   },
   {
@@ -6654,9 +6654,9 @@
    "id": "656097",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.17,
+   "tcgMarket": 0.15,
    "tcgLow": 0.01,
-   "tcgMid": 0.2,
+   "tcgMid": 0.19,
    "soldAnyFinish": false
   },
   {
@@ -6688,9 +6688,9 @@
    "id": "656098",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.32,
+   "tcgMarket": 0.3,
    "tcgLow": 0.1,
-   "tcgMid": 0.37,
+   "tcgMid": 0.36,
    "soldAnyFinish": false
   },
   {
@@ -6721,10 +6721,35 @@
    "sold": {
     "title": "Roronoa Zoro [Luffy Deck] ST21-015",
     "url": "https://www.pricecharting.com/game/one-piece-learn-together-deck-set/roronoa-zoro-luffy-deck-st21-015",
-    "ungraded": 0.99,
-    "psa10": 66.0,
+    "ungraded": 0.97,
+    "psa10": 88.13,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.74,
+      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.74,
+      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.96,
+      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.94,
+      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
+     },
+     {
+      "date": "2026-12-05",
+      "price": 0.75,
+      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
+     },
      {
       "date": "2026-12-02",
       "price": 0.95,
@@ -6749,31 +6774,6 @@
       "date": "2026-11-21",
       "price": 0.78,
       "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
-     },
-     {
-      "date": "2026-11-20",
-      "price": 0.5,
-      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.79,
-      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 1.2,
-      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
-     },
-     {
-      "date": "2026-11-10",
-      "price": 1.07,
-      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
-     },
-     {
-      "date": "2026-11-09",
-      "price": 2.27,
-      "title": "Roronoa Zoro - ST21-015 (Luffy Deck) #ST21-015 Near Mint English Luffy Deck"
      }
     ]
    },
@@ -6782,7 +6782,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.96,
    "tcgLow": 0.25,
-   "tcgMid": 1.05,
+   "tcgMid": 1.03,
    "soldAnyFinish": false
   },
   {
@@ -6813,10 +6813,15 @@
    "sold": {
     "title": "Roronoa Zoro OP13-037",
     "url": "https://www.pricecharting.com/game/one-piece-carrying-on-his-will/roronoa-zoro-op13-037",
-    "ungraded": 1.27,
+    "ungraded": 1.05,
     "psa10": 185.5,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.29,
+      "title": "Roronoa Zoro #OP13-037 Near Mint English"
+     },
      {
       "date": "2026-12-07",
       "price": 0.24,
@@ -6861,20 +6866,15 @@
       "date": "2026-11-11",
       "price": 0.25,
       "title": "Roronoa Zoro #OP13-037 Near Mint English"
-     },
-     {
-      "date": "2026-11-07",
-      "price": 0.35,
-      "title": "Roronoa Zoro #OP13-037 Near Mint English"
      }
     ]
    },
    "id": "657295",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.23,
+   "tcgMarket": 0.25,
    "tcgLow": 0.08,
-   "tcgMid": 0.3,
+   "tcgMid": 0.31,
    "soldAnyFinish": false
   },
   {
@@ -6906,9 +6906,9 @@
    "id": "671819",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 7.1,
-   "tcgLow": 5.98,
-   "tcgMid": 7.99,
+   "tcgMarket": 7.28,
+   "tcgLow": 4.5,
+   "tcgMid": 6.56,
    "soldAnyFinish": false
   },
   {
@@ -6939,10 +6939,20 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP14-015",
     "url": "https://www.pricecharting.com/game/one-piece-azure-sea%27s-seven/roronoa-zoro-alternate-art-op14-015",
-    "ungraded": 14.06,
+    "ungraded": 14.03,
     "psa10": 64.0,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 13.49,
+      "title": "Roronoa Zoro - OP14-015 (Alternate Art) #OP14-015 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 14.4,
+      "title": "Roronoa Zoro - OP14-015 (Alternate Art) #OP14-015 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-05",
       "price": 16.64,
@@ -6982,16 +6992,6 @@
       "date": "2026-11-20",
       "price": 14.31,
       "title": "Roronoa Zoro - OP14-015 (Alternate Art) #OP14-015 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 13.89,
-      "title": "Roronoa Zoro - OP14-015 (Alternate Art) #OP14-015 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 12.5,
-      "title": "Roronoa Zoro - OP14-015 (Alternate Art) #OP14-015 Near Mint English Alternate Art"
      }
     ]
    },
@@ -7000,7 +7000,7 @@
    "finish": "Foil",
    "tcgMarket": 13.98,
    "tcgLow": 12.0,
-   "tcgMid": 15.89,
+   "tcgMid": 17.75,
    "soldAnyFinish": false
   },
   {
@@ -7031,10 +7031,20 @@
    "sold": {
     "title": "Roronoa Zoro OP14-015",
     "url": "https://www.pricecharting.com/game/one-piece-azure-sea%27s-seven/roronoa-zoro-op14-015",
-    "ungraded": 0.67,
-    "psa10": 57.4,
+    "ungraded": 0.41,
+    "psa10": 58.35,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 0.1,
+      "title": "Roronoa Zoro - OP14-015 #OP14-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.18,
+      "title": "Roronoa Zoro - OP14-015 #OP14-015 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.15,
@@ -7074,23 +7084,13 @@
       "date": "2026-11-14",
       "price": 0.3,
       "title": "Roronoa Zoro - OP14-015 #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-09",
-      "price": 0.6,
-      "title": "Roronoa Zoro - OP14-015 #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-05",
-      "price": 0.1,
-      "title": "Roronoa Zoro - OP14-015 #OP14-015 Near Mint English"
      }
     ]
    },
    "id": "672111",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.23,
+   "tcgMarket": 0.24,
    "tcgLow": 0.05,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -7128,6 +7128,21 @@
     "volume": "1 sale per week",
     "recentSales": [
      {
+      "date": "2026-12-11",
+      "price": 0.07,
+      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-10",
+      "price": 0.05,
+      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.1,
+      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
+     },
+     {
       "date": "2026-12-06",
       "price": 0.08,
       "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
@@ -7160,21 +7175,6 @@
      {
       "date": "2026-11-23",
       "price": 0.25,
-      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 0.3,
-      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 0.05,
-      "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 0.07,
       "title": "Strive to Surpass me, Roronoa Zoro!!! #OP14-036 Near Mint English"
      }
     ]
@@ -7215,10 +7215,15 @@
    "sold": {
     "title": "Roronoa Zoro [SP] PRB02-006",
     "url": "https://www.pricecharting.com/game/one-piece-azure-sea%27s-seven/roronoa-zoro-sp-prb02-006",
-    "ungraded": 805.0,
-    "psa10": 1250.35,
+    "ungraded": 768.35,
+    "psa10": 1225.0,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-08",
+      "price": 819.0,
+      "title": "Roronoa Zoro - PRB02-006 (SP) #PRB02-006 Near Mint English SP"
+     },
      {
       "date": "2026-12-05",
       "price": 545.12,
@@ -7263,20 +7268,15 @@
       "date": "2026-10-27",
       "price": 839.0,
       "title": "Roronoa Zoro - PRB02-006 (SP) #PRB02-006 Near Mint English SP"
-     },
-     {
-      "date": "2026-10-23",
-      "price": 883.99,
-      "title": "Roronoa Zoro - PRB02-006 (SP) #PRB02-006 Near Mint English SP"
      }
     ]
    },
    "id": "670642",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 876.29,
+   "tcgMarket": 887.24,
    "tcgLow": 755.0,
-   "tcgMid": 876.29,
+   "tcgMid": 883.98,
    "soldAnyFinish": false
   },
   {
@@ -7307,10 +7307,20 @@
    "sold": {
     "title": "Roronoa Zoro ST29-014",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-29-egghead/roronoa-zoro-st29-014",
-    "ungraded": 0.9,
-    "psa10": 49.5,
+    "ungraded": 0.99,
+    "psa10": 47.38,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 0.99,
+      "title": "Roronoa Zoro #ST29-014 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.55,
+      "title": "Roronoa Zoro #ST29-014 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.6,
@@ -7350,25 +7360,15 @@
       "date": "2026-11-19",
       "price": 0.62,
       "title": "Roronoa Zoro #ST29-014 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.47,
-      "title": "Roronoa Zoro #ST29-014 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 0.6,
-      "title": "Roronoa Zoro #ST29-014 Near Mint English"
      }
     ]
    },
    "id": "671609",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.55,
-   "tcgLow": 0.24,
-   "tcgMid": 0.99,
+   "tcgMarket": 0.63,
+   "tcgLow": 0.27,
+   "tcgMid": 1.0,
    "soldAnyFinish": false
   },
   {
@@ -7399,10 +7399,40 @@
    "sold": {
     "title": "Roronoa Zoro [Full Art] ST29-014",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-29-egghead/roronoa-zoro-full-art-st29-014",
-    "ungraded": 6.12,
-    "psa10": 88.39,
+    "ungraded": 6.93,
+    "psa10": 89.25,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-14",
+      "price": 6.86,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
+     {
+      "date": "2026-12-13",
+      "price": 7.37,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 7.02,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 6.7,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 7.19,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 6.71,
+      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
+     },
      {
       "date": "2026-12-04",
       "price": 6.26,
@@ -7422,45 +7452,15 @@
       "date": "2026-11-27",
       "price": 6.15,
       "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 5.21,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 4.54,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 6.83,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-17",
-      "price": 4.52,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 6.39,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 5.84,
-      "title": "Roronoa Zoro (Full Art) #ST29-014 Near Mint English Full Art"
      }
     ]
    },
    "id": "671610",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.37,
+   "tcgMarket": 6.49,
    "tcgLow": 4.0,
-   "tcgMid": 11.0,
+   "tcgMid": 10.85,
    "soldAnyFinish": false
   },
   {
@@ -7493,8 +7493,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 16.62,
-   "tcgLow": 11.42,
-   "tcgMid": 13.97,
+   "tcgLow": 11.0,
+   "tcgMid": 13.96,
    "soldAnyFinish": false
   },
   {
@@ -7526,9 +7526,9 @@
    "id": "685303",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.41,
-   "tcgLow": 16.5,
-   "tcgMid": 21.88,
+   "tcgMarket": 16.84,
+   "tcgLow": 14.99,
+   "tcgMid": 19.7,
    "soldAnyFinish": false
   },
   {
@@ -7559,10 +7559,20 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] EB04-007",
     "url": "https://www.pricecharting.com/game/one-piece-extra-booster-eb04/roronoa-zoro-alternate-art-eb04-007",
-    "ungraded": 54.57,
-    "psa10": 86.62,
+    "ungraded": 54.83,
+    "psa10": 85.0,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 61.34,
+      "title": "Roronoa Zoro (EB04-007) (Alternate Art) #EB04-007 Near Mint English Alternate Art"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 61.35,
+      "title": "Roronoa Zoro (EB04-007) (Alternate Art) #EB04-007 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-05",
       "price": 64.99,
@@ -7602,25 +7612,15 @@
       "date": "2026-11-19",
       "price": 59.9,
       "title": "Roronoa Zoro (EB04-007) (Alternate Art) #EB04-007 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 58.09,
-      "title": "Roronoa Zoro (EB04-007) (Alternate Art) #EB04-007 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-13",
-      "price": 58.16,
-      "title": "Roronoa Zoro (EB04-007) (Alternate Art) #EB04-007 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "685304",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 59.99,
-   "tcgLow": 60.0,
-   "tcgMid": 73.0,
+   "tcgMarket": 62.14,
+   "tcgLow": 62.0,
+   "tcgMid": 71.56,
    "soldAnyFinish": false
   },
   {
@@ -7652,9 +7652,9 @@
    "id": "685335",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 89.49,
-   "tcgLow": 88.51,
-   "tcgMid": 123.15,
+   "tcgMarket": 86.57,
+   "tcgLow": 80.0,
+   "tcgMid": 125.39,
    "soldAnyFinish": false
   },
   {
@@ -7688,7 +7688,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.14,
    "tcgLow": 0.01,
-   "tcgMid": 0.2,
+   "tcgMid": 0.19,
    "soldAnyFinish": false
   },
   {
@@ -7720,9 +7720,9 @@
    "id": "686295",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.97,
+   "tcgMarket": 2.88,
    "tcgLow": 2.0,
-   "tcgMid": 3.43,
+   "tcgMid": 3.5,
    "soldAnyFinish": false
   },
   {
@@ -7754,9 +7754,9 @@
    "id": "685469",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.47,
-   "tcgLow": 1.0,
-   "tcgMid": 3.25,
+   "tcgMarket": 1.46,
+   "tcgLow": 0.89,
+   "tcgMid": 3.0,
    "soldAnyFinish": false
   },
   {
@@ -7787,10 +7787,15 @@
    "sold": {
     "title": "Roronoa Zoro [Alternate Art] OP15-113",
     "url": "https://www.pricecharting.com/game/one-piece-adventure-on-kami%27s-island/roronoa-zoro-alternate-art-op15-113",
-    "ungraded": 23.17,
-    "psa10": 70.57,
+    "ungraded": 22.84,
+    "psa10": 65.0,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-11",
+      "price": 15.95,
+      "title": "Roronoa Zoro (OP15-113) (Alternate Art) #OP15-113 Near Mint English Alternate Art"
+     },
      {
       "date": "2026-12-05",
       "price": 23.84,
@@ -7835,20 +7840,15 @@
       "date": "2026-11-19",
       "price": 21.78,
       "title": "Roronoa Zoro (OP15-113) (Alternate Art) #OP15-113 Near Mint English Alternate Art"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 23.0,
-      "title": "Roronoa Zoro (OP15-113) (Alternate Art) #OP15-113 Near Mint English Alternate Art"
      }
     ]
    },
    "id": "685470",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 20.82,
-   "tcgLow": 17.85,
-   "tcgMid": 25.0,
+   "tcgMarket": 16.99,
+   "tcgLow": 15.0,
+   "tcgMid": 22.77,
    "soldAnyFinish": false
   },
   {
@@ -7882,7 +7882,7 @@
    "finish": "Non-foil",
    "tcgMarket": 3.12,
    "tcgLow": 1.5,
-   "tcgMid": 3.99,
+   "tcgMid": 4.0,
    "soldAnyFinish": false
   },
   {
@@ -7915,8 +7915,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 4.02,
-   "tcgLow": 1.75,
-   "tcgMid": 4.26,
+   "tcgLow": 1.0,
+   "tcgMid": 4.15,
    "soldAnyFinish": false
   },
   {
@@ -7947,10 +7947,15 @@
    "sold": {
     "title": "Roronoa Zoro OP16-035",
     "url": "https://www.pricecharting.com/game/one-piece-the-time-of-battle/roronoa-zoro-op16-035",
-    "ungraded": 0.47,
-    "psa10": null,
+    "ungraded": 0.19,
+    "psa10": 31.5,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.06,
+      "title": "Roronoa Zoro (035) #OP16-035 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.19,
@@ -7995,18 +8000,13 @@
       "date": "2026-11-15",
       "price": 0.04,
       "title": "Roronoa Zoro (035) #OP16-035 Near Mint English"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 0.05,
-      "title": "Roronoa Zoro (035) #OP16-035 Near Mint English"
      }
     ]
    },
    "id": "696021",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.09,
+   "tcgMarket": 0.08,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -8039,10 +8039,25 @@
    "sold": {
     "title": "Roronoa Zoro OP16-053",
     "url": "https://www.pricecharting.com/game/one-piece-the-time-of-battle/roronoa-zoro-op16-053",
-    "ungraded": 0.08,
+    "ungraded": 0.05,
     "psa10": null,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.05,
+      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.01,
+      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.01,
+      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.01,
@@ -8076,21 +8091,6 @@
      {
       "date": "2026-11-28",
       "price": 0.2,
-      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
-     },
-     {
-      "date": "2026-11-24",
-      "price": 0.08,
-      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.1,
-      "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
-     },
-     {
-      "date": "2026-11-21",
-      "price": 0.04,
       "title": "Roronoa Zoro (053) #OP16-053 Near Mint English"
      }
     ]
@@ -8132,9 +8132,9 @@
    "id": "706319",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.99,
-   "tcgLow": 0.75,
-   "tcgMid": 1.38,
+   "tcgMarket": 1.0,
+   "tcgLow": 0.78,
+   "tcgMid": 1.28,
    "soldAnyFinish": false
   },
   {
@@ -8165,10 +8165,30 @@
    "sold": {
     "title": "Roronoa Zoro OP14-015",
     "url": "https://www.pricecharting.com/game/one-piece-starter-deck-31-red-monkeydluffy/roronoa-zoro-op14-015",
-    "ungraded": 0.1,
+    "ungraded": 0.12,
     "psa10": null,
     "volume": "1 sale per week",
     "recentSales": [
+     {
+      "date": "2026-12-12",
+      "price": 0.23,
+      "title": "Roronoa Zoro #OP14-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-11",
+      "price": 0.14,
+      "title": "Roronoa Zoro #OP14-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.12,
+      "title": "Roronoa Zoro #OP14-015 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.12,
+      "title": "Roronoa Zoro #OP14-015 Near Mint English"
+     },
      {
       "date": "2026-12-02",
       "price": 0.1,
@@ -8198,33 +8218,13 @@
       "date": "2026-11-16",
       "price": 0.12,
       "title": "Roronoa Zoro #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-10",
-      "price": 0.09,
-      "title": "Roronoa Zoro #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-09",
-      "price": 0.1,
-      "title": "Roronoa Zoro #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-06",
-      "price": 0.12,
-      "title": "Roronoa Zoro #OP14-015 Near Mint English"
-     },
-     {
-      "date": "2026-11-05",
-      "price": 0.11,
-      "title": "Roronoa Zoro #OP14-015 Near Mint English"
      }
     ]
    },
    "id": "706312",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.14,
+   "tcgMarket": 0.17,
    "tcgLow": 0.05,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -8258,7 +8258,7 @@
    "id": "706327",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.91,
+   "tcgMarket": 0.89,
    "tcgLow": 0.6,
    "tcgMid": 1.0,
    "soldAnyFinish": false
@@ -8292,7 +8292,7 @@
    "id": "712687",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.49,
+   "tcgMarket": 2.27,
    "tcgLow": 1.89,
    "tcgMid": 4.0,
    "soldAnyFinish": false
@@ -8326,9 +8326,9 @@
    "id": "712725",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 11.33,
-   "tcgLow": 10.3,
-   "tcgMid": 13.0,
+   "tcgMarket": 10.56,
+   "tcgLow": 10.56,
+   "tcgMid": 13.7,
    "soldAnyFinish": false
   },
   {
@@ -8359,10 +8359,30 @@
    "sold": {
     "title": "Roronoa Zoro [SP] EB04-007",
     "url": "https://www.pricecharting.com/game/one-piece-world%27s-strongest-warriors/roronoa-zoro-sp-eb04-007",
-    "ungraded": 320.0,
-    "psa10": 630.0,
+    "ungraded": 287.11,
+    "psa10": 597.86,
     "volume": "1 sale per day",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 288.97,
+      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 288.99,
+      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 284.0,
+      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 293.03,
+      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
+     },
      {
       "date": "2026-12-01",
       "price": 320.0,
@@ -8392,35 +8412,15 @@
       "date": "2026-11-17",
       "price": 345.99,
       "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
-     },
-     {
-      "date": "2026-11-16",
-      "price": 349.0,
-      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
-     },
-     {
-      "date": "2026-11-14",
-      "price": 350.65,
-      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
-     },
-     {
-      "date": "2026-11-09",
-      "price": 370.0,
-      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
-     },
-     {
-      "date": "2026-11-08",
-      "price": 325.84,
-      "title": "Roronoa Zoro (EB04-007) (SP) #EB04-007 Near Mint English SP"
      }
     ]
    },
    "id": "705991",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 310.34,
-   "tcgLow": 293.03,
-   "tcgMid": 331.93,
+   "tcgMarket": 306.0,
+   "tcgLow": 255.0,
+   "tcgMid": 324.99,
    "soldAnyFinish": false
   },
   {
@@ -8451,10 +8451,25 @@
    "sold": {
     "title": "Roronoa Zoro OP17-035",
     "url": "https://www.pricecharting.com/game/one-piece-world%27s-strongest-warriors/roronoa-zoro-op17-035",
-    "ungraded": 0.1,
+    "ungraded": 0.25,
     "psa10": null,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-09",
+      "price": 0.06,
+      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.1,
+      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
+     },
+     {
+      "date": "2026-12-06",
+      "price": 0.01,
+      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.01,
@@ -8489,28 +8504,13 @@
       "date": "2026-11-20",
       "price": 0.3,
       "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
-     },
-     {
-      "date": "2026-11-19",
-      "price": 0.05,
-      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 0.08,
-      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
-     },
-     {
-      "date": "2026-11-15",
-      "price": 0.03,
-      "title": "Roronoa Zoro (035) #OP17-035 Near Mint English"
      }
     ]
    },
    "id": "712609",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.07,
+   "tcgMarket": 0.06,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -8547,6 +8547,11 @@
     "psa10": null,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-10",
+      "price": 0.17,
+      "title": "Roronoa Zoro (095) #OP17-095 Near Mint English"
+     },
      {
       "date": "2026-12-05",
       "price": 0.1,
@@ -8591,11 +8596,6 @@
       "date": "2026-10-31",
       "price": 0.1,
       "title": "Roronoa Zoro (095) #OP17-095 Near Mint English"
-     },
-     {
-      "date": "2026-10-26",
-      "price": 0.2,
-      "title": "Roronoa Zoro (095) #OP17-095 Near Mint English"
      }
     ]
    },
@@ -8636,9 +8636,9 @@
    "id": "716628",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.71,
+   "tcgMarket": 1.61,
    "tcgLow": 0.8,
-   "tcgMid": 1.95,
+   "tcgMid": 1.85,
    "soldAnyFinish": false
   },
   {
@@ -8670,9 +8670,9 @@
    "id": "733309",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.71,
-   "tcgLow": 1.58,
-   "tcgMid": 2.95,
+   "tcgMarket": 2.44,
+   "tcgLow": 1.35,
+   "tcgMid": 2.75,
    "soldAnyFinish": false
   },
   {
@@ -8704,9 +8704,9 @@
    "id": "733353",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 7.62,
-   "tcgLow": 4.0,
-   "tcgMid": 7.48,
+   "tcgMarket": 6.43,
+   "tcgLow": 6.49,
+   "tcgMid": 7.5,
    "soldAnyFinish": false
   },
   {
@@ -8737,10 +8737,35 @@
    "sold": {
     "title": "Roronoa Zoro OP18-017",
     "url": "https://www.pricecharting.com/game/one-piece-dominance-of-god/roronoa-zoro-op18-017",
-    "ungraded": 0.11,
+    "ungraded": 0.1,
     "psa10": null,
     "volume": "3 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 0.1,
+      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
+     },
+     {
+      "date": "2026-12-12",
+      "price": 0.03,
+      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
+     },
+     {
+      "date": "2026-12-09",
+      "price": 0.03,
+      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.01,
+      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
+     },
+     {
+      "date": "2026-12-07",
+      "price": 0.05,
+      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
+     },
      {
       "date": "2026-12-04",
       "price": 0.13,
@@ -8765,25 +8790,15 @@
       "date": "2026-11-24",
       "price": 0.12,
       "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
-     },
-     {
-      "date": "2026-11-23",
-      "price": 0.1,
-      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
-     },
-     {
-      "date": "2026-11-18",
-      "price": 1.99,
-      "title": "Roronoa Zoro (017) #OP18-017 Near Mint English"
      }
     ]
    },
    "id": "722652",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.09,
    "tcgLow": 0.01,
-   "tcgMid": 0.15,
+   "tcgMid": 0.14,
    "soldAnyFinish": false
   },
   {
@@ -8822,9 +8837,9 @@
    "id": "731762",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.3,
-   "tcgLow": 0.14,
-   "tcgMid": 0.32,
+   "tcgMarket": 0.28,
+   "tcgLow": 0.08,
+   "tcgMid": 0.31,
    "soldAnyFinish": false
   },
   {
@@ -8855,10 +8870,20 @@
    "sold": {
     "title": "Roronoa Zoro OP18-092",
     "url": "https://www.pricecharting.com/game/one-piece-dominance-of-god/roronoa-zoro-op18-092",
-    "ungraded": 0.71,
+    "ungraded": 0.75,
     "psa10": null,
     "volume": "2 sales per week",
     "recentSales": [
+     {
+      "date": "2026-12-13",
+      "price": 0.49,
+      "title": "Roronoa Zoro (092) #OP18-092 Near Mint English"
+     },
+     {
+      "date": "2026-12-08",
+      "price": 0.05,
+      "title": "Roronoa Zoro (092) #OP18-092 Near Mint English"
+     },
      {
       "date": "2026-12-03",
       "price": 0.18,
@@ -8894,9 +8919,77 @@
    "id": "724684",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.22,
-   "tcgLow": 0.05,
-   "tcgMid": 0.25,
+   "tcgMarket": 0.18,
+   "tcgLow": 0.01,
+   "tcgMid": 0.21,
+   "soldAnyFinish": false
+  },
+  {
+   "productId": 738542,
+   "name": "Roronoa Zoro",
+   "baseName": "Roronoa Zoro",
+   "variant": "Standard",
+   "number": "ST37-008",
+   "set": "ST-37: Starter Deck 37 The Desert Princess and the Pirates",
+   "setCode": "ST-37",
+   "don": false,
+   "rarity": "C",
+   "cost": "2",
+   "color": "Red",
+   "type": "Character",
+   "power": "4000",
+   "counter": "",
+   "attribute": "Slash",
+   "subtypes": "Alabasta;Straw Hat Crew",
+   "effect": "[DON!! x1] This Character gains +1000 power.",
+   "released": "2026-12-18",
+   "imageRemote": "https://tcgplayer-cdn.tcgplayer.com/product/738542_in_1000x1000.jpg",
+   "tcgplayerUrl": "https://www.tcgplayer.com/product/738542/one-piece-card-game-st-37-starter-deck-37-the-desert-princess-and-the-pirates-roronoa-zoro",
+   "image": "images/738542.png",
+   "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=ST37-008+Roronoa+Zoro+one+piece+-japanese&LH_Sold=1&LH_Complete=1",
+   "collectrUrl": "https://app.getcollectr.com/?query=Roronoa%20Zoro%20ST37-008",
+   "pricechartingUrl": "https://www.pricecharting.com/search-products?type=prices&q=Zoro+ST37-008",
+   "sold": null,
+   "id": "738542",
+   "foil": false,
+   "finish": "",
+   "tcgMarket": null,
+   "tcgLow": null,
+   "tcgMid": null,
+   "soldAnyFinish": false
+  },
+  {
+   "productId": 738927,
+   "name": "Roronoa Zoro",
+   "baseName": "Roronoa Zoro",
+   "variant": "Standard",
+   "number": "EB06-009",
+   "set": "EB06: Extra Booster East Blue",
+   "setCode": "EB06",
+   "don": false,
+   "rarity": "SR",
+   "cost": "2",
+   "color": "Red",
+   "type": "Character",
+   "power": "1000",
+   "counter": "1000",
+   "attribute": "Slash",
+   "subtypes": "Straw Hat Crew;East Blue",
+   "effect": "[Once Per Turn] If your Character would be removed from the field by your opponent's effect, you may trash 2 cards fron from your hand instead.\r\n [On Play]  You may trash 2 Character cards with 2000 power or less from your hand:  If your Leader has the {Straw Hat Crew} type, draw 4 cards.",
+   "released": "2027-01-29",
+   "imageRemote": "https://tcgplayer-cdn.tcgplayer.com/product/738927_in_1000x1000.jpg",
+   "tcgplayerUrl": "https://www.tcgplayer.com/product/738927/one-piece-card-game-eb06-extra-booster-east-blue-roronoa-zoro",
+   "image": "https://tcgplayer-cdn.tcgplayer.com/product/738927_in_1000x1000.jpg",
+   "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=EB06-009+Roronoa+Zoro+one+piece+-japanese&LH_Sold=1&LH_Complete=1",
+   "collectrUrl": "https://app.getcollectr.com/?query=Roronoa%20Zoro%20EB06-009",
+   "pricechartingUrl": "https://www.pricecharting.com/search-products?type=prices&q=Zoro+EB06-009",
+   "sold": null,
+   "id": "738927",
+   "foil": false,
+   "finish": "",
+   "tcgMarket": null,
+   "tcgLow": null,
+   "tcgMid": null,
    "soldAnyFinish": false
   }
  ]
