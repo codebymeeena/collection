@@ -13,6 +13,15 @@ const Golf = (() => {
     { name: "Tom", rank: 3, top: false },
     { name: "Lao", rank: 3, top: false },
     { name: "Jordyn", rank: 4, top: false, long: true },
+    { name: "Nathan", rank: 3, top: false },
+    { name: "Chris R.", rank: 5, top: true, long: true },
+    { name: "Chris", rank: 5, top: false, long: true },
+    { name: "Ty", rank: 3, top: false },
+    { name: "Brett", rank: 5, top: true, long: true },
+    { name: "Kevin", rank: 5, top: true, long: true },
+    { name: "Bob", rank: 3, top: false },
+    { name: "Matt", rank: 5, top: true, long: true },
+    { name: "Tito Boy", rank: 4, top: false, long: true },
   ];
   const mergeRegulars = (mine, extra) => [...mine, ...extra.filter((e) => !mine.some((m) => m.name.toLowerCase() === e.name.toLowerCase()))]
     .sort((a, b) => a.name.localeCompare(b.name));
