@@ -669,7 +669,7 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
 .golf-form.added { animation: golf-slide .35s ease-out; }
 @keyframes golf-slide { from { opacity: .3; transform: translateX(40px); } to { opacity: 1; transform: none; } }
 @media (max-width: 760px) {
-  .golf-steps { display: flex; gap: 6px; position: sticky; top: 0; z-index: 4; padding: 8px 0; background: var(--bg); scroll-margin-top: 0; }
+  .golf-steps { display: flex; gap: 6px; padding: 8px 0; scroll-margin-top: 0; }
   .golf-steps button { flex: 1; font: inherit; font-weight: 700; padding: 10px 8px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--panel); color: var(--ink); }
   .golf-steps button.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
   #golfCols { display: flex !important; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; align-items: flex-start;
@@ -677,6 +677,7 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
   #golfCols::-webkit-scrollbar { display: none; }
   #golfCols > section { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; min-width: 0; }
   .golf-next { display: block; width: 100%; margin-top: 14px; font: inherit; font-weight: 700; font-size: 17px; padding: 14px; border-radius: 14px;
-    border: none; background: var(--accent); color: var(--accent-ink); position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+    border: none; background: var(--accent); color: var(--accent-ink); }
   .golf-next[hidden] { display: none; }
 }
+#golfCols .golf-next { background: var(--accent); color: var(--accent-ink); border: none; }
