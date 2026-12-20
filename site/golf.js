@@ -22,7 +22,8 @@ const Golf = (() => {
     try { return normalize(JSON.parse(localStorage.getItem(KEY) || "{}")); } catch { return normalize({}); }
   }
   function normalize(s) {
-    return { players: s.players || [], teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
+    // regulars: golfers who come most weeks, kept between games so they can be added with one tap.
+    return { players: s.players || [], regulars: s.regulars || [], teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
       result: s.result || (s.teams ? { mode: "teams", teams: s.teams, bays: null } : null) };
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
@@ -179,7 +180,9 @@ const Golf = (() => {
       <main class="biz">
         <div class="golf-cols">
           <section class="panel">
-            <h2>Players</h2>
+            <div class="golf-panel-head"><h2>Players</h2>
+              <button type="button" id="golfNew" class="golf-new">🆕 New game</button></div>
+            <div id="golfRegulars"></div>
             <form id="golfForm" class="golf-form">
               <label>Name <input name="name" placeholder="e.g. Sam" autocomplete="off" required></label>
               <label>Rank <select name="rank" required>
@@ -191,6 +194,7 @@ const Golf = (() => {
               <div class="golf-checks">
                 <label class="golf-top"><input type="checkbox" name="top"> <span>⭐ Top player</span></label>
                 <label class="golf-top"><input type="checkbox" name="long"> <span>💥 Long hitter</span></label>
+                <label class="golf-top"><input type="checkbox" name="regular" checked> <span>📒 Save to regulars</span></label>
               </div>
               <div class="golf-form-actions">
                 <button class="primary" id="golfAdd">Add player</button>
@@ -238,10 +242,63 @@ const Golf = (() => {
         if (editing === i) stopEdit(); else if (editing > i) editing--;
         save(); render();
       }
-      if (e.target.closest(".golf-clear") && confirm("Remove every player?")) {
-        state.players = []; state.result = null; stopEdit(); save(); render();
-      }
     });
+    // New game: clear this week's players and teams; regulars stay.
+    $("#golfNew").addEventListener("click", () => {
+      if (readOnly || !state.players.length && !state.result) return;
+      if (!confirm("Start a new game? This clears this week's players and teams. Your regulars stay saved.")) return;
+      state.players = []; state.result = null; stopEdit(); msg(""); save(); render();
+    });
+    $("#golfRegulars").addEventListener("click", (e) => {
+      if (readOnly) return;
+      const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.reg != null) {
+        const r = state.regulars[+b.dataset.reg];
+        if (b.closest(".golf-reg-list").classList.contains("editing")) {
+          if (confirm(`Remove ${r.name} from your regulars? (They stay in this week's game if they're in it.)`)) { state.regulars.splice(+b.dataset.reg, 1); save(); render(); }
+          return;
+        }
+        if (inGame(r.name)) return;
+        state.players.push(playerFrom(r)); state.result = null; save(); render();
+      }
+      if (b.id === "golfAddAll") {
+        const add = state.regulars.filter((r) => !inGame(r.name));
+        if (!add.length) return;
+        state.players.push(...add.map(playerFrom)); state.result = null; save(); render();
+      }
+      if (b.id === "golfRegEdit") { regEditing = !regEditing; render(); }
+    });
+  }
+
+  // ---------- Regulars ----------
+  let regEditing = false;
+  const sameName = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
+  const inGame = (name) => state.players.some((p) => sameName(p.name, name));
+  const regularIndex = (name) => state.regulars.findIndex((r) => sameName(r.name, name));
+  const playerFrom = (r) => ({ name: r.name, rank: r.rank, top: !!r.top, ...(r.long && { long: true }), ...(r.drive && { drive: r.drive }) });
+  // Add or update a regular (renaming keeps the same entry).
+  function saveRegular(p, oldName = p.name) {
+    const entry = { name: p.name, rank: p.rank, top: !!p.top, ...(p.long && { long: true }), ...(p.drive && { drive: p.drive }) };
+    const i = regularIndex(oldName) >= 0 ? regularIndex(oldName) : regularIndex(p.name);
+    if (i >= 0) state.regulars[i] = entry; else state.regulars.push(entry);
+    state.regulars.sort((a, b) => a.name.localeCompare(b.name));
+  }
+  function renderRegulars() {
+    const R = state.regulars;
+    if (readOnly) { $("#golfRegulars").innerHTML = ""; return; }
+    const waiting = R.filter((r) => !inGame(r.name)).length;
+    $("#golfRegulars").innerHTML = `<div class="golf-regs">
+      <div class="golf-regs-head"><b>📒 Regulars</b><span class="meta">${R.length ? (regEditing ? "Tap ✕ to remove someone" : "Tap a name to add them to this game") : ""}</span>
+        ${R.length ? `<span class="golf-regs-btns">${waiting && !regEditing ? `<button type="button" id="golfAddAll">＋ Add all (${waiting})</button>` : ""}
+          <button type="button" id="golfRegEdit">${regEditing ? "Done" : "Edit list"}</button></span>` : ""}</div>
+      ${R.length ? `<div class="golf-reg-list ${regEditing ? "editing" : ""}">${R.map((r, i) => {
+        const here = inGame(r.name);
+        return `<button type="button" class="golf-reg ${here && !regEditing ? "here" : ""}" data-reg="${i}" ${here && !regEditing ? 'aria-disabled="true"' : ""}>
+          <span class="golf-rank r${r.rank}">${r.rank}</span>${esc(r.name)}${r.top ? " ⭐" : ""}${r.long ? " 💥" : ""}
+          <span class="golf-reg-mark">${regEditing ? "✕" : here ? "✓" : "＋"}</span></button>`;
+      }).join("")}</div>`
+      : `<p class="meta">No regulars yet. Add a player below with "📒 Save to regulars" ticked and they'll be here next week.</p>`}
+    </div>`;
   }
 
   function msg(text) { $("#golfMsg").textContent = text || ""; }
@@ -273,6 +330,8 @@ const Golf = (() => {
       player.group = p.group;
     }
     if (old) state.players[editing] = player; else state.players.push(player);
+    // Keep regulars up to date (rank, distance…), or save a new one.
+    if (f.regular.checked) saveRegular(player, old?.name);
     tidyGroups();
     state.result = null;
     stopEdit();
@@ -285,6 +344,7 @@ const Golf = (() => {
     editing = i;
     const f = $("#golfForm"), p = state.players[i];
     f.name.value = p.name; f.rank.value = p.rank; f.top.checked = p.top; f.long.checked = !!p.long; f.drive.value = p.drive || "";
+    f.regular.checked = regularIndex(p.name) >= 0;
     partnerOptions(p.name, mates(p)[0]?.name || "");
     $("#golfAdd").textContent = "Save changes";
     $("#golfCancel").hidden = false;
@@ -377,16 +437,17 @@ const Golf = (() => {
     $("#golfCountWrap").hidden = state.mode !== "teams";
     $("#golfPlan").textContent = planText();
 
+    renderRegulars();
+    $("#golfNew").hidden = readOnly;
     $("#golfList").innerHTML = P.length ? `
       <div class="golf-list">${P.map((p, i) => `
         <div class="golf-row" data-i="${i}">
           <span class="golf-rank r${p.rank}" title="Rank ${p.rank}">${p.rank}</span>
-          <span class="golf-name">${esc(p.name)}${p.top ? ' <span title="Top player">⭐</span>' : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}</span>
+          <span class="golf-name">${esc(p.name)}${p.top ? ' <span title="Top player">⭐</span>' : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}${regularIndex(p.name) >= 0 ? ' <span class="golf-reg-badge" title="Saved in your regulars">📒</span>' : ""}</span>
           <button type="button" class="golf-edit">Edit</button>
           <button type="button" class="golf-del" aria-label="Remove ${esc(p.name)}">✕</button>
         </div>`).join("")}
-      </div>
-      <div class="golf-row" data-i="-1"><button type="button" class="golf-clear">Remove everyone</button></div>`
+      </div>`
       : `<p class="meta">No players yet — add everyone, then make teams.</p>`;
 
     $("#golfWarn").innerHTML = (r?.warnings || []).map(esc).join("<br>");

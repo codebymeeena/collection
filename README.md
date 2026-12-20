@@ -105,6 +105,11 @@ Exercises, photos and instructions come from [free-exercise-db](https://github.c
 (public domain), trimmed into `site/data/exercises.json`. Photos load from GitHub. Saved in the browser and
 synced with ☁ Sync.
 
+**📒 Regulars & New game:** golfers added with "Save to regulars" ticked (the default) are kept in a regulars
+list with their rank, top-player / long-hitter flags and driving distance. Tap a regular to add them to this
+week's game (or "Add all"); editing a regular in a game updates their saved details; "Edit list" removes one.
+**🆕 New game** clears this week's players and teams but keeps the regulars.
+
 ## How it works
 
 - `scripts/fetch_cards.py` pulls the card list, pictures and TCGplayer prices from
