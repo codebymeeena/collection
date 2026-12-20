@@ -4,6 +4,18 @@
 // 2v2 / 3v3 games with two evenly matched teams per bay. Saved in this browser and synced with ☁ Sync.
 const Golf = (() => {
   const KEY = "golf-scramble-v1";
+  // Rank 5 = single handicap … 1 = 30+. Edit or remove any of them in the Regulars list.
+  const STARTING_REGULARS = [
+    { name: "Renell", rank: 5, top: true, long: true },
+    { name: "Bryan", rank: 4, top: false },
+    { name: "Curtis", rank: 2, top: false },
+    { name: "Peter", rank: 3, top: false },
+    { name: "Tom", rank: 3, top: false },
+    { name: "Lao", rank: 3, top: false },
+    { name: "Jordyn", rank: 4, top: false, long: true },
+  ];
+  const mergeRegulars = (mine, extra) => [...mine, ...extra.filter((e) => !mine.some((m) => m.name.toLowerCase() === e.name.toLowerCase()))]
+    .sort((a, b) => a.name.localeCompare(b.name));
   const RANKS = { 1: "1 · 30+ handicap", 2: "2", 3: "3 · ~20 handicap", 4: "4", 5: "5 · 10 or less" };
   const MODES = { teams: "Teams", bay2: "2v2 bays", bay3: "3v3 bays" };
   // Rough driving distance (yards) for a rank, used when a player's distance isn't filled in;
@@ -23,7 +35,9 @@ const Golf = (() => {
   }
   function normalize(s) {
     // regulars: golfers who come most weeks, kept between games so they can be added with one tap.
-    return { players: s.players || [], regulars: s.regulars || [], teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
+    // The first time, the list starts with the scramble's regulars.
+    return { players: s.players || [], regulars: s.regularsStarted ? s.regulars || [] : mergeRegulars(s.regulars || [], STARTING_REGULARS),
+      regularsStarted: true, teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
       result: s.result || (s.teams ? { mode: "teams", teams: s.teams, bays: null } : null) };
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
