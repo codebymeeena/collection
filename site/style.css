@@ -649,11 +649,34 @@ body.viewonly #dmpAddItem, body.viewonly .dmp-item .del { display: none !importa
 .golf-reg .golf-rank { width: 22px; height: 22px; font-size: 12px; }
 .golf-reg-mark { color: var(--accent); font-weight: 700; }
 .golf-reg.here { opacity: .5; cursor: default; }
-.golf-reg-list.editing .golf-reg { border-color: #c8423b; }
-.golf-reg-list.editing .golf-reg-mark { color: #c8423b; }
 .golf-reg-badge { font-size: 13px; }
 @media (max-width: 640px) {
   .golf-reg { font-size: 15px; padding: 7px 12px 7px 6px; }
   .golf-regs-btns { margin-left: 0; width: 100%; }
   .golf-regs-btns button { flex: 1; padding: 8px 10px; }
+}
+.golf-reg.editable { padding: 0; gap: 0; overflow: hidden; }
+.golf-reg.editable button { font: inherit; border: none; background: none; color: inherit; cursor: pointer; padding: 5px 8px; display: inline-flex; align-items: center; gap: 6px; }
+.golf-reg.editable .golf-reg-name { padding-left: 5px; }
+.golf-reg.editable .golf-reg-x { color: #c8423b; font-weight: 700; border-left: 1px solid var(--line); padding: 5px 10px; }
+.golf-reg.current { border-color: var(--accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 30%, transparent); }
+
+/* Golf on phones: two swipeable screens (Players → Teams) */
+.golf-steps, .golf-next { display: none; }
+.golf-toast { margin: 0; height: 0; overflow: hidden; color: var(--accent); font-weight: 650; opacity: 0; }
+.golf-toast.show { height: auto; margin: 6px 0; animation: golf-toast 2.6s ease forwards; }
+@keyframes golf-toast { 0% { opacity: 0; transform: translateY(-4px); } 10%, 75% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+.golf-form.added { animation: golf-slide .35s ease-out; }
+@keyframes golf-slide { from { opacity: .3; transform: translateX(40px); } to { opacity: 1; transform: none; } }
+@media (max-width: 760px) {
+  .golf-steps { display: flex; gap: 6px; position: sticky; top: 0; z-index: 4; padding: 8px 0; background: var(--bg); scroll-margin-top: 0; }
+  .golf-steps button { flex: 1; font: inherit; font-weight: 700; padding: 10px 8px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--panel); color: var(--ink); }
+  .golf-steps button.active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  #golfCols { display: flex !important; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; align-items: flex-start;
+    margin: 0 -12px; padding: 0 12px 4px; scroll-padding: 0 12px; overscroll-behavior-x: contain; }
+  #golfCols::-webkit-scrollbar { display: none; }
+  #golfCols > section { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; min-width: 0; }
+  .golf-next { display: block; width: 100%; margin-top: 14px; font: inherit; font-weight: 700; font-size: 17px; padding: 14px; border-radius: 14px;
+    border: none; background: var(--accent); color: var(--accent-ink); position: sticky; bottom: calc(76px + env(safe-area-inset-bottom)); box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .golf-next[hidden] { display: none; }
 }

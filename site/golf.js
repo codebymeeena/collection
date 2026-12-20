@@ -6,7 +6,7 @@ const Golf = (() => {
   const KEY = "golf-scramble-v1";
   // Rank 5 = single handicap … 1 = 30+. Edit or remove any of them in the Regulars list.
   const STARTING_REGULARS = [
-    { name: "Renell", rank: 5, top: true, long: true },
+    { name: "Renell", rank: 5, top: false, long: true },
     { name: "Bryan", rank: 4, top: false },
     { name: "Curtis", rank: 2, top: false },
     { name: "Peter", rank: 3, top: false },
@@ -14,15 +14,26 @@ const Golf = (() => {
     { name: "Lao", rank: 3, top: false },
     { name: "Jordyn", rank: 4, top: false, long: true },
     { name: "Nathan", rank: 3, top: false },
-    { name: "Chris R.", rank: 5, top: true, long: true },
+    { name: "Chris R.", rank: 5, top: false, long: true },
     { name: "Chris", rank: 5, top: false, long: true },
     { name: "Ty", rank: 3, top: false },
-    { name: "Brett", rank: 5, top: true, long: true },
-    { name: "Kevin", rank: 5, top: true, long: true },
+    { name: "Brett", rank: 5, top: false, long: true, ace: true },
+    { name: "Kevin", rank: 5, top: false, long: true },
     { name: "Bob", rank: 3, top: false },
-    { name: "Matt", rank: 5, top: true, long: true },
+    { name: "Matt", rank: 5, top: false, long: true },
     { name: "Tito Boy", rank: 4, top: false, long: true },
   ];
+  // First visit: start with the scramble's regulars. Lists started before the Ace option existed:
+  // Brett becomes the ace and the other 5s stop being top players (only if they were still as first saved).
+  function updateRegulars(s) {
+    if (!s.regularsStarted) return mergeRegulars(s.regulars || [], STARTING_REGULARS);
+    const regs = s.regulars || [];
+    if ((s.regularsSeed || 1) < 2) for (const r of regs) {
+      if (r.name === "Brett" && r.top) { r.top = false; r.ace = true; }
+      if (["Renell", "Chris R.", "Kevin", "Matt"].includes(r.name) && r.top && r.rank === 5) r.top = false;
+    }
+    return regs;
+  }
   const mergeRegulars = (mine, extra) => [...mine, ...extra.filter((e) => !mine.some((m) => m.name.toLowerCase() === e.name.toLowerCase()))]
     .sort((a, b) => a.name.localeCompare(b.name));
   const RANKS = { 1: "1 · 30+ handicap", 2: "2", 3: "3 · ~20 handicap", 4: "4", 5: "5 · 10 or less" };
@@ -45,8 +56,7 @@ const Golf = (() => {
   function normalize(s) {
     // regulars: golfers who come most weeks, kept between games so they can be added with one tap.
     // The first time, the list starts with the scramble's regulars.
-    return { players: s.players || [], regulars: s.regularsStarted ? s.regulars || [] : mergeRegulars(s.regulars || [], STARTING_REGULARS),
-      regularsStarted: true, teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
+    return { players: s.players || [], regulars: updateRegulars(s), regularsStarted: true, regularsSeed: 2, teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
       result: s.result || (s.teams ? { mode: "teams", teams: s.teams, bays: null } : null) };
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
@@ -107,8 +117,11 @@ const Golf = (() => {
   function buildTeams(players, sizes, warnings, bays = null) {
     const count = sizes.length;
     const biggest = Math.max(...sizes);
-    const rank = (u) => u.reduce((s, p) => s + p.rank, 0);
-    const tops = (u) => u.filter((p) => p.top).length;
+    // An ace counts as stronger than a 5 and is spread out like a top player.
+    const eff = (p) => (p.ace ? 6.5 : p.rank);
+    const rank = (u) => u.reduce((s, p) => s + eff(p), 0);
+    const tops = (u) => u.filter((p) => p.top || p.ace).length;
+    const leads = (u) => u.filter((p) => p.leader).length;
     const longs = (u) => u.filter((p) => p.long).length;
 
     const groups = new Map();
@@ -129,6 +142,7 @@ const Golf = (() => {
     const total = (t) => t.reduce((s, u) => s + rank(u), 0);
     const teamTops = (t) => t.reduce((s, u) => s + tops(u), 0);
     const teamLongs = (t) => t.reduce((s, u) => s + longs(u), 0);
+    const teamLeads = (t) => t.reduce((s, u) => s + leads(u), 0);
     function place(u) {
       const open = teams.map((t, i) => ({ i, room: sizes[i] - size(t) })).filter((x) => x.room >= u.length);
       if (!open.length) { // no team has room for the whole unit (rare): seat them one by one
@@ -138,6 +152,7 @@ const Golf = (() => {
       }
       const best = open.sort((a, b) =>
         (tops(u) ? teamTops(teams[a.i]) - teamTops(teams[b.i]) : 0) ||
+        (leads(u) ? teamLeads(teams[a.i]) - teamLeads(teams[b.i]) : 0) ||
         (longs(u) ? teamLongs(teams[a.i]) - teamLongs(teams[b.i]) : 0) ||
         total(teams[a.i]) / sizes[a.i] - total(teams[b.i]) / sizes[b.i] ||
         b.room - a.room || Math.random() - 0.5)[0];
@@ -145,7 +160,7 @@ const Golf = (() => {
     }
     // Units with a top player first (to spread them), then long hitters, then partners (harder to fit), then strongest.
     shuffle(units)
-      .sort((a, b) => (tops(b) > 0) - (tops(a) > 0) || (longs(b) > 0) - (longs(a) > 0) || b.length - a.length || rank(b) / b.length - rank(a) / a.length)
+      .sort((a, b) => (tops(b) > 0) - (tops(a) > 0) || (leads(b) > 0) - (leads(a) > 0) || (longs(b) > 0) - (longs(a) > 0) || b.length - a.length || rank(b) / b.length - rank(a) / a.length)
       .forEach(place);
 
     const avg = (t) => total(t) / Math.max(size(t), 1);
@@ -160,15 +175,28 @@ const Golf = (() => {
     // Teams: gap between the strongest and weakest team. Bays: the biggest gap inside any bay
     // (then the total, so every bay gets as even as it can).
     const all = teams.map((_, i) => i);
-    const spread = bays
+    // Rules that come before evenness: an ace's team gets at least 2 players ranked 1–2 (as many as there are),
+    // and every team gets a leader when there are enough leaders.
+    const everyone = teams.flat(2);
+    const lowCount = everyone.filter((p) => !p.ace && p.rank <= 2).length;
+    const aceCount = everyone.filter((p) => p.ace).length;
+    const lowsPerAce = aceCount ? Math.min(2, Math.floor(lowCount / aceCount), Math.min(...sizes) - 1) : 0; // a 2-player team only has room for 1
+    const leaderRule = everyone.filter((p) => p.leader).length >= count;
+    const rules = () => teams.reduce((pen, t) => {
+      const ppl = t.flat(), aces = ppl.filter((p) => p.ace).length;
+      const lows = ppl.filter((p) => !p.ace && p.rank <= 2).length;
+      return pen + Math.max(0, aces * lowsPerAce - lows) + (leaderRule && !ppl.some((p) => p.leader) ? 1 : 0);
+    }, 0);
+    const even = bays
       ? () => { const g = bays.map(gap); return Math.max(...g) * 1000 + g.reduce((a, b) => a + b, 0) + gap(all) / 1000; }
       : () => gap(all);
+    const spread = () => rules() * 1e7 + even();
     for (let round = 0; round < 200; round++) {
       let low = spread(), swap = null;
       for (let i = 0; i < count; i++) for (let j = i + 1; j < count; j++)
         for (let x = 0; x < teams[i].length; x++) for (let y = 0; y < teams[j].length; y++) {
           const u = teams[i][x], v = teams[j][y];
-          if (u.length !== v.length || tops(u) !== tops(v) || longs(u) !== longs(v) ||
+          if (u.length !== v.length || tops(u) !== tops(v) || longs(u) !== longs(v) || (!leaderRule && leads(u) !== leads(v)) ||
               rank(u) === rank(v) && u.reduce((a, p) => a + driveOf(p), 0) === v.reduce((a, p) => a + driveOf(p), 0)) continue;
           teams[i][x] = v; teams[j][y] = u;
           const s = spread();
@@ -201,7 +229,11 @@ const Golf = (() => {
         <div class="stats" id="golfStats"></div>
       </header>
       <main class="biz">
-        <div class="golf-cols">
+        <div class="golf-steps" id="golfSteps" role="tablist">
+          <button type="button" data-step="0" class="active">① Players <span id="golfStepCount"></span></button>
+          <button type="button" data-step="1">② Teams</button>
+        </div>
+        <div class="golf-cols" id="golfCols">
           <section class="panel">
             <div class="golf-panel-head"><h2>Players</h2>
               <button type="button" id="golfNew" class="golf-new">🆕 New game</button></div>
@@ -217,6 +249,8 @@ const Golf = (() => {
               <div class="golf-checks">
                 <label class="golf-top"><input type="checkbox" name="top"> <span>⭐ Top player</span></label>
                 <label class="golf-top"><input type="checkbox" name="long"> <span>💥 Long hitter</span></label>
+                <label class="golf-top"><input type="checkbox" name="leader"> <span>🎖️ Leader</span></label>
+                <label class="golf-top"><input type="checkbox" name="ace"> <span>👑 Ace <small class="meta">(better than every 5)</small></span></label>
                 <label class="golf-top"><input type="checkbox" name="regular" checked> <span>📒 Save to regulars</span></label>
               </div>
               <div class="golf-form-actions">
@@ -224,9 +258,11 @@ const Golf = (() => {
                 <button type="button" id="golfCancel" hidden>Cancel</button>
               </div>
             </form>
-            <p class="meta">🔗 Partners always end up on the same team. ⭐ Top players and 💥 long hitters are spread across teams, and driving distances are evened out (the longest drive on each team most of all). All optional — without a distance, one is guessed from the rank.</p>
+            <p class="golf-toast" id="golfToast" aria-live="polite"></p>
+            <p class="meta">🔗 Partners always end up on the same team. ⭐ Top players, 🎖️ leaders and 💥 long hitters are spread across teams (every team gets a leader when there are enough), and driving distances are evened out. 👑 An ace counts as stronger than a 5 and always gets 2 players ranked 1–2. All optional — without a distance, one is guessed from the rank.</p>
             <p class="sync-err" id="golfMsg"></p>
             <div id="golfList"></div>
+            <button type="button" class="golf-next" id="golfNext">🏌️ Make teams →</button>
           </section>
           <section class="panel">
             <div class="golf-teams-head">
@@ -252,6 +288,15 @@ const Golf = (() => {
       if (b && !readOnly) { state.mode = b.dataset.mode; save(); render(); }
     });
     $("#golfGenerate").addEventListener("click", generate);
+    // Phones: Players and Teams are two screens side by side — swipe or tap the steps.
+    const cols = $("#golfCols");
+    const goStep = (i) => { cols.scrollTo({ left: i * cols.clientWidth, behavior: "smooth" }); $("#golfSteps").scrollIntoView({ behavior: "smooth", block: "start" }); };
+    $("#golfSteps").addEventListener("click", (e) => { const b = e.target.closest("[data-step]"); if (b) goStep(+b.dataset.step); });
+    cols.addEventListener("scroll", () => {
+      const i = Math.round(cols.scrollLeft / Math.max(cols.clientWidth, 1));
+      document.querySelectorAll("#golfSteps button").forEach((b) => b.classList.toggle("active", +b.dataset.step === i));
+    }, { passive: true });
+    $("#golfNext").addEventListener("click", () => { generate(); if (state.result) goStep(1); });
     $("#golfCopy").addEventListener("click", copyTeams);
     $("#golfList").addEventListener("click", (e) => {
       const row = e.target.closest("[data-i]");
@@ -275,12 +320,17 @@ const Golf = (() => {
     $("#golfRegulars").addEventListener("click", (e) => {
       if (readOnly) return;
       const b = e.target.closest("button"); if (!b) return;
+      if (b.dataset.regdel != null) {
+        const r = state.regulars[+b.dataset.regdel];
+        if (confirm(`Remove ${r.name} from your regulars? (They stay in this week's game if they're in it.)`)) {
+          if (editingReg === +b.dataset.regdel) stopEdit();
+          state.regulars.splice(+b.dataset.regdel, 1); save(); render();
+        }
+        return;
+      }
+      if (b.dataset.regedit != null) return startEditRegular(+b.dataset.regedit);
       if (b.dataset.reg != null) {
         const r = state.regulars[+b.dataset.reg];
-        if (b.closest(".golf-reg-list").classList.contains("editing")) {
-          if (confirm(`Remove ${r.name} from your regulars? (They stay in this week's game if they're in it.)`)) { state.regulars.splice(+b.dataset.reg, 1); save(); render(); }
-          return;
-        }
         if (inGame(r.name)) return;
         state.players.push(playerFrom(r)); state.result = null; save(); render();
       }
@@ -295,13 +345,31 @@ const Golf = (() => {
 
   // ---------- Regulars ----------
   let regEditing = false;
+  let editingReg = null; // index of the regular being edited in the form (not part of this game's list)
+  function startEditRegular(i) {
+    stopEdit();
+    editingReg = i;
+    const f = $("#golfForm"), r = state.regulars[i];
+    f.name.value = r.name; f.rank.value = r.rank; f.top.checked = !!r.top; f.long.checked = !!r.long; f.drive.value = r.drive || "";
+    f.ace.checked = !!r.ace; f.leader.checked = !!r.leader;
+    f.regular.checked = true; f.regular.disabled = true;
+    $("#golfAdd").textContent = "Save regular";
+    $("#golfCancel").hidden = false;
+    f.classList.add("editing");
+    msg(`Editing ${r.name} in your regulars${inGame(r.name) ? " (also updates them in this game)" : ""}.`);
+    f.scrollIntoView({ behavior: "smooth", block: "center" });
+    f.name.focus({ preventScroll: true });
+  }
   const sameName = (a, b) => a.trim().toLowerCase() === b.trim().toLowerCase();
   const inGame = (name) => state.players.some((p) => sameName(p.name, name));
   const regularIndex = (name) => state.regulars.findIndex((r) => sameName(r.name, name));
-  const playerFrom = (r) => ({ name: r.name, rank: r.rank, top: !!r.top, ...(r.long && { long: true }), ...(r.drive && { drive: r.drive }) });
+  const flagsOf = (x) => ({ top: !!x.top, ...(x.long && { long: true }), ...(x.ace && { ace: true }), ...(x.leader && { leader: true }) });
+  const formFlags = (f) => flagsOf({ top: f.top.checked, long: f.long.checked, ace: f.ace.checked, leader: f.leader.checked });
+  const badges = (x) => `${x.ace ? " 👑" : ""}${x.top ? " ⭐" : ""}${x.leader ? " 🎖️" : ""}${x.long ? " 💥" : ""}`;
+  const playerFrom = (r) => ({ name: r.name, rank: r.rank, ...flagsOf(r), ...(r.drive && { drive: r.drive }) });
   // Add or update a regular (renaming keeps the same entry).
   function saveRegular(p, oldName = p.name) {
-    const entry = { name: p.name, rank: p.rank, top: !!p.top, ...(p.long && { long: true }), ...(p.drive && { drive: p.drive }) };
+    const entry = { name: p.name, rank: p.rank, ...flagsOf(p), ...(p.drive && { drive: p.drive }) };
     const i = regularIndex(oldName) >= 0 ? regularIndex(oldName) : regularIndex(p.name);
     if (i >= 0) state.regulars[i] = entry; else state.regulars.push(entry);
     state.regulars.sort((a, b) => a.name.localeCompare(b.name));
@@ -311,13 +379,16 @@ const Golf = (() => {
     if (readOnly) { $("#golfRegulars").innerHTML = ""; return; }
     const waiting = R.filter((r) => !inGame(r.name)).length;
     $("#golfRegulars").innerHTML = `<div class="golf-regs">
-      <div class="golf-regs-head"><b>📒 Regulars</b><span class="meta">${R.length ? (regEditing ? "Tap ✕ to remove someone" : "Tap a name to add them to this game") : ""}</span>
+      <div class="golf-regs-head"><b>📒 Regulars</b><span class="meta">${R.length ? (regEditing ? "Tap a name to edit, ✕ to remove" : "Tap a name to add them to this game") : ""}</span>
         ${R.length ? `<span class="golf-regs-btns">${waiting && !regEditing ? `<button type="button" id="golfAddAll">＋ Add all (${waiting})</button>` : ""}
           <button type="button" id="golfRegEdit">${regEditing ? "Done" : "Edit list"}</button></span>` : ""}</div>
       ${R.length ? `<div class="golf-reg-list ${regEditing ? "editing" : ""}">${R.map((r, i) => {
         const here = inGame(r.name);
+        if (regEditing) return `<span class="golf-reg editable${editingReg === i ? " current" : ""}">
+          <button type="button" data-regedit="${i}" class="golf-reg-name"><span class="golf-rank r${r.rank}">${r.rank}</span>${esc(r.name)}${badges(r)} ✏️</button>
+          <button type="button" data-regdel="${i}" class="golf-reg-x" aria-label="Remove ${esc(r.name)} from regulars">✕</button></span>`;
         return `<button type="button" class="golf-reg ${here && !regEditing ? "here" : ""}" data-reg="${i}" ${here && !regEditing ? 'aria-disabled="true"' : ""}>
-          <span class="golf-rank r${r.rank}">${r.rank}</span>${esc(r.name)}${r.top ? " ⭐" : ""}${r.long ? " 💥" : ""}
+          <span class="golf-rank r${r.rank}">${r.rank}</span>${esc(r.name)}${badges(r)}
           <span class="golf-reg-mark">${regEditing ? "✕" : here ? "✓" : "＋"}</span></button>`;
       }).join("")}</div>`
       : `<p class="meta">No regulars yet. Add a player below with "📒 Save to regulars" ticked and they'll be here next week.</p>`}
@@ -339,12 +410,26 @@ const Golf = (() => {
     const name = f.name.value.trim();
     const rank = +f.rank.value;
     if (!name || !rank) return msg("Add a name and pick a rank.");
+    if (editingReg != null) { // editing a saved regular
+      const clash = state.regulars.findIndex((r, i) => i !== editingReg && sameName(r.name, name));
+      if (clash >= 0) return msg(`${name} is already one of your regulars.`);
+      const d = Math.round(+f.drive.value) || 0;
+      if (d && (d < 50 || d > 450)) return msg("Driving distance should be in yards (e.g. 230).");
+      const old = state.regulars[editingReg];
+      const entry = { name, rank, ...formFlags(f), ...(d && { drive: d }) };
+      const gi = state.players.findIndex((p) => sameName(p.name, old.name));
+      if (gi >= 0) { state.players[gi] = { ...entry, ...(state.players[gi].group && { group: state.players[gi].group }) }; state.result = null; }
+      state.regulars[editingReg] = entry;
+      state.regulars.sort((a, b) => a.name.localeCompare(b.name));
+      stopEdit(); msg(`Saved ${name} ✓`); save(); render();
+      return;
+    }
     const dupe = state.players.findIndex((p) => p.name.toLowerCase() === name.toLowerCase());
     if (dupe >= 0 && dupe !== editing) return msg(`${name} is already on the list.`);
     const old = editing != null ? state.players[editing] : null;
     const drive = Math.round(+f.drive.value) || 0;
     if (drive && (drive < 50 || drive > 450)) return msg("Driving distance should be in yards (e.g. 230).");
-    const player = { name, rank, top: f.top.checked, ...(f.long.checked && { long: true }), ...(drive && { drive }) };
+    const player = { name, rank, ...formFlags(f), ...(drive && { drive }) };
     const partner = f.partner.value;
     if (partner) {
       // Join the partner's group, or start a new one with them.
@@ -360,6 +445,11 @@ const Golf = (() => {
     stopEdit();
     msg("");
     save(); render();
+    // Quick entry: a little slide + "added" note, ready for the next name.
+    if (!old) {
+      f.classList.remove("added"); void f.offsetWidth; f.classList.add("added");
+      const t = $("#golfToast"); t.textContent = `✓ ${name} added — next player`; t.classList.remove("show"); void t.offsetWidth; t.classList.add("show");
+    }
     f.name.focus();
   }
 
@@ -367,6 +457,7 @@ const Golf = (() => {
     editing = i;
     const f = $("#golfForm"), p = state.players[i];
     f.name.value = p.name; f.rank.value = p.rank; f.top.checked = p.top; f.long.checked = !!p.long; f.drive.value = p.drive || "";
+    f.ace.checked = !!p.ace; f.leader.checked = !!p.leader;
     f.regular.checked = regularIndex(p.name) >= 0;
     partnerOptions(p.name, mates(p)[0]?.name || "");
     $("#golfAdd").textContent = "Save changes";
@@ -376,8 +467,10 @@ const Golf = (() => {
   }
   function stopEdit() {
     editing = null;
+    editingReg = null;
     const f = $("#golfForm");
     f.reset();
+    f.regular.disabled = false;
     partnerOptions("", "");
     $("#golfAdd").textContent = "Add player";
     $("#golfCancel").hidden = true;
@@ -394,6 +487,11 @@ const Golf = (() => {
     const teams = buildTeams(state.players, sizes, warnings, bays);
     const tops = state.players.filter((p) => p.top).length;
     if (tops && tops < teams.length) warnings.push(`Only ${tops} top player${tops > 1 ? "s" : ""} for ${teams.length} teams — some teams won't have one.`);
+    const aces = state.players.filter((p) => p.ace), lows = state.players.filter((p) => !p.ace && p.rank <= 2);
+    if (aces.length && lows.length < aces.length * 2)
+      warnings.push(`👑 ${aces.map((p) => p.name).join(" & ")} should get 2 players ranked 1–2, but there ${lows.length === 1 ? "is only 1" : `are only ${lows.length}`} in this game.`);
+    const leaders = state.players.filter((p) => p.leader).length;
+    if (leaders && leaders < teams.length) warnings.push(`Only ${leaders} leader${leaders > 1 ? "s" : ""} for ${teams.length} teams — some teams won't have one.`);
     const longs = state.players.filter((p) => p.long).length;
     if (longs && longs < teams.length) warnings.push(`Only ${longs} long hitter${longs > 1 ? "s" : ""} for ${teams.length} teams — some teams won't have one.`);
     state.result = { mode: state.mode, teams, bays, warnings };
@@ -402,7 +500,7 @@ const Golf = (() => {
   }
 
   const avgOf = (t) => t.reduce((s, p) => s + p.rank, 0) / t.length;
-  const line = (t) => t.map((p) => `${p.name}${p.top ? " ⭐" : ""}${p.long ? " 💥" : ""} (${p.rank}${p.drive ? `, ${p.drive} yd` : ""})`).join(", ");
+  const line = (t) => t.map((p) => `${p.name}${badges(p)} (${p.rank}${p.drive ? `, ${p.drive} yd` : ""})`).join(", ");
   const longest = (t) => Math.max(...t.map(driveOf));
   const avgDriveOf = (t) => t.reduce((s, p) => s + driveOf(p), 0) / t.length;
   const guessed = (t) => t.some((p) => !p.drive);
@@ -435,7 +533,7 @@ const Golf = (() => {
           <span class="meta">${t.length} players · avg ${avgOf(t).toFixed(1)}${t.some((p) => p.top) ? " · ⭐" : ""}${t.some((p) => p.long) ? ` · 💥${t.filter((p) => p.long).length > 1 ? "×" + t.filter((p) => p.long).length : ""}` : ""}</span></div>
         <div class="meta golf-drive-line">🏌️ longest drive ${yd(longest(t), t.filter((p) => driveOf(p) === longest(t)))} · avg ${yd(avgDriveOf(t), t)}</div>
         <ol>${[...t].sort((a, b) => b.rank - a.rank || a.name.localeCompare(b.name)).map((p) => `<li>
-          <span class="golf-rank r${p.rank}">${p.rank}</span> ${esc(p.name)}${p.top ? " ⭐" : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}</li>`).join("")}</ol>
+          <span class="golf-rank r${p.rank}">${p.rank}</span> ${esc(p.name)}${badges(p)}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}</li>`).join("")}</ol>
       </div>`;
   }
   function groupChip(p, labels) {
@@ -462,11 +560,13 @@ const Golf = (() => {
 
     renderRegulars();
     $("#golfNew").hidden = readOnly;
+    $("#golfStepCount").textContent = P.length ? `(${P.length})` : "";
+    $("#golfNext").hidden = readOnly || P.length < 2;
     $("#golfList").innerHTML = P.length ? `
       <div class="golf-list">${P.map((p, i) => `
         <div class="golf-row" data-i="${i}">
           <span class="golf-rank r${p.rank}" title="Rank ${p.rank}">${p.rank}</span>
-          <span class="golf-name">${esc(p.name)}${p.top ? ' <span title="Top player">⭐</span>' : ""}${p.long ? ' <span title="Long hitter">💥</span>' : ""}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}${regularIndex(p.name) >= 0 ? ' <span class="golf-reg-badge" title="Saved in your regulars">📒</span>' : ""}</span>
+          <span class="golf-name">${esc(p.name)}${badges(p)}${p.drive ? ` <span class="meta">${p.drive} yd</span>` : ""}${groupChip(p, labels)}${regularIndex(p.name) >= 0 ? ' <span class="golf-reg-badge" title="Saved in your regulars">📒</span>' : ""}</span>
           <button type="button" class="golf-edit">Edit</button>
           <button type="button" class="golf-del" aria-label="Remove ${esc(p.name)}">✕</button>
         </div>`).join("")}
