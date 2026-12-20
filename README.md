@@ -105,6 +105,15 @@ Exercises, photos and instructions come from [free-exercise-db](https://github.c
 (public domain), trimmed into `site/data/exercises.json`. Photos load from GitHub. Saved in the browser and
 synced with ☁ Sync.
 
+**📒 Regulars & New game:** golfers added with "Save to regulars" ticked (the default) are kept in a regulars
+list with their rank, top-player / long-hitter flags and driving distance. Tap a regular to add them to this
+week's game (or "Add all"); editing a regular in a game updates their saved details; "Edit list" removes one.
+**🆕 New game** clears this week's players and teams but keeps the regulars.
+**👑 Ace** (better than every 5, e.g. Brett) counts as stronger than a 5 and always gets at least 2 players ranked
+1–2 on his team (as many as there are; 1 in 2-player teams). **🎖️ Leader**: every team gets at least one when
+there are enough leaders. On phones the tab is two swipeable screens, ① Players and ② Teams, with a Make teams button
+that jumps to the result; adding a player shows a quick "added" note, ready for the next name.
+
 ## How it works
 
 - `scripts/fetch_cards.py` pulls the card list, pictures and TCGplayer prices from
