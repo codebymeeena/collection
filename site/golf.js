@@ -28,7 +28,7 @@ const Golf = (() => {
     { name: "Alina", rank: 5, top: false, leader: true },
     { name: "Brad", rank: 3, top: false },
     { name: "Brad S.", rank: 3, top: false },
-    { name: "Chel", rank: 1, top: false },
+    { name: "Chell", rank: 1, top: false },
   ];
   // First visit: start with the scramble's regulars. Lists started before the Ace option existed:
   // Brett becomes the ace and the other 5s stop being top players (only if they were still as first saved).
@@ -40,6 +40,7 @@ const Golf = (() => {
       if (["Renell", "Chris R.", "Kevin", "Matt"].includes(r.name) && r.top && r.rank === 5) r.top = false;
     }
     if ((s.regularsSeed || 1) < 3) regs = mergeRegulars(regs, LATER_REGULARS);
+    if ((s.regularsSeed || 1) < 4) for (const r of regs) if (r.name === "Chel") r.name = "Chell"; // spelling fix
     return regs;
   }
   const mergeRegulars = (mine, extra) => [...mine, ...extra.filter((e) => !mine.some((m) => m.name.toLowerCase() === e.name.toLowerCase()))]
@@ -64,7 +65,7 @@ const Golf = (() => {
   function normalize(s) {
     // regulars: golfers who come most weeks, kept between games so they can be added with one tap.
     // The first time, the list starts with the scramble's regulars.
-    return { players: s.players || [], regulars: updateRegulars(s), regularsStarted: true, regularsSeed: 3, teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
+    return { players: s.players || [], regulars: updateRegulars(s), regularsStarted: true, regularsSeed: 4, teamCount: s.teamCount || 2, mode: MODES[s.mode] ? s.mode : "teams",
       result: s.result || (s.teams ? { mode: "teams", teams: s.teams, bays: null } : null) };
   }
   // notify=false for data that came from the cloud, so it isn't treated as a new edit.
