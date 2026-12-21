@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:47+00:00",
+ "updated": "2026-12-21T18:58+00:00",
  "cards": [
   {
    "productId": "pc-watermelon-luffy-x-eiichiro-oda-signature",
@@ -31,7 +31,7 @@
     "url": "https://www.pricecharting.com/game/one-piece-promo/watermelon-luffy-x-eiichiro-oda-signature",
     "ungraded": 23.86,
     "psa10": 209.0,
-    "volume": "2 sales per week",
+    "volume": "1 sale per week",
     "recentSales": []
    },
    "id": "pc-watermelon-luffy-x-eiichiro-oda-signature",
@@ -72,8 +72,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 300.09,
-   "tcgLow": 793.0,
-   "tcgMid": 1752.13,
+   "tcgLow": 500.0,
+   "tcgMid": 1273.63,
    "soldAnyFinish": false
   },
   {
@@ -105,9 +105,9 @@
    "id": "520776",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 15.77,
+   "tcgMarket": 15.32,
    "tcgLow": 10.0,
-   "tcgMid": 19.25,
+   "tcgMid": 18.5,
    "soldAnyFinish": true
   },
   {
@@ -140,8 +140,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 21.24,
-   "tcgLow": 9.0,
-   "tcgMid": 21.16,
+   "tcgLow": 10.86,
+   "tcgMid": 21.23,
    "soldAnyFinish": true
   },
   {
@@ -173,9 +173,9 @@
    "id": "525667",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 5.36,
-   "tcgLow": 3.89,
-   "tcgMid": 6.67,
+   "tcgMarket": 5.28,
+   "tcgLow": 5.0,
+   "tcgMid": 7.18,
    "soldAnyFinish": false
   },
   {
@@ -207,9 +207,9 @@
    "id": "525668",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 7.71,
-   "tcgLow": 6.36,
-   "tcgMid": 9.64,
+   "tcgMarket": 7.64,
+   "tcgLow": 7.04,
+   "tcgMid": 8.6,
    "soldAnyFinish": false
   },
   {
@@ -275,7 +275,7 @@
    "id": "620151",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 7.87,
+   "tcgMarket": 7.74,
    "tcgLow": 7.25,
    "tcgMid": 9.99,
    "soldAnyFinish": false
@@ -309,9 +309,9 @@
    "id": "624674",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 3.97,
-   "tcgLow": 3.35,
-   "tcgMid": 4.2,
+   "tcgMarket": 3.84,
+   "tcgLow": 3.2,
+   "tcgMid": 4.24,
    "soldAnyFinish": true
   },
   {
@@ -343,9 +343,9 @@
    "id": "624674-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.24,
-   "tcgLow": 3.4,
-   "tcgMid": 4.45,
+   "tcgMarket": 4.11,
+   "tcgLow": 3.25,
+   "tcgMid": 4.35,
    "soldAnyFinish": true
   },
   {
@@ -377,9 +377,9 @@
    "id": "692132",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 42.35,
+   "tcgMarket": 36.94,
    "tcgLow": 28.69,
-   "tcgMid": 33.95,
+   "tcgMid": 35.0,
    "soldAnyFinish": false
   },
   {
@@ -412,7 +412,7 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 67.69,
-   "tcgLow": 33.51,
+   "tcgLow": 30.28,
    "tcgMid": 40.0,
    "soldAnyFinish": false
   },
@@ -445,9 +445,9 @@
    "id": "711010",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 5.61,
-   "tcgLow": 5.6,
-   "tcgMid": 6.9,
+   "tcgMarket": 5.35,
+   "tcgLow": 3.99,
+   "tcgMid": 6.7,
    "soldAnyFinish": false
   },
   {
@@ -479,9 +479,9 @@
    "id": "712745",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 10.47,
-   "tcgLow": 9.99,
-   "tcgMid": 13.5,
+   "tcgMarket": 8.31,
+   "tcgLow": 8.01,
+   "tcgMid": 12.2,
    "soldAnyFinish": false
   },
   {
@@ -513,9 +513,9 @@
    "id": "641620",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1502.37,
+   "tcgMarket": 1655.91,
    "tcgLow": 915.0,
-   "tcgMid": 1105.0,
+   "tcgMid": 1104.46,
    "soldAnyFinish": false
   },
   {
@@ -547,9 +547,9 @@
    "id": "649772",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 19.12,
-   "tcgLow": 14.5,
-   "tcgMid": 23.47,
+   "tcgMarket": 17.7,
+   "tcgLow": 15.99,
+   "tcgMid": 22.12,
    "soldAnyFinish": false
   },
   {
@@ -581,8 +581,8 @@
    "id": "694713",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 477.8,
-   "tcgLow": 245.0,
+   "tcgMarket": 405.7,
+   "tcgLow": 246.5,
    "tcgMid": 491.37,
    "soldAnyFinish": false
   },
@@ -656,9 +656,9 @@
    "id": "514061",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 23.45,
+   "tcgMarket": 23.51,
    "tcgLow": 18.0,
-   "tcgMid": 26.61,
+   "tcgMid": 27.16,
    "soldAnyFinish": false
   },
   {
@@ -690,9 +690,9 @@
    "id": "557296",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 275.79,
-   "tcgLow": 199.99,
-   "tcgMid": 275.79,
+   "tcgMarket": 286.18,
+   "tcgLow": 218.99,
+   "tcgMid": 282.09,
    "soldAnyFinish": false
   },
   {
@@ -782,9 +782,9 @@
    "id": "594591",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 9.09,
-   "tcgLow": 7.48,
-   "tcgMid": 11.86,
+   "tcgMarket": 8.92,
+   "tcgLow": 7.33,
+   "tcgMid": 13.0,
    "soldAnyFinish": false
   },
   {
@@ -874,9 +874,9 @@
    "id": "635479",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 69.35,
-   "tcgLow": 62.0,
-   "tcgMid": 75.25,
+   "tcgMarket": 69.66,
+   "tcgLow": 66.28,
+   "tcgMid": 73.99,
    "soldAnyFinish": false
   },
   {
@@ -966,7 +966,7 @@
    "id": "661695",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.25,
+   "tcgMarket": 1.09,
    "tcgLow": 0.74,
    "tcgMid": 1.51,
    "soldAnyFinish": false
@@ -1058,9 +1058,9 @@
    "id": "649696",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 57.22,
+   "tcgMarket": 57.69,
    "tcgLow": 53.99,
-   "tcgMid": 149.99,
+   "tcgMid": 137.11,
    "soldAnyFinish": false
   },
   {
@@ -1093,8 +1093,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": null,
-   "tcgLow": 2000.0,
-   "tcgMid": 2000.0,
+   "tcgLow": 999.99,
+   "tcgMid": 1000.0,
    "soldAnyFinish": false
   },
   {
@@ -1126,8 +1126,8 @@
    "id": "585986",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 184.89,
-   "tcgLow": 160.51,
+   "tcgMarket": 185.47,
+   "tcgLow": 85.29,
    "tcgMid": 177.37,
    "soldAnyFinish": false
   },
@@ -1161,8 +1161,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": null,
-   "tcgLow": 2000.0,
-   "tcgMid": 2000.0,
+   "tcgLow": 1199.99,
+   "tcgMid": 1600.0,
    "soldAnyFinish": false
   },
   {
@@ -1264,7 +1264,7 @@
    "finish": "Non-foil",
    "tcgMarket": 158.69,
    "tcgLow": 59.7,
-   "tcgMid": 74.45,
+   "tcgMid": 69.99,
    "soldAnyFinish": false
   },
   {
@@ -1572,9 +1572,9 @@
    "id": "650706",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.75,
-   "tcgLow": 1.39,
-   "tcgMid": 2.95,
+   "tcgMarket": 1.97,
+   "tcgLow": 1.49,
+   "tcgMid": 2.99,
    "soldAnyFinish": false
   },
   {
@@ -1664,9 +1664,9 @@
    "id": "635473",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 288.68,
-   "tcgLow": 248.98,
-   "tcgMid": 331.87,
+   "tcgMarket": 277.58,
+   "tcgLow": 249.0,
+   "tcgMid": 315.0,
    "soldAnyFinish": false
   },
   {
@@ -1764,8 +1764,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 176.08,
-   "tcgLow": 117.89,
-   "tcgMid": 187.88,
+   "tcgLow": 109.98,
+   "tcgMid": 177.85,
    "soldAnyFinish": false
   },
   {
@@ -1855,9 +1855,9 @@
    "id": "649706",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 115.26,
-   "tcgLow": 48.44,
-   "tcgMid": 60.0,
+   "tcgMarket": 104.22,
+   "tcgLow": 45.13,
+   "tcgMid": 58.83,
    "soldAnyFinish": false
   },
   {
@@ -1947,9 +1947,9 @@
    "id": "656608",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 11.41,
-   "tcgLow": 6.0,
-   "tcgMid": 14.24,
+   "tcgMarket": 10.68,
+   "tcgLow": 6.95,
+   "tcgMid": 13.99,
    "soldAnyFinish": false
   },
   {
@@ -2039,9 +2039,9 @@
    "id": "693122",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.07,
-   "tcgLow": 0.49,
-   "tcgMid": 2.25,
+   "tcgMarket": 0.9,
+   "tcgLow": 0.48,
+   "tcgMid": 2.24,
    "soldAnyFinish": false
   },
   {
@@ -2115,8 +2115,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 2000.0,
-   "tcgLow": 1999.99,
-   "tcgMid": 3494.49,
+   "tcgLow": 4988.98,
+   "tcgMid": 4988.99,
    "soldAnyFinish": false
   },
   {
@@ -2155,9 +2155,9 @@
    "id": "681982",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 221.45,
-   "tcgLow": 155.0,
-   "tcgMid": 236.42,
+   "tcgMarket": 216.77,
+   "tcgLow": 135.0,
+   "tcgMid": 226.07,
    "soldAnyFinish": false
   },
   {
@@ -2196,9 +2196,9 @@
    "id": "681983",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 172.02,
-   "tcgLow": 115.01,
-   "tcgMid": 174.99,
+   "tcgMarket": 153.65,
+   "tcgLow": 115.55,
+   "tcgMid": 161.71,
    "soldAnyFinish": false
   },
   {
@@ -2237,9 +2237,9 @@
    "id": "696119",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 94.79,
+   "tcgMarket": 91.75,
    "tcgLow": 80.0,
-   "tcgMid": 101.19,
+   "tcgMid": 100.0,
    "soldAnyFinish": false
   },
   {
@@ -2363,9 +2363,9 @@
    "id": "710696",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 158.34,
-   "tcgLow": 138.0,
-   "tcgMid": 161.49,
+   "tcgMarket": 155.22,
+   "tcgLow": 175.0,
+   "tcgMid": 200.67,
    "soldAnyFinish": false
   },
   {
@@ -2404,9 +2404,9 @@
    "id": "710702",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 30.63,
-   "tcgLow": 27.44,
-   "tcgMid": 35.84,
+   "tcgMarket": 29.26,
+   "tcgLow": 26.99,
+   "tcgMid": 35.42,
    "soldAnyFinish": false
   },
   {
@@ -2479,9 +2479,9 @@
    "id": "710700",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 101.98,
-   "tcgLow": 95.99,
-   "tcgMid": 109.45,
+   "tcgMarket": 100.58,
+   "tcgLow": 94.0,
+   "tcgMid": 104.99,
    "soldAnyFinish": false
   },
   {
@@ -2561,8 +2561,8 @@
    "id": "721297",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": null,
-   "tcgLow": 550.0,
+   "tcgMarket": 549.99,
+   "tcgLow": 549.99,
    "tcgMid": 697.5,
    "soldAnyFinish": false
   },
@@ -2629,9 +2629,9 @@
    "id": "707248",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 37.42,
-   "tcgLow": 37.88,
-   "tcgMid": 69.0,
+   "tcgMarket": 37.22,
+   "tcgLow": 37.0,
+   "tcgMid": 60.0,
    "soldAnyFinish": false
   },
   {
@@ -2721,9 +2721,9 @@
    "id": "450299",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 13.8,
+   "tcgMarket": 13.33,
    "tcgLow": 9.0,
-   "tcgMid": 16.98,
+   "tcgMid": 14.98,
    "soldAnyFinish": false
   },
   {
@@ -2755,9 +2755,9 @@
    "id": "450300",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 151.57,
-   "tcgLow": 65.42,
-   "tcgMid": 142.15,
+   "tcgMarket": 127.66,
+   "tcgLow": 65.39,
+   "tcgMid": 127.66,
    "soldAnyFinish": false
   },
   {
@@ -2823,9 +2823,9 @@
    "id": "503023",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1300.0,
-   "tcgLow": 1799.99,
-   "tcgMid": 2061.87,
+   "tcgMarket": 1349.97,
+   "tcgLow": 1799.98,
+   "tcgMid": 1999.99,
    "soldAnyFinish": false
   },
   {
@@ -2915,9 +2915,9 @@
    "id": "509752",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 75.72,
+   "tcgMarket": 73.1,
    "tcgLow": 62.0,
-   "tcgMid": 92.99,
+   "tcgMid": 95.0,
    "soldAnyFinish": false
   },
   {
@@ -3007,9 +3007,9 @@
    "id": "523785",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 53.33,
-   "tcgLow": 38.99,
-   "tcgMid": 62.98,
+   "tcgMarket": 52.34,
+   "tcgLow": 38.9,
+   "tcgMid": 60.0,
    "soldAnyFinish": false
   },
   {
@@ -3041,7 +3041,7 @@
    "id": "544770",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 67.38,
+   "tcgMarket": 61.39,
    "tcgLow": 29.05,
    "tcgMid": 38.0,
    "soldAnyFinish": false
@@ -3076,8 +3076,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 503.13,
-   "tcgLow": 503.13,
-   "tcgMid": 622.0,
+   "tcgLow": 399.99,
+   "tcgMid": 548.57,
    "soldAnyFinish": false
   },
   {
@@ -3143,9 +3143,9 @@
    "id": "544773",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 105.22,
+   "tcgMarket": 102.39,
    "tcgLow": 44.01,
-   "tcgMid": 74.52,
+   "tcgMid": 73.79,
    "soldAnyFinish": false
   },
   {
@@ -3245,8 +3245,8 @@
    "id": "564250",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 11.07,
-   "tcgLow": 10.85,
+   "tcgMarket": 11.22,
+   "tcgLow": 11.06,
    "tcgMid": 18.0,
    "soldAnyFinish": false
   },
@@ -3279,9 +3279,9 @@
    "id": "455800",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 5.11,
-   "tcgLow": 2.99,
-   "tcgMid": 6.07,
+   "tcgMarket": 4.67,
+   "tcgLow": 2.98,
+   "tcgMid": 5.97,
    "soldAnyFinish": false
   },
   {
@@ -3314,8 +3314,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 150.44,
-   "tcgLow": 41.49,
-   "tcgMid": 129.32,
+   "tcgLow": 54.03,
+   "tcgMid": 119.99,
    "soldAnyFinish": false
   },
   {
@@ -3405,9 +3405,9 @@
    "id": "518865",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 11.65,
-   "tcgLow": 6.97,
-   "tcgMid": 11.65,
+   "tcgMarket": 11.29,
+   "tcgLow": 5.5,
+   "tcgMid": 10.02,
    "soldAnyFinish": false
   },
   {
@@ -3441,7 +3441,7 @@
    "finish": "Foil",
    "tcgMarket": 206.16,
    "tcgLow": 199.01,
-   "tcgMid": 219.49,
+   "tcgMid": 219.98,
    "soldAnyFinish": false
   },
   {
@@ -3473,9 +3473,9 @@
    "id": "455801",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 6.52,
-   "tcgLow": 4.18,
-   "tcgMid": 8.02,
+   "tcgMarket": 6.32,
+   "tcgLow": 4.19,
+   "tcgMid": 8.01,
    "soldAnyFinish": false
   },
   {
@@ -3508,8 +3508,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 164.48,
-   "tcgLow": 119.99,
-   "tcgMid": 142.45,
+   "tcgLow": 114.41,
+   "tcgMid": 129.45,
    "soldAnyFinish": false
   },
   {
@@ -3633,9 +3633,9 @@
    "id": "457039",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 3.95,
-   "tcgLow": 2.38,
-   "tcgMid": 6.0,
+   "tcgMarket": 3.11,
+   "tcgLow": 1.99,
+   "tcgMid": 5.98,
    "soldAnyFinish": false
   },
   {
@@ -3667,9 +3667,9 @@
    "id": "504473",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.66,
-   "tcgLow": 14.67,
-   "tcgMid": 25.05,
+   "tcgMarket": 15.83,
+   "tcgLow": 11.74,
+   "tcgMid": 24.66,
    "soldAnyFinish": false
   },
   {
@@ -3701,9 +3701,9 @@
    "id": "509463",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 176.85,
-   "tcgLow": 116.99,
-   "tcgMid": 174.91,
+   "tcgMarket": 181.32,
+   "tcgLow": 120.22,
+   "tcgMid": 177.46,
    "soldAnyFinish": false
   },
   {
@@ -3737,7 +3737,7 @@
    "finish": "Foil",
    "tcgMarket": 2000.0,
    "tcgLow": 750.0,
-   "tcgMid": 1599.0,
+   "tcgMid": 1525.2,
    "soldAnyFinish": false
   },
   {
@@ -3869,9 +3869,9 @@
    "id": "497406",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 6.83,
-   "tcgLow": 4.0,
-   "tcgMid": 7.34,
+   "tcgMarket": 6.19,
+   "tcgLow": 4.99,
+   "tcgMid": 7.25,
    "soldAnyFinish": false
   },
   {
@@ -3961,9 +3961,9 @@
    "id": "515361",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.06,
-   "tcgLow": 1.0,
-   "tcgMid": 3.25,
+   "tcgMarket": 2.07,
+   "tcgLow": 0.95,
+   "tcgMid": 2.82,
    "soldAnyFinish": false
   },
   {
@@ -4054,8 +4054,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 320.67,
-   "tcgLow": 164.0,
-   "tcgMid": 305.14,
+   "tcgLow": 160.46,
+   "tcgMid": 293.82,
    "soldAnyFinish": false
   },
   {
@@ -4145,9 +4145,9 @@
    "id": "498786",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 21.62,
-   "tcgLow": 18.75,
-   "tcgMid": 23.24,
+   "tcgMarket": 21.14,
+   "tcgLow": 18.08,
+   "tcgMid": 22.99,
    "soldAnyFinish": false
   },
   {
@@ -4237,9 +4237,9 @@
    "id": "510578",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 95.19,
-   "tcgLow": 44.99,
-   "tcgMid": 68.71,
+   "tcgMarket": 92.45,
+   "tcgLow": 41.99,
+   "tcgMid": 66.04,
    "soldAnyFinish": false
   },
   {
@@ -4329,9 +4329,9 @@
    "id": "520772",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 26.87,
-   "tcgLow": 15.41,
-   "tcgMid": 30.55,
+   "tcgMarket": 26.84,
+   "tcgLow": 13.18,
+   "tcgMid": 29.52,
    "soldAnyFinish": false
   },
   {
@@ -4513,9 +4513,9 @@
    "id": "531486",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.64,
+   "tcgMarket": 2.52,
    "tcgLow": 1.99,
-   "tcgMid": 3.98,
+   "tcgMid": 3.88,
    "soldAnyFinish": false
   },
   {
@@ -4606,8 +4606,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 157.91,
-   "tcgLow": 107.99,
-   "tcgMid": 146.76,
+   "tcgLow": 102.99,
+   "tcgMid": 144.05,
    "soldAnyFinish": false
   },
   {
@@ -4639,9 +4639,9 @@
    "id": "544782",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 104.65,
-   "tcgLow": 40.0,
-   "tcgMid": 69.51,
+   "tcgMarket": 101.03,
+   "tcgLow": 39.83,
+   "tcgMid": 65.92,
    "soldAnyFinish": false
   },
   {
@@ -4673,9 +4673,9 @@
    "id": "544783",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 152.86,
-   "tcgLow": 51.11,
-   "tcgMid": 119.24,
+   "tcgMarket": 156.27,
+   "tcgLow": 46.8,
+   "tcgMid": 114.25,
    "soldAnyFinish": false
   },
   {
@@ -4709,7 +4709,7 @@
    "finish": "Foil",
    "tcgMarket": 621.29,
    "tcgLow": 776.61,
-   "tcgMid": 999.99,
+   "tcgMid": 1000.0,
    "soldAnyFinish": false
   },
   {
@@ -4843,9 +4843,9 @@
    "id": "580055",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 32.54,
-   "tcgLow": 16.47,
-   "tcgMid": 35.31,
+   "tcgMarket": 31.25,
+   "tcgLow": 16.46,
+   "tcgMid": 33.54,
    "soldAnyFinish": false
   },
   {
@@ -4879,7 +4879,7 @@
    "finish": "Non-foil",
    "tcgMarket": 35.44,
    "tcgLow": 31.28,
-   "tcgMid": 41.98,
+   "tcgMid": 41.13,
    "soldAnyFinish": true
   },
   {
@@ -4912,8 +4912,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 225.06,
-   "tcgLow": 178.69,
-   "tcgMid": 225.06,
+   "tcgLow": 178.7,
+   "tcgMid": 222.03,
    "soldAnyFinish": true
   },
   {
@@ -4946,8 +4946,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 11.09,
-   "tcgLow": 10.55,
-   "tcgMid": 14.99,
+   "tcgLow": 10.37,
+   "tcgMid": 14.83,
    "soldAnyFinish": false
   },
   {
@@ -5037,9 +5037,9 @@
    "id": "518694",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 56.2,
-   "tcgLow": 39.99,
-   "tcgMid": 58.79,
+   "tcgMarket": 58.31,
+   "tcgLow": 38.5,
+   "tcgMid": 58.65,
    "soldAnyFinish": false
   },
   {
@@ -5072,8 +5072,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 26.12,
-   "tcgLow": 19.99,
-   "tcgMid": 27.09,
+   "tcgLow": 17.85,
+   "tcgMid": 27.0,
    "soldAnyFinish": false
   },
   {
@@ -5163,9 +5163,9 @@
    "id": "518702",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.63,
-   "tcgLow": 1.22,
-   "tcgMid": 1.7,
+   "tcgMarket": 1.45,
+   "tcgLow": 1.28,
+   "tcgMid": 1.73,
    "soldAnyFinish": false
   },
   {
@@ -5197,9 +5197,9 @@
    "id": "546715",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 10.14,
+   "tcgMarket": 9.98,
    "tcgLow": 8.0,
-   "tcgMid": 10.57,
+   "tcgMid": 10.5,
    "soldAnyFinish": false
   },
   {
@@ -5231,9 +5231,9 @@
    "id": "675303",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 137.45,
+   "tcgMarket": 134.05,
    "tcgLow": 98.49,
-   "tcgMid": 149.3,
+   "tcgMid": 148.06,
    "soldAnyFinish": false
   },
   {
@@ -5272,9 +5272,9 @@
    "id": "532115",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.82,
-   "tcgLow": 1.25,
-   "tcgMid": 3.29,
+   "tcgMarket": 1.79,
+   "tcgLow": 1.15,
+   "tcgMid": 3.23,
    "soldAnyFinish": false
   },
   {
@@ -5306,9 +5306,9 @@
    "id": "532116",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 109.2,
-   "tcgLow": 48.99,
-   "tcgMid": 106.47,
+   "tcgMarket": 103.51,
+   "tcgLow": 48.46,
+   "tcgMid": 93.4,
    "soldAnyFinish": false
   },
   {
@@ -5347,7 +5347,7 @@
    "id": "627095",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 7.72,
+   "tcgMarket": 7.56,
    "tcgLow": 6.42,
    "tcgMid": 12.99,
    "soldAnyFinish": false
@@ -5439,9 +5439,9 @@
    "id": "669279",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.92,
-   "tcgLow": 6.5,
-   "tcgMid": 21.92,
+   "tcgMarket": 18.33,
+   "tcgLow": 6.57,
+   "tcgMid": 18.85,
    "soldAnyFinish": false
   },
   {
@@ -5532,8 +5532,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 71.04,
-   "tcgLow": 47.39,
-   "tcgMid": 100.49,
+   "tcgLow": 46.52,
+   "tcgMid": 95.04,
    "soldAnyFinish": false
   },
   {
@@ -5623,9 +5623,9 @@
    "id": "675737",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.67,
-   "tcgLow": 5.54,
-   "tcgMid": 14.08,
+   "tcgMarket": 5.58,
+   "tcgLow": 4.41,
+   "tcgMid": 11.0,
    "soldAnyFinish": false
   },
   {
@@ -5749,9 +5749,9 @@
    "id": "710259",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 176.15,
-   "tcgLow": 84.98,
-   "tcgMid": 114.99,
+   "tcgMarket": 177.67,
+   "tcgLow": 84.0,
+   "tcgMid": 110.0,
    "soldAnyFinish": false
   },
   {
@@ -5783,9 +5783,9 @@
    "id": "714352",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.48,
-   "tcgLow": 2.75,
-   "tcgMid": 4.75,
+   "tcgMarket": 3.11,
+   "tcgLow": 2.73,
+   "tcgMid": 4.29,
    "soldAnyFinish": false
   },
   {
@@ -5875,8 +5875,8 @@
    "id": "668181",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.4,
-   "tcgLow": 0.18,
+   "tcgMarket": 0.42,
+   "tcgLow": 0.15,
    "tcgMid": 0.5,
    "soldAnyFinish": false
   },
@@ -5909,9 +5909,9 @@
    "id": "684307",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.16,
-   "tcgLow": 17.0,
-   "tcgMid": 26.25,
+   "tcgMarket": 16.96,
+   "tcgLow": 14.93,
+   "tcgMid": 24.99,
    "soldAnyFinish": false
   },
   {
@@ -5943,9 +5943,9 @@
    "id": "684314",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.46,
+   "tcgMarket": 0.48,
    "tcgLow": 0.23,
-   "tcgMid": 1.0,
+   "tcgMid": 0.99,
    "soldAnyFinish": false
   },
   {
@@ -5978,8 +5978,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 194.0,
-   "tcgLow": 187.75,
-   "tcgMid": 188.47,
+   "tcgLow": 187.73,
+   "tcgMid": 188.0,
    "soldAnyFinish": false
   },
   {
@@ -6011,8 +6011,8 @@
    "id": "709561",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.0,
-   "tcgLow": 1.4,
+   "tcgMarket": 1.87,
+   "tcgLow": 1.49,
    "tcgMid": 6.99,
    "soldAnyFinish": false
   },
@@ -6045,9 +6045,9 @@
    "id": "725427",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.48,
-   "tcgLow": 2.99,
-   "tcgMid": 4.56,
+   "tcgMarket": 3.45,
+   "tcgLow": 2.76,
+   "tcgMid": 4.0,
    "soldAnyFinish": false
   },
   {
@@ -6079,9 +6079,9 @@
    "id": "725429",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.27,
+   "tcgMarket": 2.45,
    "tcgLow": 1.0,
-   "tcgMid": 3.83,
+   "tcgMid": 3.4,
    "soldAnyFinish": false
   },
   {
@@ -6171,9 +6171,9 @@
    "id": "712742",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 5.23,
-   "tcgLow": 4.0,
-   "tcgMid": 9.99,
+   "tcgMarket": 4.87,
+   "tcgLow": 5.0,
+   "tcgMid": 8.95,
    "soldAnyFinish": false
   },
   {
@@ -6263,9 +6263,9 @@
    "id": "712743",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 140.21,
-   "tcgLow": 113.51,
-   "tcgMid": 141.85,
+   "tcgMarket": 132.4,
+   "tcgLow": 103.5,
+   "tcgMid": 139.02,
    "soldAnyFinish": false
   },
   {
@@ -6297,9 +6297,9 @@
    "id": "697483",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.9,
-   "tcgLow": 1.19,
-   "tcgMid": 2.4,
+   "tcgMarket": 1.76,
+   "tcgLow": 1.17,
+   "tcgMid": 2.22,
    "soldAnyFinish": false
   },
   {
@@ -6331,9 +6331,9 @@
    "id": "697484",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 40.31,
-   "tcgLow": 28.0,
-   "tcgMid": 50.87,
+   "tcgMarket": 34.83,
+   "tcgLow": 27.0,
+   "tcgMid": 46.9,
    "soldAnyFinish": false
   },
   {
@@ -6365,9 +6365,9 @@
    "id": "690669",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 13.33,
-   "tcgLow": 6.2,
-   "tcgMid": 11.97,
+   "tcgMarket": 7.41,
+   "tcgLow": 2.3,
+   "tcgMid": 9.08,
    "soldAnyFinish": false
   },
   {
@@ -6457,9 +6457,9 @@
    "id": "717034",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 12.56,
-   "tcgLow": 12.63,
-   "tcgMid": 15.32,
+   "tcgMarket": 12.36,
+   "tcgLow": 12.38,
+   "tcgMid": 14.59,
    "soldAnyFinish": false
   },
   {
@@ -6491,9 +6491,9 @@
    "id": "717555",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.16,
-   "tcgLow": 1.09,
-   "tcgMid": 3.0,
+   "tcgMarket": 1.41,
+   "tcgLow": 0.75,
+   "tcgMid": 2.86,
    "soldAnyFinish": false
   },
   {
@@ -6538,9 +6538,9 @@
    "id": "733375",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 4.74,
-   "tcgLow": 3.51,
-   "tcgMid": 5.84,
+   "tcgMarket": 4.27,
+   "tcgLow": 3.7,
+   "tcgMid": 5.5,
    "soldAnyFinish": false
   },
   {
@@ -6572,9 +6572,9 @@
    "id": "733376",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 137.37,
-   "tcgLow": 133.4,
-   "tcgMid": 153.57,
+   "tcgMarket": 126.84,
+   "tcgLow": 119.0,
+   "tcgMid": 134.99,
    "soldAnyFinish": false
   },
   {
@@ -6664,9 +6664,9 @@
    "id": "681872",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 418.38,
-   "tcgLow": 114.97,
-   "tcgMid": 141.72,
+   "tcgMarket": 398.38,
+   "tcgLow": 112.24,
+   "tcgMid": 140.0,
    "soldAnyFinish": false
   },
   {
@@ -6768,7 +6768,7 @@
    "finish": "Foil",
    "tcgMarket": 752.86,
    "tcgLow": 499.97,
-   "tcgMid": 749.99,
+   "tcgMid": 655.82,
    "soldAnyFinish": false
   },
   {
@@ -6841,9 +6841,9 @@
    "id": "418873",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 147.06,
-   "tcgLow": 44.9,
-   "tcgMid": 104.99,
+   "tcgMarket": 141.97,
+   "tcgLow": 44.99,
+   "tcgMid": 90.97,
    "soldAnyFinish": false
   },
   {
@@ -6875,9 +6875,9 @@
    "id": "519814",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.32,
-   "tcgLow": 0.98,
-   "tcgMid": 2.0,
+   "tcgMarket": 1.36,
+   "tcgLow": 0.99,
+   "tcgMid": 2.14,
    "soldAnyFinish": false
   },
   {
@@ -6909,9 +6909,9 @@
    "id": "519815",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 33.53,
-   "tcgLow": 28.74,
-   "tcgMid": 41.9,
+   "tcgMarket": 33.45,
+   "tcgLow": 27.99,
+   "tcgMid": 36.49,
    "soldAnyFinish": false
   },
   {
@@ -6944,7 +6944,7 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 183.0,
-   "tcgLow": 100.0,
+   "tcgLow": 72.83,
    "tcgMid": 142.5,
    "soldAnyFinish": false
   },
@@ -7035,9 +7035,9 @@
    "id": "657798",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 238.98,
-   "tcgLow": 162.0,
-   "tcgMid": 259.44,
+   "tcgMarket": 205.3,
+   "tcgLow": 171.99,
+   "tcgMid": 225.32,
    "soldAnyFinish": false
   },
   {
@@ -7103,9 +7103,9 @@
    "id": "557283",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 963.58,
-   "tcgLow": 421.4,
-   "tcgMid": 717.78,
+   "tcgMarket": 923.5,
+   "tcgLow": 430.98,
+   "tcgMid": 684.4,
    "soldAnyFinish": false
   },
   {
@@ -7195,9 +7195,9 @@
    "id": "565288",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.91,
-   "tcgLow": 1.87,
-   "tcgMid": 5.95,
+   "tcgMarket": 2.99,
+   "tcgLow": 2.34,
+   "tcgMid": 5.49,
    "soldAnyFinish": false
   },
   {
@@ -7288,8 +7288,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 555.26,
-   "tcgLow": 360.0,
-   "tcgMid": 558.13,
+   "tcgLow": 353.25,
+   "tcgMid": 525.0,
    "soldAnyFinish": false
   },
   {
@@ -7321,9 +7321,9 @@
    "id": "661694",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.45,
+   "tcgMarket": 1.3,
    "tcgLow": 0.75,
-   "tcgMid": 2.25,
+   "tcgMid": 2.15,
    "soldAnyFinish": false
   },
   {
@@ -7413,9 +7413,9 @@
    "id": "566952",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 78.34,
-   "tcgLow": 44.0,
-   "tcgMid": 64.48,
+   "tcgMarket": 64.12,
+   "tcgLow": 42.0,
+   "tcgMid": 60.0,
    "soldAnyFinish": false
   },
   {
@@ -7447,9 +7447,9 @@
    "id": "600711",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 37.7,
-   "tcgLow": 35.59,
-   "tcgMid": 70.0,
+   "tcgMarket": 38.14,
+   "tcgLow": 29.28,
+   "tcgMid": 60.29,
    "soldAnyFinish": false
   },
   {
@@ -7481,9 +7481,9 @@
    "id": "624989",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 993.55,
-   "tcgLow": 650.0,
-   "tcgMid": 737.49,
+   "tcgMarket": 829.44,
+   "tcgLow": 649.99,
+   "tcgMid": 700.0,
    "soldAnyFinish": false
   },
   {
@@ -7574,8 +7574,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 168.78,
-   "tcgLow": 135.02,
-   "tcgMid": 171.07,
+   "tcgLow": 115.22,
+   "tcgMid": 169.38,
    "soldAnyFinish": false
   },
   {
@@ -7665,9 +7665,9 @@
    "id": "636545",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.73,
+   "tcgMarket": 2.71,
    "tcgLow": 1.5,
-   "tcgMid": 2.99,
+   "tcgMid": 2.75,
    "soldAnyFinish": false
   },
   {
@@ -7699,9 +7699,9 @@
    "id": "636546",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 299.89,
+   "tcgMarket": 278.24,
    "tcgLow": 115.0,
-   "tcgMid": 178.8,
+   "tcgMid": 173.5,
    "soldAnyFinish": false
   },
   {
@@ -7791,8 +7791,8 @@
    "id": "652240",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.31,
-   "tcgLow": 1.7,
+   "tcgMarket": 2.24,
+   "tcgLow": 1.66,
    "tcgMid": 2.49,
    "soldAnyFinish": false
   },
@@ -7825,9 +7825,9 @@
    "id": "661704",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1809.12,
-   "tcgLow": 899.0,
-   "tcgMid": 1199.99,
+   "tcgMarket": 1710.42,
+   "tcgLow": 893.99,
+   "tcgMid": 1198.65,
    "soldAnyFinish": false
   },
   {
@@ -7919,7 +7919,7 @@
    "finish": "Foil",
    "tcgMarket": 1227.65,
    "tcgLow": 850.0,
-   "tcgMid": 999.5,
+   "tcgMid": 984.48,
    "soldAnyFinish": false
   },
   {
@@ -8009,7 +8009,7 @@
    "id": "454515",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 4.74,
+   "tcgMarket": 4.85,
    "tcgLow": 3.5,
    "tcgMid": 5.5,
    "soldAnyFinish": false
@@ -8101,9 +8101,9 @@
    "id": "453508",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.05,
+   "tcgMarket": 1.08,
    "tcgLow": 0.6,
-   "tcgMid": 1.55,
+   "tcgMid": 1.61,
    "soldAnyFinish": false
   },
   {
@@ -8193,9 +8193,9 @@
    "id": "453509",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 199.94,
-   "tcgLow": 123.74,
-   "tcgMid": 189.99,
+   "tcgMarket": 189.08,
+   "tcgLow": 104.96,
+   "tcgMid": 191.0,
    "soldAnyFinish": false
   },
   {
@@ -8236,7 +8236,7 @@
    "finish": "Foil",
    "tcgMarket": 29.69,
    "tcgLow": 16.33,
-   "tcgMid": 29.89,
+   "tcgMid": 29.69,
    "soldAnyFinish": false
   },
   {
@@ -8326,9 +8326,9 @@
    "id": "288241",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.97,
-   "tcgLow": 1.4,
-   "tcgMid": 3.04,
+   "tcgMarket": 1.92,
+   "tcgLow": 1.25,
+   "tcgMid": 3.09,
    "soldAnyFinish": false
   },
   {
@@ -8418,9 +8418,9 @@
    "id": "482337",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 17.64,
-   "tcgLow": 12.72,
-   "tcgMid": 22.15,
+   "tcgMarket": 16.37,
+   "tcgLow": 13.98,
+   "tcgMid": 20.5,
    "soldAnyFinish": false
   },
   {
@@ -8510,9 +8510,9 @@
    "id": "486367",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.22,
+   "tcgMarket": 0.2,
    "tcgLow": 0.08,
-   "tcgMid": 0.36,
+   "tcgMid": 0.35,
    "soldAnyFinish": true
   },
   {
@@ -8602,7 +8602,7 @@
    "id": "486367-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.41,
+   "tcgMarket": 0.43,
    "tcgLow": 0.24,
    "tcgMid": 0.5,
    "soldAnyFinish": true
@@ -8694,7 +8694,7 @@
    "id": "485238",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.11,
+   "tcgMarket": 1.15,
    "tcgLow": 0.95,
    "tcgMid": 1.5,
    "soldAnyFinish": false
@@ -8786,7 +8786,7 @@
    "id": "485814",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 34.44,
+   "tcgMarket": 34.55,
    "tcgLow": 34.0,
    "tcgMid": 43.99,
    "soldAnyFinish": false
@@ -8878,7 +8878,7 @@
    "id": "500009",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.23,
+   "tcgMarket": 0.19,
    "tcgLow": 0.09,
    "tcgMid": 0.3,
    "soldAnyFinish": false
@@ -8970,7 +8970,7 @@
    "id": "501678",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 309.74,
+   "tcgMarket": 299.12,
    "tcgLow": 217.83,
    "tcgMid": 329.96,
    "soldAnyFinish": false
@@ -9011,9 +9011,9 @@
    "id": "503233",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.12,
-   "tcgLow": 2.89,
-   "tcgMid": 4.0,
+   "tcgMarket": 3.15,
+   "tcgLow": 2.15,
+   "tcgMid": 3.99,
    "soldAnyFinish": false
   },
   {
@@ -9052,8 +9052,8 @@
    "id": "503236",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.18,
-   "tcgLow": 0.09,
+   "tcgMarket": 0.15,
+   "tcgLow": 0.06,
    "tcgMid": 0.24,
    "soldAnyFinish": false
   },
@@ -9095,7 +9095,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.2,
    "tcgLow": 0.07,
-   "tcgMid": 0.25,
+   "tcgMid": 0.24,
    "soldAnyFinish": false
   },
   {
@@ -9127,9 +9127,9 @@
    "id": "516843",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 85.66,
-   "tcgLow": 25.0,
-   "tcgMid": 85.66,
+   "tcgMarket": 81.66,
+   "tcgLow": 44.1,
+   "tcgMid": 81.66,
    "soldAnyFinish": false
   },
   {
@@ -9170,7 +9170,7 @@
    "finish": "Foil",
    "tcgMarket": 3.96,
    "tcgLow": 2.85,
-   "tcgMid": 4.55,
+   "tcgMid": 4.67,
    "soldAnyFinish": false
   },
   {
@@ -9352,9 +9352,9 @@
    "id": "515278",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.19,
-   "tcgLow": 0.92,
-   "tcgMid": 1.61,
+   "tcgMarket": 1.14,
+   "tcgLow": 0.9,
+   "tcgMid": 1.55,
    "soldAnyFinish": false
   },
   {
@@ -9444,9 +9444,9 @@
    "id": "515279",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 12.03,
-   "tcgLow": 11.49,
-   "tcgMid": 14.61,
+   "tcgMarket": 11.51,
+   "tcgLow": 9.99,
+   "tcgMid": 14.22,
    "soldAnyFinish": false
   },
   {
@@ -9485,9 +9485,9 @@
    "id": "525045",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.74,
-   "tcgLow": 18.43,
-   "tcgMid": 21.52,
+   "tcgMarket": 16.19,
+   "tcgLow": 13.9,
+   "tcgMid": 19.54,
    "soldAnyFinish": false
   },
   {
@@ -9526,9 +9526,9 @@
    "id": "525049",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.0,
-   "tcgLow": 1.18,
-   "tcgMid": 2.26,
+   "tcgMarket": 1.97,
+   "tcgLow": 1.15,
+   "tcgMid": 2.2,
    "soldAnyFinish": false
   },
   {
@@ -9618,9 +9618,9 @@
    "id": "527014",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 39.91,
+   "tcgMarket": 39.5,
    "tcgLow": 37.51,
-   "tcgMid": 57.15,
+   "tcgMid": 54.42,
    "soldAnyFinish": false
   },
   {
@@ -9802,9 +9802,9 @@
    "id": "527024",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 21.26,
-   "tcgLow": 19.68,
-   "tcgMid": 25.0,
+   "tcgMarket": 21.09,
+   "tcgLow": 17.99,
+   "tcgMid": 24.99,
    "soldAnyFinish": false
   },
   {
@@ -9986,9 +9986,9 @@
    "id": "530122",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 141.42,
+   "tcgMarket": 140.54,
    "tcgLow": 123.94,
-   "tcgMid": 147.89,
+   "tcgMid": 144.1,
    "soldAnyFinish": false
   },
   {
@@ -10020,8 +10020,8 @@
    "id": "527027",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 27.24,
-   "tcgLow": 26.8,
+   "tcgMarket": 26.88,
+   "tcgLow": 21.5,
    "tcgMid": 49.0,
    "soldAnyFinish": false
   },
@@ -10146,9 +10146,9 @@
    "id": "539277",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.25,
+   "tcgMarket": 0.24,
    "tcgLow": 0.08,
-   "tcgMid": 0.27,
+   "tcgMid": 0.26,
    "soldAnyFinish": false
   },
   {
@@ -10238,9 +10238,9 @@
    "id": "539278",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 9.05,
-   "tcgLow": 8.91,
-   "tcgMid": 10.96,
+   "tcgMarket": 8.68,
+   "tcgLow": 7.49,
+   "tcgMid": 10.37,
    "soldAnyFinish": false
   },
   {
@@ -10330,9 +10330,9 @@
    "id": "543605",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.08,
-   "tcgLow": 2.95,
-   "tcgMid": 3.99,
+   "tcgMarket": 2.9,
+   "tcgLow": 2.25,
+   "tcgMid": 3.85,
    "soldAnyFinish": false
   },
   {
@@ -10422,9 +10422,9 @@
    "id": "543624",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 21.57,
-   "tcgLow": 18.4,
-   "tcgMid": 27.0,
+   "tcgMarket": 19.53,
+   "tcgLow": 14.4,
+   "tcgMid": 25.94,
    "soldAnyFinish": false
   },
   {
@@ -10606,9 +10606,9 @@
    "id": "543635",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 8.12,
-   "tcgLow": 5.15,
-   "tcgMid": 9.53,
+   "tcgMarket": 7.68,
+   "tcgLow": 4.65,
+   "tcgMid": 8.8,
    "soldAnyFinish": false
   },
   {
@@ -10698,7 +10698,7 @@
    "id": "543617",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.34,
+   "tcgMarket": 1.29,
    "tcgLow": 1.0,
    "tcgMid": 1.56,
    "soldAnyFinish": false
@@ -10790,9 +10790,9 @@
    "id": "543636",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 12.41,
-   "tcgLow": 9.4,
-   "tcgMid": 15.25,
+   "tcgMarket": 11.58,
+   "tcgLow": 9.5,
+   "tcgMid": 14.74,
    "soldAnyFinish": false
   },
   {
@@ -10824,7 +10824,7 @@
    "id": "552107",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 141.57,
+   "tcgMarket": 142.44,
    "tcgLow": 40.0,
    "tcgMid": 98.99,
    "soldAnyFinish": false
@@ -10858,9 +10858,9 @@
    "id": "557080",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.95,
+   "tcgMarket": 4.15,
    "tcgLow": 3.49,
-   "tcgMid": 4.49,
+   "tcgMid": 4.67,
    "soldAnyFinish": false
   },
   {
@@ -10899,7 +10899,7 @@
    "id": "545817",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.13,
+   "tcgMarket": 0.12,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -10940,7 +10940,7 @@
    "id": "545867",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.22,
+   "tcgMarket": 0.2,
    "tcgLow": 0.01,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -11032,8 +11032,8 @@
    "id": "545887",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.23,
-   "tcgLow": 0.03,
+   "tcgMarket": 0.22,
+   "tcgLow": 0.1,
    "tcgMid": 0.27,
    "soldAnyFinish": false
   },
@@ -11124,9 +11124,9 @@
    "id": "545907",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.74,
+   "tcgMarket": 0.71,
    "tcgLow": 0.33,
-   "tcgMid": 1.62,
+   "tcgMid": 1.25,
    "soldAnyFinish": false
   },
   {
@@ -11165,9 +11165,9 @@
    "id": "545908",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 13.91,
-   "tcgLow": 13.8,
-   "tcgMid": 29.98,
+   "tcgMarket": 13.62,
+   "tcgLow": 12.99,
+   "tcgMid": 22.99,
    "soldAnyFinish": false
   },
   {
@@ -11257,9 +11257,9 @@
    "id": "548412",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.25,
-   "tcgLow": 3.0,
-   "tcgMid": 5.24,
+   "tcgMarket": 3.18,
+   "tcgLow": 3.1,
+   "tcgMid": 5.0,
    "soldAnyFinish": false
   },
   {
@@ -11349,9 +11349,9 @@
    "id": "548423",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.56,
-   "tcgLow": 0.11,
-   "tcgMid": 0.6,
+   "tcgMarket": 0.46,
+   "tcgLow": 0.1,
+   "tcgMid": 0.56,
    "soldAnyFinish": false
   },
   {
@@ -11383,9 +11383,9 @@
    "id": "564551",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 116.76,
-   "tcgLow": 100.0,
-   "tcgMid": 149.99,
+   "tcgMarket": 115.96,
+   "tcgLow": 90.0,
+   "tcgMid": 134.99,
    "soldAnyFinish": false
   },
   {
@@ -11417,9 +11417,9 @@
    "id": "581021",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.67,
-   "tcgLow": 1.64,
-   "tcgMid": 2.83,
+   "tcgMarket": 1.64,
+   "tcgLow": 1.5,
+   "tcgMid": 2.88,
    "soldAnyFinish": false
   },
   {
@@ -11451,8 +11451,8 @@
    "id": "581030",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.82,
-   "tcgLow": 1.25,
+   "tcgMarket": 1.84,
+   "tcgLow": 1.0,
    "tcgMid": 3.0,
    "soldAnyFinish": false
   },
@@ -11485,9 +11485,9 @@
    "id": "580996",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.17,
-   "tcgLow": 0.5,
-   "tcgMid": 1.5,
+   "tcgMarket": 0.95,
+   "tcgLow": 0.35,
+   "tcgMid": 1.38,
    "soldAnyFinish": false
   },
   {
@@ -11519,7 +11519,7 @@
    "id": "581005",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.2,
+   "tcgMarket": 0.18,
    "tcgLow": 0.05,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -11611,9 +11611,9 @@
    "id": "581035",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.31,
+   "tcgMarket": 2.29,
    "tcgLow": 2.0,
-   "tcgMid": 2.72,
+   "tcgMid": 2.69,
    "soldAnyFinish": false
   },
   {
@@ -11645,9 +11645,9 @@
    "id": "587706",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 289.93,
+   "tcgMarket": 291.92,
    "tcgLow": 269.99,
-   "tcgMid": 294.93,
+   "tcgMid": 299.99,
    "soldAnyFinish": false
   },
   {
@@ -11679,9 +11679,9 @@
    "id": "593814",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.62,
+   "tcgMarket": 1.6,
    "tcgLow": 1.1,
-   "tcgMid": 2.19,
+   "tcgMid": 2.17,
    "soldAnyFinish": true
   },
   {
@@ -11713,9 +11713,9 @@
    "id": "593814-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 8.67,
-   "tcgLow": 5.69,
-   "tcgMid": 8.67,
+   "tcgMarket": 7.92,
+   "tcgLow": 5.34,
+   "tcgMid": 8.0,
    "soldAnyFinish": true
   },
   {
@@ -11747,9 +11747,9 @@
    "id": "586178",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 33.97,
-   "tcgLow": 28.6,
-   "tcgMid": 36.0,
+   "tcgMarket": 33.48,
+   "tcgLow": 28.55,
+   "tcgMid": 36.16,
    "soldAnyFinish": false
   },
   {
@@ -11781,9 +11781,9 @@
    "id": "586960",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 198.69,
+   "tcgMarket": 198.01,
    "tcgLow": 165.0,
-   "tcgMid": 203.66,
+   "tcgMid": 200.0,
    "soldAnyFinish": false
   },
   {
@@ -11849,9 +11849,9 @@
    "id": "594325",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 20.05,
-   "tcgLow": 19.87,
-   "tcgMid": 24.36,
+   "tcgMarket": 19.66,
+   "tcgLow": 18.49,
+   "tcgMid": 23.99,
    "soldAnyFinish": false
   },
   {
@@ -11890,7 +11890,7 @@
    "id": "586480",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.16,
+   "tcgMarket": 1.3,
    "tcgLow": 0.89,
    "tcgMid": 2.0,
    "soldAnyFinish": false
@@ -11924,9 +11924,9 @@
    "id": "593573",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 54.07,
-   "tcgLow": 35.74,
-   "tcgMid": 54.54,
+   "tcgMarket": 47.81,
+   "tcgLow": 21.66,
+   "tcgMid": 51.01,
    "soldAnyFinish": false
   },
   {
@@ -11958,9 +11958,9 @@
    "id": "596376",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.31,
+   "tcgMarket": 0.29,
    "tcgLow": 0.05,
-   "tcgMid": 0.33,
+   "tcgMid": 0.32,
    "soldAnyFinish": false
   },
   {
@@ -11993,8 +11993,8 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 5.07,
-   "tcgLow": 4.5,
-   "tcgMid": 5.99,
+   "tcgLow": 3.77,
+   "tcgMid": 5.75,
    "soldAnyFinish": true
   },
   {
@@ -12028,7 +12028,7 @@
    "finish": "Foil",
    "tcgMarket": 5.57,
    "tcgLow": 4.31,
-   "tcgMid": 7.72,
+   "tcgMid": 7.57,
    "soldAnyFinish": true
   },
   {
@@ -12060,9 +12060,9 @@
    "id": "602806",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 8.22,
-   "tcgLow": 8.16,
-   "tcgMid": 17.5,
+   "tcgMarket": 8.18,
+   "tcgLow": 8.31,
+   "tcgMid": 16.3,
    "soldAnyFinish": false
   },
   {
@@ -12152,9 +12152,9 @@
    "id": "602790",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 4.8,
+   "tcgMarket": 3.98,
    "tcgLow": 2.57,
-   "tcgMid": 5.97,
+   "tcgMid": 5.17,
    "soldAnyFinish": false
   },
   {
@@ -12186,9 +12186,9 @@
    "id": "705728",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 5.29,
+   "tcgMarket": 5.21,
    "tcgLow": 3.0,
-   "tcgMid": 5.82,
+   "tcgMid": 5.25,
    "soldAnyFinish": false
   },
   {
@@ -12258,9 +12258,9 @@
    "id": "705727",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 24.93,
-   "tcgLow": 19.99,
-   "tcgMid": 30.5,
+   "tcgMarket": 22.74,
+   "tcgLow": 13.99,
+   "tcgMid": 29.75,
    "soldAnyFinish": false
   },
   {
@@ -12292,9 +12292,9 @@
    "id": "600726",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 13.19,
-   "tcgLow": 6.0,
-   "tcgMid": 14.21,
+   "tcgMarket": 12.48,
+   "tcgLow": 5.82,
+   "tcgMid": 15.04,
    "soldAnyFinish": false
   },
   {
@@ -12385,8 +12385,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 562.69,
-   "tcgLow": 420.0,
-   "tcgMid": 619.01,
+   "tcgLow": 425.0,
+   "tcgMid": 605.0,
    "soldAnyFinish": false
   },
   {
@@ -12568,7 +12568,7 @@
    "id": "596996",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.21,
+   "tcgMarket": 0.19,
    "tcgLow": 0.06,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -12660,9 +12660,9 @@
    "id": "596997",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 63.42,
-   "tcgLow": 61.5,
-   "tcgMid": 77.99,
+   "tcgMarket": 63.01,
+   "tcgLow": 65.18,
+   "tcgMid": 84.98,
    "soldAnyFinish": false
   },
   {
@@ -12752,9 +12752,9 @@
    "id": "597067",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.53,
-   "tcgLow": 4.5,
-   "tcgMid": 7.0,
+   "tcgMarket": 4.75,
+   "tcgLow": 3.5,
+   "tcgMid": 7.04,
    "soldAnyFinish": false
   },
   {
@@ -12845,7 +12845,7 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": null,
-   "tcgLow": 2000.0,
+   "tcgLow": 1940.0,
    "tcgMid": 2375.0,
    "soldAnyFinish": false
   },
@@ -12936,9 +12936,9 @@
    "id": "597069",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 22.72,
-   "tcgLow": 19.5,
-   "tcgMid": 29.91,
+   "tcgMarket": 22.25,
+   "tcgLow": 17.99,
+   "tcgMid": 29.71,
    "soldAnyFinish": false
   },
   {
@@ -12970,9 +12970,9 @@
    "id": "615564",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.65,
-   "tcgLow": 1.68,
-   "tcgMid": 4.46,
+   "tcgMarket": 2.07,
+   "tcgLow": 2.1,
+   "tcgMid": 4.5,
    "soldAnyFinish": false
   },
   {
@@ -13004,9 +13004,9 @@
    "id": "615565",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 33.7,
-   "tcgLow": 30.01,
-   "tcgMid": 42.12,
+   "tcgMarket": 30.97,
+   "tcgLow": 28.0,
+   "tcgMid": 37.74,
    "soldAnyFinish": false
   },
   {
@@ -13038,9 +13038,9 @@
    "id": "615590",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.23,
+   "tcgMarket": 4.34,
    "tcgLow": 3.99,
-   "tcgMid": 6.35,
+   "tcgMid": 6.25,
    "soldAnyFinish": false
   },
   {
@@ -13072,9 +13072,9 @@
    "id": "615591",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 19.54,
-   "tcgLow": 16.47,
-   "tcgMid": 20.99,
+   "tcgMarket": 18.77,
+   "tcgLow": 17.0,
+   "tcgMid": 21.59,
    "soldAnyFinish": false
   },
   {
@@ -13164,9 +13164,9 @@
    "id": "617160",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.31,
+   "tcgMarket": 0.3,
    "tcgLow": 0.09,
-   "tcgMid": 0.37,
+   "tcgMid": 0.36,
    "soldAnyFinish": false
   },
   {
@@ -13256,9 +13256,9 @@
    "id": "617161",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 5.37,
-   "tcgLow": 3.91,
-   "tcgMid": 8.4,
+   "tcgMarket": 5.55,
+   "tcgLow": 5.24,
+   "tcgMid": 9.5,
    "soldAnyFinish": false
   },
   {
@@ -13348,8 +13348,8 @@
    "id": "617169",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.2,
-   "tcgLow": 2.81,
+   "tcgMarket": 3.05,
+   "tcgLow": 2.82,
    "tcgMid": 4.99,
    "soldAnyFinish": false
   },
@@ -13440,9 +13440,9 @@
    "id": "617170",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 20.0,
-   "tcgLow": 18.0,
-   "tcgMid": 25.03,
+   "tcgMarket": 19.55,
+   "tcgLow": 18.6,
+   "tcgMid": 26.99,
    "soldAnyFinish": false
   },
   {
@@ -13532,9 +13532,9 @@
    "id": "629100",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.46,
+   "tcgMarket": 0.42,
    "tcgLow": 0.01,
-   "tcgMid": 0.48,
+   "tcgMid": 0.46,
    "soldAnyFinish": false
   },
   {
@@ -13624,9 +13624,9 @@
    "id": "629101",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1060.95,
-   "tcgLow": 638.51,
-   "tcgMid": 959.34,
+   "tcgMarket": 932.06,
+   "tcgLow": 637.99,
+   "tcgMid": 957.0,
    "soldAnyFinish": false
   },
   {
@@ -13716,9 +13716,9 @@
    "id": "629114",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.21,
-   "tcgLow": 0.9,
-   "tcgMid": 2.01,
+   "tcgMarket": 1.28,
+   "tcgLow": 0.89,
+   "tcgMid": 2.0,
    "soldAnyFinish": false
   },
   {
@@ -13808,9 +13808,9 @@
    "id": "629165",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 17.68,
-   "tcgLow": 15.63,
-   "tcgMid": 23.87,
+   "tcgMarket": 15.59,
+   "tcgLow": 15.15,
+   "tcgMid": 22.81,
    "soldAnyFinish": false
   },
   {
@@ -13900,9 +13900,9 @@
    "id": "629166",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 73.09,
-   "tcgLow": 70.0,
-   "tcgMid": 77.5,
+   "tcgMarket": 73.04,
+   "tcgLow": 69.98,
+   "tcgMid": 74.5,
    "soldAnyFinish": false
   },
   {
@@ -13993,7 +13993,7 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 4664.79,
-   "tcgLow": 4500.0,
+   "tcgLow": 4999.99,
    "tcgMid": 5000.0,
    "soldAnyFinish": false
   },
@@ -14060,9 +14060,9 @@
    "id": "634482",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 20.32,
+   "tcgMarket": 20.52,
    "tcgLow": 15.0,
-   "tcgMid": 18.78,
+   "tcgMid": 19.46,
    "soldAnyFinish": false
   },
   {
@@ -14095,8 +14095,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 6999.98,
-   "tcgLow": 6798.0,
-   "tcgMid": 7399.0,
+   "tcgLow": 6000.0,
+   "tcgMid": 7000.0,
    "soldAnyFinish": false
   },
   {
@@ -14314,7 +14314,7 @@
    "finish": "Foil",
    "tcgMarket": 5.48,
    "tcgLow": 4.64,
-   "tcgMid": 6.32,
+   "tcgMid": 6.31,
    "soldAnyFinish": false
   },
   {
@@ -14404,7 +14404,7 @@
    "id": "632403",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.2,
+   "tcgMarket": 0.18,
    "tcgLow": 0.05,
    "tcgMid": 0.24,
    "soldAnyFinish": false
@@ -14496,9 +14496,9 @@
    "id": "632404",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 35.39,
-   "tcgLow": 31.23,
-   "tcgMid": 42.89,
+   "tcgMarket": 33.67,
+   "tcgLow": 31.5,
+   "tcgMid": 42.5,
    "soldAnyFinish": false
   },
   {
@@ -14588,7 +14588,7 @@
    "id": "632426",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.14,
+   "tcgMarket": 0.13,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -14680,9 +14680,9 @@
    "id": "632452",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.24,
-   "tcgLow": 0.09,
-   "tcgMid": 0.3,
+   "tcgMarket": 0.23,
+   "tcgLow": 0.08,
+   "tcgMid": 0.29,
    "soldAnyFinish": false
   },
   {
@@ -14772,9 +14772,9 @@
    "id": "632453",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 160.58,
-   "tcgLow": 148.96,
-   "tcgMid": 187.15,
+   "tcgMarket": 149.14,
+   "tcgLow": 143.41,
+   "tcgMid": 215.18,
    "soldAnyFinish": false
   },
   {
@@ -14864,9 +14864,9 @@
    "id": "632497",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.55,
-   "tcgLow": 1.49,
-   "tcgMid": 4.32,
+   "tcgMarket": 2.23,
+   "tcgLow": 1.78,
+   "tcgMid": 4.72,
    "soldAnyFinish": false
   },
   {
@@ -14956,9 +14956,9 @@
    "id": "632498",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.01,
-   "tcgLow": 12.45,
-   "tcgMid": 18.57,
+   "tcgMarket": 13.08,
+   "tcgLow": 12.44,
+   "tcgMid": 18.0,
    "soldAnyFinish": false
   },
   {
@@ -15048,8 +15048,8 @@
    "id": "632499",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1106.12,
-   "tcgLow": 749.24,
+   "tcgMarket": 1073.63,
+   "tcgLow": 848.48,
    "tcgMid": 950.0,
    "soldAnyFinish": false
   },
@@ -15140,9 +15140,9 @@
    "id": "632509",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 225.57,
+   "tcgMarket": 222.71,
    "tcgLow": 140.0,
-   "tcgMid": 258.5,
+   "tcgMid": 239.49,
    "soldAnyFinish": false
   },
   {
@@ -15232,9 +15232,9 @@
    "id": "633764",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.09,
    "tcgLow": 0.01,
-   "tcgMid": 0.18,
+   "tcgMid": 0.2,
    "soldAnyFinish": false
   },
   {
@@ -15267,8 +15267,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 3.09,
-   "tcgLow": 2.65,
-   "tcgMid": 3.52,
+   "tcgLow": 2.67,
+   "tcgMid": 3.5,
    "soldAnyFinish": false
   },
   {
@@ -15358,7 +15358,7 @@
    "id": "643741",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.97,
+   "tcgMarket": 3.11,
    "tcgLow": 2.0,
    "tcgMid": 5.0,
    "soldAnyFinish": false
@@ -15450,9 +15450,9 @@
    "id": "643742",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 8.26,
-   "tcgLow": 7.25,
-   "tcgMid": 12.92,
+   "tcgMarket": 8.1,
+   "tcgLow": 7.9,
+   "tcgMid": 12.74,
    "soldAnyFinish": false
   },
   {
@@ -15543,8 +15543,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 0.2,
-   "tcgLow": 0.1,
-   "tcgMid": 0.25,
+   "tcgLow": 0.09,
+   "tcgMid": 0.26,
    "soldAnyFinish": false
   },
   {
@@ -15634,7 +15634,7 @@
    "id": "643820",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.16,
+   "tcgMarket": 0.18,
    "tcgLow": 0.05,
    "tcgMid": 0.25,
    "soldAnyFinish": false
@@ -15668,9 +15668,9 @@
    "id": "655118",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 175.23,
-   "tcgLow": 117.98,
-   "tcgMid": 132.76,
+   "tcgMarket": 171.59,
+   "tcgLow": 105.0,
+   "tcgMid": 131.1,
    "soldAnyFinish": false
   },
   {
@@ -15702,9 +15702,9 @@
    "id": "655119",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.09,
-   "tcgLow": 0.5,
-   "tcgMid": 1.2,
+   "tcgMarket": 1.05,
+   "tcgLow": 0.69,
+   "tcgMid": 1.25,
    "soldAnyFinish": true
   },
   {
@@ -15736,7 +15736,7 @@
    "id": "655119-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.19,
+   "tcgMarket": 6.14,
    "tcgLow": 3.0,
    "tcgMid": 6.75,
    "soldAnyFinish": true
@@ -15772,7 +15772,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.53,
    "tcgLow": 0.19,
-   "tcgMid": 0.61,
+   "tcgMid": 0.6,
    "soldAnyFinish": true
   },
   {
@@ -15804,7 +15804,7 @@
    "id": "655895-foil",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.28,
+   "tcgMarket": 3.44,
    "tcgLow": 1.99,
    "tcgMid": 4.99,
    "soldAnyFinish": true
@@ -15839,8 +15839,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 104.25,
-   "tcgLow": 87.99,
-   "tcgMid": 94.96,
+   "tcgLow": 78.0,
+   "tcgMid": 94.9,
    "soldAnyFinish": false
   },
   {
@@ -15930,9 +15930,9 @@
    "id": "654533",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 414.57,
+   "tcgMarket": 395.82,
    "tcgLow": 314.98,
-   "tcgMid": 400.0,
+   "tcgMid": 385.41,
    "soldAnyFinish": false
   },
   {
@@ -15964,9 +15964,9 @@
    "id": "656463",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 17.93,
-   "tcgLow": 15.89,
-   "tcgMid": 21.44,
+   "tcgMarket": 16.97,
+   "tcgLow": 15.0,
+   "tcgMid": 19.29,
    "soldAnyFinish": false
   },
   {
@@ -15998,9 +15998,9 @@
    "id": "656217",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.67,
-   "tcgLow": 0.22,
-   "tcgMid": 0.78,
+   "tcgMarket": 0.7,
+   "tcgLow": 0.25,
+   "tcgMid": 0.84,
    "soldAnyFinish": false
   },
   {
@@ -16091,9 +16091,9 @@
    "id": "656701",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.82,
+   "tcgMarket": 0.75,
    "tcgLow": 0.25,
-   "tcgMid": 0.94,
+   "tcgMid": 0.92,
    "soldAnyFinish": false
   },
   {
@@ -16218,7 +16218,7 @@
    "id": "656216",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.38,
+   "tcgMarket": 0.37,
    "tcgLow": 0.1,
    "tcgMid": 0.4,
    "soldAnyFinish": false
@@ -16252,9 +16252,9 @@
    "id": "656940",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.49,
+   "tcgMarket": 0.5,
    "tcgLow": 0.25,
-   "tcgMid": 0.52,
+   "tcgMid": 0.53,
    "soldAnyFinish": false
   },
   {
@@ -16286,9 +16286,9 @@
    "id": "653265",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 9.42,
+   "tcgMarket": 9.78,
    "tcgLow": 4.21,
-   "tcgMid": 11.39,
+   "tcgMid": 11.0,
    "soldAnyFinish": false
   },
   {
@@ -16320,8 +16320,8 @@
    "id": "653266",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 32.45,
-   "tcgLow": 27.24,
+   "tcgMarket": 28.7,
+   "tcgLow": 29.0,
    "tcgMid": 38.0,
    "soldAnyFinish": false
   },
@@ -16354,9 +16354,9 @@
    "id": "656131",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.11,
+   "tcgMarket": 0.1,
    "tcgLow": 0.01,
-   "tcgMid": 0.16,
+   "tcgMid": 0.17,
    "soldAnyFinish": false
   },
   {
@@ -16389,8 +16389,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": 0.3,
-   "tcgLow": 0.09,
-   "tcgMid": 0.35,
+   "tcgLow": 0.1,
+   "tcgMid": 0.33,
    "soldAnyFinish": false
   },
   {
@@ -16424,7 +16424,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.15,
    "tcgLow": 0.01,
-   "tcgMid": 0.19,
+   "tcgMid": 0.2,
    "soldAnyFinish": false
   },
   {
@@ -16548,8 +16548,8 @@
    "id": "656655",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.9,
-   "tcgLow": 3.74,
+   "tcgMarket": 3.96,
+   "tcgLow": 3.5,
    "tcgMid": 6.95,
    "soldAnyFinish": false
   },
@@ -16640,9 +16640,9 @@
    "id": "656673",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 2.24,
-   "tcgLow": 1.35,
-   "tcgMid": 3.0,
+   "tcgMarket": 2.06,
+   "tcgLow": 1.3,
+   "tcgMid": 3.63,
    "soldAnyFinish": false
   },
   {
@@ -16674,9 +16674,9 @@
    "id": "661882",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 10.08,
-   "tcgLow": 7.5,
-   "tcgMid": 13.73,
+   "tcgMarket": 9.73,
+   "tcgLow": 7.68,
+   "tcgMid": 13.5,
    "soldAnyFinish": false
   },
   {
@@ -16766,9 +16766,9 @@
    "id": "657448",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 262.01,
-   "tcgLow": 180.0,
-   "tcgMid": 271.8,
+   "tcgMarket": 250.53,
+   "tcgLow": 179.98,
+   "tcgMid": 268.63,
    "soldAnyFinish": false
   },
   {
@@ -16858,9 +16858,9 @@
    "id": "659982",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 25.03,
-   "tcgLow": 22.51,
-   "tcgMid": 34.99,
+   "tcgMarket": 23.46,
+   "tcgLow": 20.95,
+   "tcgMid": 36.0,
    "soldAnyFinish": false
   },
   {
@@ -16950,8 +16950,8 @@
    "id": "657250",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.14,
-   "tcgLow": 0.04,
+   "tcgMarket": 0.15,
+   "tcgLow": 0.02,
    "tcgMid": 0.2,
    "soldAnyFinish": false
   },
@@ -17042,9 +17042,9 @@
    "id": "657251",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 27.57,
-   "tcgLow": 26.66,
-   "tcgMid": 33.2,
+   "tcgMarket": 26.9,
+   "tcgLow": 23.5,
+   "tcgMid": 33.62,
    "soldAnyFinish": false
   },
   {
@@ -17083,9 +17083,9 @@
    "id": "657260",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.01,
-   "tcgLow": 0.5,
-   "tcgMid": 2.0,
+   "tcgMarket": 1.24,
+   "tcgLow": 0.4,
+   "tcgMid": 2.03,
    "soldAnyFinish": false
   },
   {
@@ -17124,9 +17124,9 @@
    "id": "657261",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 13.72,
-   "tcgLow": 11.0,
-   "tcgMid": 15.8,
+   "tcgMarket": 13.44,
+   "tcgLow": 12.5,
+   "tcgMid": 15.35,
    "soldAnyFinish": false
   },
   {
@@ -17216,9 +17216,9 @@
    "id": "657400",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.98,
-   "tcgLow": 5.01,
-   "tcgMid": 11.0,
+   "tcgMarket": 6.69,
+   "tcgLow": 5.49,
+   "tcgMid": 11.9,
    "soldAnyFinish": false
   },
   {
@@ -17284,9 +17284,9 @@
    "id": "657402",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2280.05,
-   "tcgLow": 1999.99,
-   "tcgMid": 2446.5,
+   "tcgMarket": 2303.26,
+   "tcgLow": 1950.02,
+   "tcgMid": 2362.49,
    "soldAnyFinish": false
   },
   {
@@ -17376,9 +17376,9 @@
    "id": "657403",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 39.14,
-   "tcgLow": 35.51,
-   "tcgMid": 43.2,
+   "tcgMarket": 37.48,
+   "tcgLow": 34.86,
+   "tcgMid": 40.79,
    "soldAnyFinish": false
   },
   {
@@ -17470,7 +17470,7 @@
    "finish": "Foil",
    "tcgMarket": 236.49,
    "tcgLow": 236.5,
-   "tcgMid": 298.0,
+   "tcgMid": 300.99,
    "soldAnyFinish": false
   },
   {
@@ -17560,9 +17560,9 @@
    "id": "666520",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 4.7,
-   "tcgLow": 3.19,
-   "tcgMid": 5.21,
+   "tcgMarket": 4.93,
+   "tcgLow": 4.0,
+   "tcgMid": 5.2,
    "soldAnyFinish": false
   },
   {
@@ -17652,9 +17652,9 @@
    "id": "666521",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 23.98,
-   "tcgLow": 22.9,
-   "tcgMid": 34.35,
+   "tcgMarket": 24.6,
+   "tcgLow": 26.64,
+   "tcgMid": 33.46,
    "soldAnyFinish": false
   },
   {
@@ -17836,8 +17836,8 @@
    "id": "671534",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.4,
-   "tcgLow": 0.99,
+   "tcgMarket": 1.35,
+   "tcgLow": 0.85,
    "tcgMid": 2.03,
    "soldAnyFinish": false
   },
@@ -17928,9 +17928,9 @@
    "id": "671547",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 17.12,
-   "tcgLow": 16.78,
-   "tcgMid": 23.15,
+   "tcgMarket": 16.99,
+   "tcgLow": 16.4,
+   "tcgMid": 22.99,
    "soldAnyFinish": false
   },
   {
@@ -18112,9 +18112,9 @@
    "id": "671606",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 2.42,
-   "tcgLow": 1.19,
-   "tcgMid": 3.43,
+   "tcgMarket": 2.18,
+   "tcgLow": 1.46,
+   "tcgMid": 3.28,
    "soldAnyFinish": false
   },
   {
@@ -18146,9 +18146,9 @@
    "id": "686435",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 32.09,
-   "tcgLow": 22.99,
-   "tcgMid": 27.74,
+   "tcgMarket": 32.4,
+   "tcgLow": 19.98,
+   "tcgMid": 27.59,
    "soldAnyFinish": false
   },
   {
@@ -18180,9 +18180,9 @@
    "id": "686650",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.26,
+   "tcgMarket": 0.25,
    "tcgLow": 0.01,
-   "tcgMid": 0.3,
+   "tcgMid": 0.29,
    "soldAnyFinish": false
   },
   {
@@ -18214,9 +18214,9 @@
    "id": "686651",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.01,
+   "tcgMarket": 3.07,
    "tcgLow": 2.0,
-   "tcgMid": 4.5,
+   "tcgMid": 5.0,
    "soldAnyFinish": false
   },
   {
@@ -18248,9 +18248,9 @@
    "id": "685333",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.93,
+   "tcgMarket": 6.85,
    "tcgLow": 6.0,
-   "tcgMid": 9.77,
+   "tcgMid": 9.66,
    "soldAnyFinish": false
   },
   {
@@ -18340,9 +18340,9 @@
    "id": "685334",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 24.54,
-   "tcgLow": 22.5,
-   "tcgMid": 30.34,
+   "tcgMarket": 23.98,
+   "tcgLow": 21.0,
+   "tcgMid": 26.78,
    "soldAnyFinish": false
   },
   {
@@ -18434,7 +18434,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.22,
    "tcgLow": 0.06,
-   "tcgMid": 0.23,
+   "tcgMid": 0.22,
    "soldAnyFinish": false
   },
   {
@@ -18524,9 +18524,9 @@
    "id": "685339",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.92,
-   "tcgLow": 14.17,
-   "tcgMid": 19.0,
+   "tcgMarket": 17.05,
+   "tcgLow": 15.0,
+   "tcgMid": 23.95,
    "soldAnyFinish": false
   },
   {
@@ -18558,9 +18558,9 @@
    "id": "685397",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.13,
+   "tcgMarket": 0.12,
    "tcgLow": 0.01,
-   "tcgMid": 0.15,
+   "tcgMid": 0.16,
    "soldAnyFinish": false
   },
   {
@@ -18650,7 +18650,7 @@
    "id": "685402",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.12,
+   "tcgMarket": 0.1,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -18684,9 +18684,9 @@
    "id": "685445",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.83,
-   "tcgLow": 0.65,
-   "tcgMid": 1.19,
+   "tcgMarket": 0.78,
+   "tcgLow": 0.45,
+   "tcgMid": 1.15,
    "soldAnyFinish": false
   },
   {
@@ -18776,9 +18776,9 @@
    "id": "685446",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.99,
+   "tcgMarket": 15.38,
    "tcgLow": 14.0,
-   "tcgMid": 19.96,
+   "tcgMid": 20.6,
    "soldAnyFinish": false
   },
   {
@@ -18810,7 +18810,7 @@
    "id": "685452",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.16,
+   "tcgMarket": 0.15,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -18902,9 +18902,9 @@
    "id": "685453",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 35.69,
-   "tcgLow": 31.91,
-   "tcgMid": 41.0,
+   "tcgMarket": 33.09,
+   "tcgLow": 30.0,
+   "tcgMid": 40.25,
    "soldAnyFinish": false
   },
   {
@@ -18936,9 +18936,9 @@
    "id": "685480",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 8.07,
+   "tcgMarket": 7.74,
    "tcgLow": 5.0,
-   "tcgMid": 11.18,
+   "tcgMid": 11.0,
    "soldAnyFinish": false
   },
   {
@@ -19028,9 +19028,9 @@
    "id": "685481",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 19.17,
-   "tcgLow": 18.09,
-   "tcgMid": 28.12,
+   "tcgMarket": 19.1,
+   "tcgLow": 18.11,
+   "tcgMid": 27.98,
    "soldAnyFinish": false
   },
   {
@@ -19120,9 +19120,9 @@
    "id": "685194",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 278.07,
-   "tcgLow": 219.99,
-   "tcgMid": 331.86,
+   "tcgMarket": 259.33,
+   "tcgLow": 209.99,
+   "tcgMid": 282.25,
    "soldAnyFinish": false
   },
   {
@@ -19155,7 +19155,7 @@
    "foil": false,
    "finish": "Non-foil",
    "tcgMarket": 23.07,
-   "tcgLow": 5.0,
+   "tcgLow": 4.99,
    "tcgMid": 22.5,
    "soldAnyFinish": false
   },
@@ -19188,9 +19188,9 @@
    "id": "698315",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 3.84,
+   "tcgMarket": 3.49,
    "tcgLow": 2.75,
-   "tcgMid": 4.98,
+   "tcgMid": 4.74,
    "soldAnyFinish": false
   },
   {
@@ -19280,9 +19280,9 @@
    "id": "693419",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.57,
+   "tcgMarket": 0.41,
    "tcgLow": 0.15,
-   "tcgMid": 0.84,
+   "tcgMid": 0.75,
    "soldAnyFinish": false
   },
   {
@@ -19372,9 +19372,9 @@
    "id": "693420",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 9.71,
-   "tcgLow": 9.0,
-   "tcgMid": 13.7,
+   "tcgMarket": 9.6,
+   "tcgLow": 7.0,
+   "tcgMid": 13.29,
    "soldAnyFinish": false
   },
   {
@@ -19464,7 +19464,7 @@
    "id": "696006",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.18,
+   "tcgMarket": 0.19,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -19556,9 +19556,9 @@
    "id": "696007",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 24.78,
-   "tcgLow": 23.01,
-   "tcgMid": 30.69,
+   "tcgMarket": 22.55,
+   "tcgLow": 21.5,
+   "tcgMid": 28.32,
    "soldAnyFinish": false
   },
   {
@@ -19650,7 +19650,7 @@
    "finish": "Foil",
    "tcgMarket": 0.14,
    "tcgLow": 0.01,
-   "tcgMid": 0.22,
+   "tcgMid": 0.23,
    "soldAnyFinish": false
   },
   {
@@ -19740,9 +19740,9 @@
    "id": "696020",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 5.03,
-   "tcgLow": 4.7,
-   "tcgMid": 7.91,
+   "tcgMarket": 4.74,
+   "tcgLow": 3.5,
+   "tcgMid": 7.75,
    "soldAnyFinish": false
   },
   {
@@ -19924,9 +19924,9 @@
    "id": "696078",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.17,
+   "tcgMarket": 0.14,
    "tcgLow": 0.01,
-   "tcgMid": 0.22,
+   "tcgMid": 0.23,
    "soldAnyFinish": false
   },
   {
@@ -19965,9 +19965,9 @@
    "id": "693256",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.59,
-   "tcgLow": 1.22,
-   "tcgMid": 2.5,
+   "tcgMarket": 1.43,
+   "tcgLow": 1.0,
+   "tcgMid": 2.44,
    "soldAnyFinish": false
   },
   {
@@ -20006,9 +20006,9 @@
    "id": "693257",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 26.21,
-   "tcgLow": 25.83,
-   "tcgMid": 36.49,
+   "tcgMarket": 25.36,
+   "tcgLow": 24.65,
+   "tcgMid": 35.99,
    "soldAnyFinish": false
   },
   {
@@ -20047,9 +20047,9 @@
    "id": "693396",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.91,
-   "tcgLow": 1.47,
-   "tcgMid": 2.66,
+   "tcgMarket": 1.61,
+   "tcgLow": 0.75,
+   "tcgMid": 2.49,
    "soldAnyFinish": false
   },
   {
@@ -20088,8 +20088,8 @@
    "id": "693397",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 7.13,
-   "tcgLow": 6.25,
+   "tcgMarket": 6.96,
+   "tcgLow": 5.95,
    "tcgMid": 10.0,
    "soldAnyFinish": false
   },
@@ -20129,9 +20129,9 @@
    "id": "695444",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.32,
-   "tcgLow": 0.09,
-   "tcgMid": 0.37,
+   "tcgMarket": 0.3,
+   "tcgLow": 0.15,
+   "tcgMid": 0.35,
    "soldAnyFinish": false
   },
   {
@@ -20170,9 +20170,9 @@
    "id": "695445",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.08,
-   "tcgLow": 0.35,
-   "tcgMid": 1.28,
+   "tcgMarket": 1.0,
+   "tcgLow": 0.26,
+   "tcgMid": 1.21,
    "soldAnyFinish": false
   },
   {
@@ -20356,7 +20356,7 @@
    "finish": "Non-foil",
    "tcgMarket": 0.1,
    "tcgLow": 0.01,
-   "tcgMid": 0.18,
+   "tcgMid": 0.2,
    "soldAnyFinish": false
   },
   {
@@ -20388,8 +20388,8 @@
    "id": "706313",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.2,
-   "tcgLow": 0.95,
+   "tcgMarket": 1.29,
+   "tcgLow": 0.99,
    "tcgMid": 2.0,
    "soldAnyFinish": false
   },
@@ -20422,7 +20422,7 @@
    "id": "706317",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.15,
+   "tcgMarket": 1.38,
    "tcgLow": 0.5,
    "tcgMid": 2.0,
    "soldAnyFinish": false
@@ -20456,9 +20456,9 @@
    "id": "712685",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 1.75,
+   "tcgMarket": 1.59,
    "tcgLow": 0.4,
-   "tcgMid": 2.79,
+   "tcgMid": 2.9,
    "soldAnyFinish": false
   },
   {
@@ -20490,9 +20490,9 @@
    "id": "710860",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 11.09,
+   "tcgMarket": 11.73,
    "tcgLow": 10.0,
-   "tcgMid": 14.62,
+   "tcgMid": 14.99,
    "soldAnyFinish": false
   },
   {
@@ -20524,9 +20524,9 @@
    "id": "712748",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.92,
-   "tcgLow": 0.3,
-   "tcgMid": 1.1,
+   "tcgMarket": 0.66,
+   "tcgLow": 0.24,
+   "tcgMid": 1.0,
    "soldAnyFinish": false
   },
   {
@@ -20566,8 +20566,8 @@
    "foil": true,
    "finish": "Foil",
    "tcgMarket": null,
-   "tcgLow": 9999.99,
-   "tcgMid": 9999.99,
+   "tcgLow": 8999.99,
+   "tcgMid": 9499.99,
    "soldAnyFinish": false
   },
   {
@@ -20657,9 +20657,9 @@
    "id": "712607",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.08,
+   "tcgMarket": 0.06,
    "tcgLow": 0.01,
-   "tcgMid": 0.15,
+   "tcgMid": 0.14,
    "soldAnyFinish": false
   },
   {
@@ -20749,7 +20749,7 @@
    "id": "707123",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.14,
+   "tcgMarket": 0.15,
    "tcgLow": 0.01,
    "tcgMid": 0.2,
    "soldAnyFinish": false
@@ -20841,9 +20841,9 @@
    "id": "707124",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 20.94,
-   "tcgLow": 18.68,
-   "tcgMid": 26.48,
+   "tcgMarket": 19.41,
+   "tcgLow": 17.5,
+   "tcgMid": 25.82,
    "soldAnyFinish": false
   },
   {
@@ -20933,9 +20933,9 @@
    "id": "712114",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 790.74,
-   "tcgLow": 745.0,
-   "tcgMid": 840.0,
+   "tcgMarket": 763.53,
+   "tcgLow": 722.01,
+   "tcgMid": 820.86,
    "soldAnyFinish": false
   },
   {
@@ -21025,9 +21025,9 @@
    "id": "710861",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.96,
-   "tcgLow": 0.5,
-   "tcgMid": 1.9,
+   "tcgMarket": 0.9,
+   "tcgLow": 0.49,
+   "tcgMid": 1.56,
    "soldAnyFinish": false
   },
   {
@@ -21117,9 +21117,9 @@
    "id": "710862",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 14.17,
-   "tcgLow": 12.74,
-   "tcgMid": 18.17,
+   "tcgMarket": 13.32,
+   "tcgLow": 11.45,
+   "tcgMid": 16.69,
    "soldAnyFinish": false
   },
   {
@@ -21209,9 +21209,9 @@
    "id": "712648",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.21,
+   "tcgMarket": 0.25,
    "tcgLow": 0.01,
-   "tcgMid": 0.24,
+   "tcgMid": 0.25,
    "soldAnyFinish": false
   },
   {
@@ -21243,9 +21243,9 @@
    "id": "712122",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 332.13,
+   "tcgMarket": 329.4,
    "tcgLow": 284.97,
-   "tcgMid": 511.61,
+   "tcgMid": 496.08,
    "soldAnyFinish": false
   },
   {
@@ -21277,9 +21277,9 @@
    "id": "716429",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 1.98,
-   "tcgLow": 1.61,
-   "tcgMid": 2.54,
+   "tcgMarket": 1.99,
+   "tcgLow": 1.0,
+   "tcgMid": 2.59,
    "soldAnyFinish": false
   },
   {
@@ -21311,9 +21311,9 @@
    "id": "716431",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.35,
+   "tcgMarket": 0.39,
    "tcgLow": 0.15,
-   "tcgMid": 0.4,
+   "tcgMid": 0.43,
    "soldAnyFinish": false
   },
   {
@@ -21437,9 +21437,9 @@
    "id": "733303",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 3.91,
+   "tcgMarket": 1.36,
    "tcgLow": 0.75,
-   "tcgMid": 4.93,
+   "tcgMid": 4.01,
    "soldAnyFinish": false
   },
   {
@@ -21471,9 +21471,9 @@
    "id": "733350",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 7.81,
-   "tcgLow": 3.47,
-   "tcgMid": 7.42,
+   "tcgMarket": 5.59,
+   "tcgLow": 3.44,
+   "tcgMid": 6.15,
    "soldAnyFinish": false
   },
   {
@@ -21505,9 +21505,9 @@
    "id": "735286",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 0.71,
+   "tcgMarket": 0.51,
    "tcgLow": 0.25,
-   "tcgMid": 1.0,
+   "tcgMid": 0.9,
    "soldAnyFinish": false
   },
   {
@@ -21597,9 +21597,9 @@
    "id": "721384",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.08,
    "tcgLow": 0.01,
-   "tcgMid": 0.13,
+   "tcgMid": 0.12,
    "soldAnyFinish": false
   },
   {
@@ -21689,7 +21689,7 @@
    "id": "718691",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.11,
    "tcgLow": 0.01,
    "tcgMid": 0.17,
    "soldAnyFinish": false
@@ -21776,9 +21776,9 @@
    "id": "732599",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 29.88,
-   "tcgLow": 28.82,
-   "tcgMid": 31.88,
+   "tcgMarket": 24.6,
+   "tcgLow": 23.01,
+   "tcgMid": 30.0,
    "soldAnyFinish": false
   },
   {
@@ -21868,7 +21868,7 @@
    "id": "724624",
    "foil": false,
    "finish": "Non-foil",
-   "tcgMarket": 0.1,
+   "tcgMarket": 0.11,
    "tcgLow": 0.01,
    "tcgMid": 0.15,
    "soldAnyFinish": false
@@ -21940,9 +21940,9 @@
    "id": "733015",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 6.47,
-   "tcgLow": 4.5,
-   "tcgMid": 10.66,
+   "tcgMarket": 7.85,
+   "tcgLow": 6.87,
+   "tcgMid": 9.99,
    "soldAnyFinish": false
   },
   {
@@ -22017,14 +22017,14 @@
    "id": "734011",
    "foil": true,
    "finish": "Foil",
-   "tcgMarket": 18.46,
-   "tcgLow": 15.0,
-   "tcgMid": 25.79,
+   "tcgMarket": 17.91,
+   "tcgLow": 16.82,
+   "tcgMid": 24.99,
    "soldAnyFinish": false
   },
   {
    "productId": 738535,
-   "name": "Monkey.D.Luffy",
+   "name": "Monkey.D.Luffy (001)",
    "baseName": "Monkey.D.Luffy",
    "variant": "Standard",
    "number": "ST37-001",
@@ -22042,7 +22042,7 @@
    "effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck. [When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand.",
    "released": "2026-12-18",
    "imageRemote": "https://tcgplayer-cdn.tcgplayer.com/product/738535_in_1000x1000.jpg",
-   "tcgplayerUrl": "https://www.tcgplayer.com/product/738535/one-piece-card-game-st-37-starter-deck-37-the-desert-princess-and-the-pirates-monkeydluffy",
+   "tcgplayerUrl": "https://www.tcgplayer.com/product/738535/one-piece-card-game-st-37-starter-deck-37-the-desert-princess-and-the-pirates-monkeydluffy-001",
    "image": "images/738535.png",
    "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=ST37-001+Monkey.D.Luffy+one+piece+-japanese&LH_Sold=1&LH_Complete=1",
    "collectrUrl": "https://app.getcollectr.com/?query=Monkey.D.Luffy%20ST37-001",
@@ -22050,10 +22050,44 @@
    "sold": null,
    "id": "738535",
    "foil": false,
-   "finish": "",
-   "tcgMarket": null,
-   "tcgLow": null,
-   "tcgMid": null,
+   "finish": "Non-foil",
+   "tcgMarket": 1.67,
+   "tcgLow": 1.24,
+   "tcgMid": 2.5,
+   "soldAnyFinish": false
+  },
+  {
+   "productId": 739356,
+   "name": "Monkey.D.Luffy (001) (Alternate Art)",
+   "baseName": "Monkey.D.Luffy",
+   "variant": "Alternate Art",
+   "number": "ST37-001",
+   "set": "ST-37: Starter Deck 37 The Desert Princess and the Pirates",
+   "setCode": "ST-37",
+   "don": false,
+   "rarity": "L",
+   "cost": "",
+   "color": "Blue;Red",
+   "type": "Leader",
+   "power": "5000",
+   "counter": "",
+   "attribute": "Strike",
+   "subtypes": "Alabasta;Straw Hat Crew",
+   "effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck. [When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand.",
+   "released": "2026-12-18",
+   "imageRemote": "https://tcgplayer-cdn.tcgplayer.com/product/739356_in_1000x1000.jpg",
+   "tcgplayerUrl": "https://www.tcgplayer.com/product/739356/one-piece-card-game-st-37-starter-deck-37-the-desert-princess-and-the-pirates-monkeydluffy-001-alternate-art",
+   "image": "images/739356.jpg",
+   "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=ST37-001+Monkey.D.Luffy+Alternate+Art+one+piece+-japanese&LH_Sold=1&LH_Complete=1",
+   "collectrUrl": "https://app.getcollectr.com/?query=Monkey.D.Luffy%20ST37-001",
+   "pricechartingUrl": "https://www.pricecharting.com/search-products?type=prices&q=Luffy+ST37-001",
+   "sold": null,
+   "id": "739356",
+   "foil": true,
+   "finish": "Foil",
+   "tcgMarket": 29.26,
+   "tcgLow": 30.01,
+   "tcgMid": 41.45,
    "soldAnyFinish": false
   },
   {
@@ -22083,11 +22117,45 @@
    "pricechartingUrl": "https://www.pricecharting.com/search-products?type=prices&q=Luffy+ST37-007",
    "sold": null,
    "id": "738541",
-   "foil": false,
-   "finish": "",
-   "tcgMarket": null,
-   "tcgLow": null,
-   "tcgMid": null,
+   "foil": true,
+   "finish": "Foil",
+   "tcgMarket": 3.51,
+   "tcgLow": 2.98,
+   "tcgMid": 3.79,
+   "soldAnyFinish": false
+  },
+  {
+   "productId": 739362,
+   "name": "Monkey.D.Luffy (007) (Full Art)",
+   "baseName": "Monkey.D.Luffy",
+   "variant": "Full Art",
+   "number": "ST37-007",
+   "set": "ST-37: Starter Deck 37 The Desert Princess and the Pirates",
+   "setCode": "ST-37",
+   "don": false,
+   "rarity": "SR",
+   "cost": "7",
+   "color": "Red",
+   "type": "Character",
+   "power": "9000",
+   "counter": "",
+   "attribute": "Strike",
+   "subtypes": "Alabasta;Straw Hat Crew",
+   "effect": "[Rush]  (This card can attack on the turn in which it is played.)  [Activate: Main] [Once Per Turn]  You may trash 1 card from your hand:  Negate the effect of up to 1 of your opponent's Characters with 10000 power or less during this turn.",
+   "released": "2026-12-18",
+   "imageRemote": "https://tcgplayer-cdn.tcgplayer.com/product/739362_in_1000x1000.jpg",
+   "tcgplayerUrl": "https://www.tcgplayer.com/product/739362/one-piece-card-game-st-37-starter-deck-37-the-desert-princess-and-the-pirates-monkeydluffy-007-full-art",
+   "image": "images/739362.jpg",
+   "ebayUrl": "https://www.ebay.com/sch/i.html?_nkw=ST37-007+Monkey.D.Luffy+Full+Art+one+piece+-japanese&LH_Sold=1&LH_Complete=1",
+   "collectrUrl": "https://app.getcollectr.com/?query=Monkey.D.Luffy%20ST37-007",
+   "pricechartingUrl": "https://www.pricecharting.com/search-products?type=prices&q=Luffy+ST37-007",
+   "sold": null,
+   "id": "739362",
+   "foil": true,
+   "finish": "Foil",
+   "tcgMarket": 17.52,
+   "tcgLow": 16.0,
+   "tcgMid": 17.5,
    "soldAnyFinish": false
   },
   {
